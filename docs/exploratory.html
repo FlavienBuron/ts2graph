@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Exploratory runs · ts2graph</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <p><a href="thesis/v1/index.html">&#8678; Online appendix of the thesis</a></p>
+
+    <h1>Exploratory runs</h1>
+
+    <h2>Similarity Graph Experiments</h2>
+    <p>
+      Exploratory runs with the GRIN and STGI models that preceded the experiments of the thesis. Their setup differs
+      from the one described in Chapter 5 of the thesis, so their values cannot be compared with those of the thesis.
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Model</th>
+          <th>Graph Type</th>
+          <th>Distance</th>
+          <th>Affinity</th>
+          <th>Results</th>
+          <th>Comparison</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <!-- GRIN -->
+        <tr>
+          <td rowspan="2" class="model">GRIN</td>
+          <td>Threshold</td>
+          <td>Geo-distance</td>
+          <td>Gaussian</td>
+          <td>
+            <a class="action" href="similarity/grin/threshold/gaussian/geo/index.html"> View </a>
+          </td>
+          <td rowspan="2">TBD</td>
+        </tr>
+        <tr>
+          <td>KNN</td>
+          <td>Euclidean distance</td>
+          <td>Gaussian</td>
+          <td>
+            <a class="action" href="similarity/grin/knn/gaussian/ed/index.html"> View </a>
+          </td>
+        </tr>
+
+        <!-- STGI -->
+        <tr class="group-separator">
+          <td rowspan="2" class="model">STGI</td>
+          <td>KNN</td>
+          <td>Euclidean Distance</td>
+          <td>Gaussian</td>
+          <td>
+            <a class="action" href="similarity/stgi/knn/gaussian/ed/index.html"> View </a>
+          </td>
+          <td rowspan="2">
+            <a class="action" href="similarity/stgi/comparison/index.html"> Compare</a>
+          </td>
+        </tr>
+        <tr>
+          <td>Threshold</td>
+          <td>Geo-distance</td>
+          <td>Gaussian</td>
+          <td>
+            <a class="action" href="similarity/stgi/threshold/gaussian/geo/index.html"> View </a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>
