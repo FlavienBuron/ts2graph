@@ -1,0 +1,5 @@
+Compared with edges present in,AirQ / three,AirQ / three [mark],AirQ / two,AirQ / one,METR-LA / three,METR-LA / three [mark],METR-LA / two,METR-LA / two [mark],METR-LA / one
+Geographic distance,0.709,,0.845,0.977,0.644,,0.783,,0.839
+Pearson dissimilarity,0.710,,0.822,0.952,0.863,,0.969,,0.996
+Euclidean distance,0.505,†,0.554,0.646,0.570,†,0.569,,0.746
+Sliding Euclidean distance,0.499,†,0.539,0.634,0.546,†,0.496,†,0.644

@@ -1,0 +1,9 @@
+Group,Graphs,Added,Edges,Share of the best graph (%),Nodes,Components,Components [in brackets],Median distance (km),Same city (%),Road route (%)
+AirQ (best graph: GEO-K),Two,PS-K,1045,72.2,435,16,225,13.8,84.8,
+AirQ (best graph: GEO-K),Three,GEO-T,960,66.3,420,22,202,12.5,87.5,
+AirQ (best graph: GEO-K),Four,PS-T,871,60.2,395,24,186,12.2,87.4,
+AirQ (best graph: GEO-K),Five,ED-K,869,60.1,395,24,186,12.1,87.3,
+METR-LA (best graph: ED-K),Two,SED-K,500,54.9,207,1,207,2.5,,75.4
+METR-LA (best graph: ED-K),Three,PS-K,290,31.8,184,24,28,1.4,,95.2
+METR-LA (best graph: ED-K),Four,PS-T,221,24.3,154,27,24,1.1,,97.3
+METR-LA (best graph: ED-K),Five,ED-T,201,22.1,150,28,24,1.1,,98.5

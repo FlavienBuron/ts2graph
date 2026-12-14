@@ -1,0 +1,6 @@
+Dataset,k,k [mark],Selections (%) / Comp.,Selections (%) / Div.,Max. degree / Comp.,Max. degree / Div.,Degree std. / Comp.,Degree std. / Div.,Hubs / Comp.,Hubs / Div.,Jaccard
+AirQ,5,,53.5,11.9,175,31,14.23,3.02,10,5,0.267
+AirQ,22,,57.0,10.3,335,106,49.59,10.66,10,2,0.268
+AirQ,46,*,47.3,9.9,414,185,67.47,19.40,10,2,0.352
+METR-LA,6,*,17.7,13.0,30,29,4.52,4.25,5,2,0.850
+METR-LA,10,,18.1,13.5,47,44,7.32,6.87,5,2,0.856

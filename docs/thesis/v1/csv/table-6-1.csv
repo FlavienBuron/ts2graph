@@ -1,0 +1,17 @@
+Dataset,Construction,Grid minimum / Setting,Grid minimum / MAE,Fine search / Setting,Fine search / MAE,Fine search / Change,Selected MAE,Selected MAE [in brackets]
+AirQ,GEO-K,s = 0.05 (k = 22),17.819,k = 5,16.596,-1.223,16.596,1
+AirQ,GEO-T,s = 0.05,18.587,s = 0.01,17.370,-1.217,17.370,3
+AirQ,PS-K,s = 0.05 (k = 22),18.121,k = 6,17.166,-0.955,17.166,2
+AirQ,PS-T,s = 0.10,18.774,s = 0.10†,18.774,0.000,18.774,4
+AirQ,ED-K,s = 0.10 (k = 44),23.469,k = 46,23.409,-0.060,23.409,5
+AirQ,ED-T,s = 0.45,24.714,,,,24.714,6
+AirQ,SED-K,s = 0.40 (k = 174),25.259,,,,25.259,7
+AirQ,SED-T,s = 0.70,28.363,,,,28.363,8
+METR-LA,GEO-K,s = 0.05 (k = 10),7.244,,,,7.244,8
+METR-LA,GEO-T,s = 0.15,7.130,,,,7.130,7
+METR-LA,PS-K,s = 0.05 (k = 10),5.622,k = 6,5.470,-0.152,5.470,4
+METR-LA,PS-T,s = 0.10,5.774,s = 0.11,5.666,-0.108,5.666,5
+METR-LA,ED-K,s = 0.05 (k = 10),4.821,k = 6,4.777,-0.044,4.777,1
+METR-LA,ED-T,s = 0.45,5.355,s = 0.44,5.316,-0.039,5.316,3
+METR-LA,SED-K,s = 0.05 (k = 10),5.559,k = 4,5.181,-0.378,5.181,2
+METR-LA,SED-T,s = 0.50,6.183,,,,6.183,6

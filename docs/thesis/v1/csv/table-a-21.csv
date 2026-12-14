@@ -1,0 +1,21 @@
+Dataset,Graph,Setting,Training of the experiments / No self-loops,Training of the experiments / No self-loops [in brackets],Training of the experiments / Self-loops,Training of the experiments / Self-loops [in brackets],Hidden-entry training / No self-loops,Hidden-entry training / No self-loops [in brackets],Hidden-entry training / Self-loops,Hidden-entry training / Self-loops [in brackets]
+AirQ,GEO-K,k = 5,16.596,1,17.142,1,16.624,1,16.741,1
+AirQ,GEO-T,s = 0.01,17.370,3,17.965,3,17.432,3,17.668,3
+AirQ,PS-K,k = 6,17.166,2,17.621,2,17.215,2,17.362,2
+AirQ,PS-T,s = 0.10,18.774,4,19.445,4,18.858,4,19.101,4
+AirQ,ED-K,k = 46,23.409,5,23.436,5,23.426,5,23.460,5
+AirQ,ED-T,s = 0.45,24.714,6,24.874,6,24.763,6,24.952,6
+AirQ,SED-K,s = 0.40 (k = 174),25.258,7,25.263,7,25.301,7,25.305,7
+AirQ,SED-T,s = 0.70,28.363,8,28.376,8,28.387,8,28.403,8
+AirQ,Empty graph,s = 0.70,38.530,,44.795,,38.529,,38.529,
+AirQ,Rank correlation,s = 0.70,1.00,,1.00,,1.00,,1.00,
+METR-LA,GEO-K,s = 0.05 (k = 10),7.244,8,7.257,8,7.251,8,7.243,8
+METR-LA,GEO-T,s = 0.15,7.130,7,7.155,7,7.130,7,7.048,7
+METR-LA,PS-K,k = 6,5.470,4,5.532,4,5.469,4,5.471,4
+METR-LA,PS-T,s = 0.11,5.666,5,6.107,5,5.664,5,5.639,5
+METR-LA,ED-K,k = 6,4.777,1,4.904,1,4.776,1,4.821,1
+METR-LA,ED-T,s = 0.44,5.316,3,5.457,3,5.311,3,5.244,3
+METR-LA,SED-K,k = 4,5.181,2,5.362,2,5.181,2,5.243,2
+METR-LA,SED-T,s = 0.50,6.183,6,6.361,6,6.183,6,6.184,6
+METR-LA,Empty graph,s = 0.50,8.476,,9.414,,8.475,,8.475,
+METR-LA,Rank correlation,s = 0.50,1.00,,1.00,,1.00,,1.00,

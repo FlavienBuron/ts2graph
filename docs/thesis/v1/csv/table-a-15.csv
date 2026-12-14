@@ -1,0 +1,17 @@
+Dataset,Construction,Main condition / s,Main condition / s [in brackets],Main condition / Density,Main condition / Degree std,Main condition / Comp.,Lowest-MAE s in the other conditions / MCAR blocks / 50%,Lowest-MAE s in the other conditions / MCAR blocks / 70%,Lowest-MAE s in the other conditions / Aligned blocks / 10%,Lowest-MAE s in the other conditions / Aligned blocks / 30%,Lowest-MAE s in the other conditions / Aligned blocks / 60%,Lowest-MAE s in the other conditions / Aligned blocks / 90%
+AirQ,GEO-K,0.05,21,0.064,5.52,2,0.05,0.05,0.05,0.05,0.05,0.05
+AirQ,PS-K,0.05,21,0.068,7.95,1,0.05,0.10,0.05,0.05,0.05,0.05
+AirQ,GEO-T,0.05,,0.091,23.88,7,0.05,0.05,0.05,0.05,0.05,0.05
+AirQ,PS-T,0.10,,0.040,12.36,40,0.10,0.20,0.10,0.10,0.15,0.15
+AirQ,ED-K,0.10,43,0.161,66.64,1,0.20,0.25,0.35,0.15,0.20,0.25
+AirQ,ED-T,0.45,,0.339,102.2,3,0.60,0.55,0.30,0.30,0.40,0.35
+AirQ,SED-K,0.40,174,0.544,76.27,1,0.35,0.30,0.60,0.25,0.25,0.25
+AirQ,SED-T,0.70,,0.570,105.7,1,0.65,0.60,0.60,0.75,0.85,0.60
+METR-LA,ED-K,0.05,10,0.073,7.33,1,0.05,0.10,0.05,0.05,0.05,0.05
+METR-LA,ED-T,0.45,,0.224,36.99,6,0.50,0.55,0.40,0.35,0.55,0.30
+METR-LA,SED-K,0.05,10,0.080,11.28,1,0.05,0.05,0.25,0.05,0.05,0.05
+METR-LA,PS-K,0.05,10,0.069,4.96,1,0.05,0.05,0.05,0.05,0.05,0.05
+METR-LA,PS-T,0.10,,0.017,3.55,72,0.25,0.20,0.05,0.05,0.30,0.05
+METR-LA,SED-T,0.50,,0.291,46.56,18,0.60,0.70,0.95,0.70,0.75,0.70
+METR-LA,GEO-T,0.15,,0.038,3.71,4,0.15,0.55,0.05,0.05,0.05,0.05
+METR-LA,GEO-K,0.05,10,0.082,3.91,1,0.05,0.10,0.05,0.05,0.05,0.10

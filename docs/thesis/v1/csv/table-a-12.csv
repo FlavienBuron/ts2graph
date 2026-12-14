@@ -1,0 +1,7 @@
+Dataset,Graph,Training seed / 42,Training seed / 43,Training seed / 44,Training seed / 45,Training seed / 46,Mean,SD
+AirQ,GEO-K from file,16.596,16.597,16.594,16.595,16.597,16.596,0.001
+AirQ,"GEO-K, backbone edges weighted 1, others 0.5",16.257,16.257,16.256,16.256,16.259,16.257,0.001
+AirQ,Difference from GEO-K,-0.339,-0.340,-0.339,-0.339,-0.338,-0.339,0.001
+METR-LA,ED-K from file,4.777,4.780,4.778,4.777,4.779,4.778,0.001
+METR-LA,"ED-K, backbone edges weighted 1, others 0.5",4.589,4.590,4.593,4.589,4.591,4.590,0.002
+METR-LA,Difference from ED-K,-0.187,-0.190,-0.186,-0.188,-0.188,-0.188,0.001

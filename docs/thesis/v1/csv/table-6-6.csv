@@ -1,0 +1,41 @@
+Dataset,Graph,Edges,No edge,MAE,Reference,ΔMAE,Benefit kept (%)
+AirQ,GEO-K from file,1447,0,16.596,GEO-K (thesis) 16.596,0.000,
+AirQ,Empty graph from file,0,437,38.530,Empty (thesis) 38.530,0.000,
+AirQ,Backbone of two graphs,1045,2,17.059,GEO-K 16.596,0.463,97.9
+AirQ,Backbone of three graphs,960,17,17.479,GEO-K 16.596,0.883,96.0
+AirQ,Backbone of four graphs (core),871,42,18.504,GEO-K 16.596,1.908,91.3
+AirQ,Backbone of five graphs,869,42,18.518,GEO-K 16.596,1.922,91.2
+AirQ,"Backbone (core), isolated nodes reconnected",909,0,17.380,GEO-K 16.596,0.784,96.4
+AirQ,Backbone plus the edges of GEO-K at its isolated nodes,1082,0,17.016,GEO-K 16.596,0.420,98.1
+AirQ,"Random edges of GEO-K, as many as the backbone",871,1.8,19.269 ± 0.275,GEO-K 16.596,2.673,87.8
+AirQ,GEO-K without these random edges,576,16.8,21.888 ± 0.540,GEO-K 16.596,5.292,75.9
+AirQ,GEO-K without the backbone,576,59,27.947,GEO-K 16.596,11.351,48.2
+AirQ,PS-K without the backbone,970,15,23.928,PS-K 17.166,6.762,68.4
+AirQ,GEO-T without the backbone,1971,64,24.314,GEO-T 17.370,6.944,67.2
+AirQ,PS-T without the backbone,2897,76,23.895,PS-T 18.774,5.121,74.1
+AirQ,ED-K without the backbone,15166,0,25.552,ED-K 23.409,2.143,85.8
+AirQ,Pairs in at least two of the four graphs,2746,0,16.925,GEO-K 16.596,0.329,98.5
+AirQ,Pairs in at least three of the four graphs,1484,11,16.846,GEO-K 16.596,0.250,98.9
+AirQ,"Geographically nearest pairs, as many as the backbone",871,103,22.845,GEO-K 16.596,6.249,71.5
+AirQ,"GEO-K, backbone edges weighted 1, others 0.5",1447,0,16.257,GEO-K 16.596,-0.339,101.5
+AirQ,"GEO-K, random edges (as many as the backbone) weighted 1, others 0.5",1447,0,16.905 ± 0.101,GEO-K 16.596,0.309,98.6
+METR-LA,ED-K from file,911,0,4.777,ED-K (thesis) 4.777,0.000,
+METR-LA,Empty graph from file,0,207,8.476,Empty (thesis) 8.476,0.000,
+METR-LA,Backbone of two graphs,500,0,5.001,ED-K 4.777,0.224,93.9
+METR-LA,Backbone of three graphs,290,23,5.260,ED-K 4.777,0.483,86.9
+METR-LA,Backbone of four graphs (core),221,53,5.602,ED-K 4.777,0.825,77.7
+METR-LA,Backbone of five graphs,201,57,5.631,ED-K 4.777,0.854,76.9
+METR-LA,"Backbone (core), isolated nodes reconnected",268,0,5.155,ED-K 4.777,0.378,89.8
+METR-LA,Backbone plus the edges of ED-K at its isolated nodes,614,0,4.884,ED-K 4.777,0.107,97.1
+METR-LA,"Random edges of ED-K, as many as the backbone",221,25.4,6.404 ± 0.097,ED-K 4.777,1.627,56.0
+METR-LA,ED-K without these random edges,690,0,5.060 ± 0.075,ED-K 4.777,0.283,92.3
+METR-LA,ED-K without the backbone,690,0,5.904,ED-K 4.777,1.127,69.5
+METR-LA,SED-K without the backbone,428,35,7.549,SED-K 5.181,2.368,28.1
+METR-LA,ED-T without the backbone,4301,27,6.716,ED-T 5.316,1.400,55.7
+METR-LA,PS-K without the backbone,618,0,6.419,PS-K 5.470,0.949,68.4
+METR-LA,PS-T without the backbone,182,101,7.410,PS-T 5.666,1.744,37.9
+METR-LA,Pairs in at least two of the four graphs,754,0,4.788,ED-K 4.777,0.011,99.7
+METR-LA,Pairs in at least three of the four graphs,366,23,5.219,ED-K 4.777,0.442,88.1
+METR-LA,"Geographically nearest pairs, as many as the backbone",221,48,7.672,ED-K 4.777,2.895,21.7
+METR-LA,"ED-K, backbone edges weighted 1, others 0.5",911,0,4.589,ED-K 4.777,-0.187,105.1
+METR-LA,"ED-K, random edges (as many as the backbone) weighted 1, others 0.5",911,0,4.836 ± 0.031,ED-K 4.777,0.059,98.4

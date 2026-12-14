@@ -1,0 +1,8 @@
+Row,Four graphs,Four graphs [in brackets],Three graphs,Three graphs [in brackets],Two graphs,Two graphs [in brackets],One graph,One graph [in brackets]
+Edges,221,,145,,388,,707,
+Geographic distance available (%),97.3,,89.7,,61.3,,53.3,
+Ratio to all node pairs (34.6%),2.82,,2.59,,1.78,,1.54,
+Geographic distance,3756,6.8,4518,11.7,5514,21.7,6430,31.5
+Pearson dissimilarity,0.156,0.6,0.277,1.9,0.522,12.1,0.578,17.5
+Euclidean distance,837,4.5,949,6.8,947,6.7,1186,14.6
+Sliding Euclidean distance,820,8.2,921,12.8,819,8.1,998,17.8

@@ -1,0 +1,50 @@
+{
+ "sweep_metrics.csv": {
+  "rows": 336,
+  "source": "tables/pred_secondary.csv",
+  "note": "main condition: RMSE, RMSE/MAE, MRE, Pearson correlation and C_b at every s",
+  "written": "2026-12-14"
+ },
+ "rob_sweeps.csv": {
+  "rows": 2352,
+  "source": "open_questions_outputs/oq0_runs.csv (search = grid)",
+  "note": "test MAE of every grid run in the seven missingness conditions",
+  "written": "2026-12-14"
+ },
+ "node_overlap_stats.csv": {
+  "rows": 40,
+  "source": "figures/ann_node_overlap.html",
+  "note": "box statistics of Figure O.5: mean, median, quartiles, 10th and 90th percentiles",
+  "written": "2026-12-14"
+ },
+ "edges.csv": {
+  "rows": 33237,
+  "source": "backbone_export/ (core, edges common to all five graphs, each graph without the core)",
+  "note": "edges of the five selected graphs of each dataset (Table 6.3) as unordered node pairs",
+  "written": "2026-12-14"
+ },
+ "topology_sweeps.csv": {
+  "rows": 304,
+  "source": "robustness_outputs/rob_mae_sweeps.csv",
+  "note": "seven topology measures at the 19 intermediate levels, main condition (30% MCAR blocks); path length of GEO-K and GEO-T of METR-LA left empty, as in Figure O.8",
+  "written": "2026-12-14"
+ },
+ "graphs_conditions.csv": {
+  "rows": 220,
+  "source": "robustness_outputs/rob_within.csv",
+  "note": "each selected graph compared with the same construction at 30% MCAR blocks and at the previous level, at the s of the main condition and at the lowest-MAE s",
+  "written": "2026-12-14"
+ },
+ "corr_stability.csv": {
+  "rows": 224,
+  "source": "robustness_outputs/rob_corr_stability.csv",
+  "note": "range of the raw and partial Spearman coefficients across the levels of each mechanism; partial range only where defined at two levels or more",
+  "written": "2026-12-14"
+ },
+ "nodes.csv": {
+  "rows": 644,
+  "source": "AirQ: the stations table of full437.h5, as plotted in analysis.ipynb (cell 38, node index in the hover text); METR-LA: graph_sensor_locations.csv of the METR-LA data (DCRNN), the sensor_locations_la.csv of the notebook",
+  "note": "longitude and latitude of the 437 stations and 207 sensors, in the node order of the adjacency matrices; checked through the distances of Tables O.12 and O.14",
+  "written": "2026-12-14"
+ }
+}

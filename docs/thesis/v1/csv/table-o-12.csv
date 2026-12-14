@@ -1,0 +1,13 @@
+Dataset,Graphs,Edges,Distance (km) / Median,Distance (km) / 90th pct.,Same city (%),Road route (%)
+AirQ,Four (core),871,12.2,30.9,87.4,
+AirQ,Three,613,23.0,40.0,76.3,
+AirQ,Two,1262,32.8,65.2,64.3,
+AirQ,One,2051,56.8,109.7,37.2,
+AirQ,GEO-K without the core,576,28.2,88.1,69.8,
+AirQ,All node pairs,95266,422.3,1932.4,4.0,
+METR-LA,Four (core),221,1.1,2.8,,97.3
+METR-LA,Three,145,2.1,8.5,,89.7
+METR-LA,Two,388,4.7,16.0,,61.3
+METR-LA,One,707,6.9,19.4,,53.3
+METR-LA,ED-K without the core,690,5.4,18.1,,60.6
+METR-LA,All node pairs,21321,10.3,22.5,,34.6
