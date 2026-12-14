@@ -1,0 +1,241 @@
+Dataset,Measure,series,x,y,value
+AirQ,jaccard,10th percentile,,GEO-K vs PS-K,0.230769
+AirQ,jaccard,first quartile,,GEO-K vs PS-K,0.363636
+AirQ,jaccard,median,,GEO-K vs PS-K,0.5
+AirQ,jaccard,third quartile,,GEO-K vs PS-K,0.625
+AirQ,jaccard,90th percentile,,GEO-K vs PS-K,0.777778
+AirQ,jaccard,10th percentile,,GEO-K vs GEO-T,0.203077
+AirQ,jaccard,first quartile,,GEO-K vs GEO-T,0.32
+AirQ,jaccard,median,,GEO-K vs GEO-T,0.5
+AirQ,jaccard,third quartile,,GEO-K vs GEO-T,0.714286
+AirQ,jaccard,90th percentile,,GEO-K vs GEO-T,0.888889
+AirQ,jaccard,10th percentile,,GEO-K vs PS-T,0.125
+AirQ,jaccard,first quartile,,GEO-K vs PS-T,0.1875
+AirQ,jaccard,median,,GEO-K vs PS-T,0.277778
+AirQ,jaccard,third quartile,,GEO-K vs PS-T,0.411765
+AirQ,jaccard,90th percentile,,GEO-K vs PS-T,0.583333
+AirQ,jaccard,10th percentile,,PS-K vs GEO-T,0.160455
+AirQ,jaccard,first quartile,,PS-K vs GEO-T,0.282609
+AirQ,jaccard,median,,PS-K vs GEO-T,0.428571
+AirQ,jaccard,third quartile,,PS-K vs GEO-T,0.583333
+AirQ,jaccard,90th percentile,,PS-K vs GEO-T,0.75
+AirQ,jaccard,10th percentile,,PS-K vs PS-T,0.177692
+AirQ,jaccard,first quartile,,PS-K vs PS-T,0.277778
+AirQ,jaccard,median,,PS-K vs PS-T,0.37931
+AirQ,jaccard,third quartile,,PS-K vs PS-T,0.5
+AirQ,jaccard,90th percentile,,PS-K vs PS-T,0.7
+AirQ,jaccard,10th percentile,,GEO-T vs PS-T,0.1
+AirQ,jaccard,first quartile,,GEO-T vs PS-T,0.277778
+AirQ,jaccard,median,,GEO-T vs PS-T,0.470588
+AirQ,jaccard,third quartile,,GEO-T vs PS-T,0.65
+AirQ,jaccard,90th percentile,,GEO-T vs PS-T,0.791085
+AirQ,jaccard,10th percentile,,GEO-K vs ED-K,0.04
+AirQ,jaccard,first quartile,,GEO-K vs ED-K,0.08
+AirQ,jaccard,median,,GEO-K vs ED-K,0.104167
+AirQ,jaccard,third quartile,,GEO-K vs ED-K,0.130435
+AirQ,jaccard,90th percentile,,GEO-K vs ED-K,0.156863
+AirQ,jaccard,10th percentile,,PS-K vs ED-K,0.058483
+AirQ,jaccard,first quartile,,PS-K vs ED-K,0.108108
+AirQ,jaccard,median,,PS-K vs ED-K,0.131148
+AirQ,jaccard,third quartile,,PS-K vs ED-K,0.169231
+AirQ,jaccard,90th percentile,,PS-K vs ED-K,0.205479
+AirQ,jaccard,10th percentile,,GEO-T vs ED-K,0.024266
+AirQ,jaccard,first quartile,,GEO-T vs ED-K,0.08
+AirQ,jaccard,median,,GEO-T vs ED-K,0.14
+AirQ,jaccard,third quartile,,GEO-T vs ED-K,0.285714
+AirQ,jaccard,90th percentile,,GEO-T vs ED-K,0.413725
+AirQ,jaccard,10th percentile,,PS-T vs ED-K,0.015529
+AirQ,jaccard,first quartile,,PS-T vs ED-K,0.086957
+AirQ,jaccard,median,,PS-T vs ED-K,0.26087
+AirQ,jaccard,third quartile,,PS-T vs ED-K,0.404255
+AirQ,jaccard,90th percentile,,PS-T vs ED-K,0.515625
+AirQ,jaccard,mean,0.499565,GEO-K vs PS-K,
+AirQ,jaccard,mean,0.529108,GEO-K vs GEO-T,
+AirQ,jaccard,mean,0.312757,GEO-K vs PS-T,
+AirQ,jaccard,mean,0.43673,PS-K vs GEO-T,
+AirQ,jaccard,mean,0.404502,PS-K vs PS-T,
+AirQ,jaccard,mean,0.459284,GEO-T vs PS-T,
+AirQ,jaccard,mean,0.10374,GEO-K vs ED-K,
+AirQ,jaccard,mean,0.136378,PS-K vs ED-K,
+AirQ,jaccard,mean,0.186036,GEO-T vs ED-K,
+AirQ,jaccard,mean,0.255344,PS-T vs ED-K,
+AirQ,overlap,10th percentile,,GEO-K vs PS-K,0.428571
+AirQ,overlap,first quartile,,GEO-K vs PS-K,0.625
+AirQ,overlap,median,,GEO-K vs PS-K,0.8
+AirQ,overlap,third quartile,,GEO-K vs PS-K,1.0
+AirQ,overlap,90th percentile,,GEO-K vs PS-K,1.0
+AirQ,overlap,10th percentile,,GEO-K vs GEO-T,0.875
+AirQ,overlap,first quartile,,GEO-K vs GEO-T,1.0
+AirQ,overlap,median,,GEO-K vs GEO-T,1.0
+AirQ,overlap,third quartile,,GEO-K vs GEO-T,1.0
+AirQ,overlap,90th percentile,,GEO-K vs GEO-T,1.0
+AirQ,overlap,10th percentile,,GEO-K vs PS-T,0.4
+AirQ,overlap,first quartile,,GEO-K vs PS-T,0.8
+AirQ,overlap,median,,GEO-K vs PS-T,1.0
+AirQ,overlap,third quartile,,GEO-K vs PS-T,1.0
+AirQ,overlap,90th percentile,,GEO-K vs PS-T,1.0
+AirQ,overlap,10th percentile,,PS-K vs GEO-T,0.555556
+AirQ,overlap,first quartile,,PS-K vs GEO-T,0.714286
+AirQ,overlap,median,,PS-K vs GEO-T,0.9
+AirQ,overlap,third quartile,,PS-K vs GEO-T,1.0
+AirQ,overlap,90th percentile,,PS-K vs GEO-T,1.0
+AirQ,overlap,10th percentile,,PS-K vs PS-T,0.75
+AirQ,overlap,first quartile,,PS-K vs PS-T,0.916667
+AirQ,overlap,median,,PS-K vs PS-T,1.0
+AirQ,overlap,third quartile,,PS-K vs PS-T,1.0
+AirQ,overlap,90th percentile,,PS-K vs PS-T,1.0
+AirQ,overlap,10th percentile,,GEO-T vs PS-T,0.42381
+AirQ,overlap,first quartile,,GEO-T vs PS-T,0.8
+AirQ,overlap,median,,GEO-T vs PS-T,0.9375
+AirQ,overlap,third quartile,,GEO-T vs PS-T,1.0
+AirQ,overlap,90th percentile,,GEO-T vs PS-T,1.0
+AirQ,overlap,10th percentile,,GEO-K vs ED-K,0.666667
+AirQ,overlap,first quartile,,GEO-K vs ED-K,0.833333
+AirQ,overlap,median,,GEO-K vs ED-K,1.0
+AirQ,overlap,third quartile,,GEO-K vs ED-K,1.0
+AirQ,overlap,90th percentile,,GEO-K vs ED-K,1.0
+AirQ,overlap,10th percentile,,PS-K vs ED-K,0.833333
+AirQ,overlap,first quartile,,PS-K vs ED-K,1.0
+AirQ,overlap,median,,PS-K vs ED-K,1.0
+AirQ,overlap,third quartile,,PS-K vs ED-K,1.0
+AirQ,overlap,90th percentile,,PS-K vs ED-K,1.0
+AirQ,overlap,10th percentile,,GEO-T vs ED-K,0.578947
+AirQ,overlap,first quartile,,GEO-T vs ED-K,0.8
+AirQ,overlap,median,,GEO-T vs ED-K,0.97619
+AirQ,overlap,third quartile,,GEO-T vs ED-K,1.0
+AirQ,overlap,90th percentile,,GEO-T vs ED-K,1.0
+AirQ,overlap,10th percentile,,PS-T vs ED-K,0.688079
+AirQ,overlap,first quartile,,PS-T vs ED-K,0.833333
+AirQ,overlap,median,,PS-T vs ED-K,0.964286
+AirQ,overlap,third quartile,,PS-T vs ED-K,1.0
+AirQ,overlap,90th percentile,,PS-T vs ED-K,1.0
+AirQ,overlap,mean,0.756848,GEO-K vs PS-K,
+AirQ,overlap,mean,0.952388,GEO-K vs GEO-T,
+AirQ,overlap,mean,0.830289,GEO-K vs PS-T,
+AirQ,overlap,mean,0.82751,PS-K vs GEO-T,
+AirQ,overlap,mean,0.897729,PS-K vs PS-T,
+AirQ,overlap,mean,0.826721,GEO-T vs PS-T,
+AirQ,overlap,mean,0.900512,GEO-K vs ED-K,
+AirQ,overlap,mean,0.953053,PS-K vs ED-K,
+AirQ,overlap,mean,0.853989,GEO-T vs ED-K,
+AirQ,overlap,mean,0.857517,PS-T vs ED-K,
+METR-LA,jaccard,10th percentile,,ED-K vs SED-K,0.25
+METR-LA,jaccard,first quartile,,ED-K vs SED-K,0.375
+METR-LA,jaccard,median,,ED-K vs SED-K,0.5
+METR-LA,jaccard,third quartile,,ED-K vs SED-K,0.666667
+METR-LA,jaccard,90th percentile,,ED-K vs SED-K,0.714286
+METR-LA,jaccard,10th percentile,,ED-K vs PS-K,0.128261
+METR-LA,jaccard,first quartile,,ED-K vs PS-K,0.226496
+METR-LA,jaccard,median,,ED-K vs PS-K,0.416667
+METR-LA,jaccard,third quartile,,ED-K vs PS-K,0.6
+METR-LA,jaccard,90th percentile,,ED-K vs PS-K,0.714286
+METR-LA,jaccard,10th percentile,,ED-K vs PS-T,0.0
+METR-LA,jaccard,first quartile,,ED-K vs PS-T,0.081169
+METR-LA,jaccard,median,,ED-K vs PS-T,0.285714
+METR-LA,jaccard,third quartile,,ED-K vs PS-T,0.555556
+METR-LA,jaccard,90th percentile,,ED-K vs PS-T,0.714286
+METR-LA,jaccard,10th percentile,,SED-K vs PS-K,0.0
+METR-LA,jaccard,first quartile,,SED-K vs PS-K,0.111111
+METR-LA,jaccard,median,,SED-K vs PS-K,0.25
+METR-LA,jaccard,third quartile,,SED-K vs PS-K,0.4
+METR-LA,jaccard,90th percentile,,SED-K vs PS-K,0.571429
+METR-LA,jaccard,10th percentile,,SED-K vs PS-T,0.0
+METR-LA,jaccard,first quartile,,SED-K vs PS-T,0.0
+METR-LA,jaccard,median,,SED-K vs PS-T,0.263158
+METR-LA,jaccard,third quartile,,SED-K vs PS-T,0.5
+METR-LA,jaccard,90th percentile,,SED-K vs PS-T,0.685714
+METR-LA,jaccard,10th percentile,,PS-K vs PS-T,0.0
+METR-LA,jaccard,first quartile,,PS-K vs PS-T,0.125
+METR-LA,jaccard,median,,PS-K vs PS-T,0.333333
+METR-LA,jaccard,third quartile,,PS-K vs PS-T,0.636364
+METR-LA,jaccard,90th percentile,,PS-K vs PS-T,0.75
+METR-LA,jaccard,10th percentile,,ED-K vs ED-T,0.086138
+METR-LA,jaccard,first quartile,,ED-K vs ED-T,0.111894
+METR-LA,jaccard,median,,ED-K vs ED-T,0.177778
+METR-LA,jaccard,third quartile,,ED-K vs ED-T,0.375
+METR-LA,jaccard,90th percentile,,ED-K vs ED-T,0.68
+METR-LA,jaccard,10th percentile,,SED-K vs ED-T,0.053053
+METR-LA,jaccard,first quartile,,SED-K vs ED-T,0.070926
+METR-LA,jaccard,median,,SED-K vs ED-T,0.134021
+METR-LA,jaccard,third quartile,,SED-K vs ED-T,0.363636
+METR-LA,jaccard,90th percentile,,SED-K vs ED-T,0.6
+METR-LA,jaccard,10th percentile,,ED-T vs PS-K,0.04793
+METR-LA,jaccard,first quartile,,ED-T vs PS-K,0.071008
+METR-LA,jaccard,median,,ED-T vs PS-K,0.152542
+METR-LA,jaccard,third quartile,,ED-T vs PS-K,0.307895
+METR-LA,jaccard,90th percentile,,ED-T vs PS-K,0.5
+METR-LA,jaccard,10th percentile,,ED-T vs PS-T,0.0
+METR-LA,jaccard,first quartile,,ED-T vs PS-T,0.0
+METR-LA,jaccard,median,,ED-T vs PS-T,0.083333
+METR-LA,jaccard,third quartile,,ED-T vs PS-T,0.333333
+METR-LA,jaccard,90th percentile,,ED-T vs PS-T,0.61
+METR-LA,jaccard,mean,0.495242,ED-K vs SED-K,
+METR-LA,jaccard,mean,0.425414,ED-K vs PS-K,
+METR-LA,jaccard,mean,0.334492,ED-K vs PS-T,
+METR-LA,jaccard,mean,0.280425,SED-K vs PS-K,
+METR-LA,jaccard,mean,0.315079,SED-K vs PS-T,
+METR-LA,jaccard,mean,0.370266,PS-K vs PS-T,
+METR-LA,jaccard,mean,0.285082,ED-K vs ED-T,
+METR-LA,jaccard,mean,0.2387,SED-K vs ED-T,
+METR-LA,jaccard,mean,0.214095,ED-T vs PS-K,
+METR-LA,jaccard,mean,0.207278,ED-T vs PS-T,
+METR-LA,overlap,10th percentile,,ED-K vs SED-K,0.5
+METR-LA,overlap,first quartile,,ED-K vs SED-K,0.718254
+METR-LA,overlap,median,,ED-K vs SED-K,0.8
+METR-LA,overlap,third quartile,,ED-K vs SED-K,1.0
+METR-LA,overlap,90th percentile,,ED-K vs SED-K,1.0
+METR-LA,overlap,10th percentile,,ED-K vs PS-K,0.333333
+METR-LA,overlap,first quartile,,ED-K vs PS-K,0.5
+METR-LA,overlap,median,,ED-K vs PS-K,0.666667
+METR-LA,overlap,third quartile,,ED-K vs PS-K,0.833333
+METR-LA,overlap,90th percentile,,ED-K vs PS-K,1.0
+METR-LA,overlap,10th percentile,,ED-K vs PS-T,0.0
+METR-LA,overlap,first quartile,,ED-K vs PS-T,0.5
+METR-LA,overlap,median,,ED-K vs PS-T,0.875
+METR-LA,overlap,third quartile,,ED-K vs PS-T,1.0
+METR-LA,overlap,90th percentile,,ED-K vs PS-T,1.0
+METR-LA,overlap,10th percentile,,SED-K vs PS-K,0.0
+METR-LA,overlap,first quartile,,SED-K vs PS-K,0.25
+METR-LA,overlap,median,,SED-K vs PS-K,0.5
+METR-LA,overlap,third quartile,,SED-K vs PS-K,0.8
+METR-LA,overlap,90th percentile,,SED-K vs PS-K,1.0
+METR-LA,overlap,10th percentile,,SED-K vs PS-T,0.0
+METR-LA,overlap,first quartile,,SED-K vs PS-T,0.0
+METR-LA,overlap,median,,SED-K vs PS-T,0.75
+METR-LA,overlap,third quartile,,SED-K vs PS-T,1.0
+METR-LA,overlap,90th percentile,,SED-K vs PS-T,1.0
+METR-LA,overlap,10th percentile,,PS-K vs PS-T,0.0
+METR-LA,overlap,first quartile,,PS-K vs PS-T,0.666667
+METR-LA,overlap,median,,PS-K vs PS-T,1.0
+METR-LA,overlap,third quartile,,PS-K vs PS-T,1.0
+METR-LA,overlap,90th percentile,,PS-K vs PS-T,1.0
+METR-LA,overlap,10th percentile,,ED-K vs ED-T,0.857143
+METR-LA,overlap,first quartile,,ED-K vs ED-T,1.0
+METR-LA,overlap,median,,ED-K vs ED-T,1.0
+METR-LA,overlap,third quartile,,ED-K vs ED-T,1.0
+METR-LA,overlap,90th percentile,,ED-K vs ED-T,1.0
+METR-LA,overlap,10th percentile,,SED-K vs ED-T,0.690196
+METR-LA,overlap,first quartile,,SED-K vs ED-T,0.866071
+METR-LA,overlap,median,,SED-K vs ED-T,1.0
+METR-LA,overlap,third quartile,,SED-K vs ED-T,1.0
+METR-LA,overlap,90th percentile,,SED-K vs ED-T,1.0
+METR-LA,overlap,10th percentile,,ED-T vs PS-K,0.471429
+METR-LA,overlap,first quartile,,ED-T vs PS-K,0.714286
+METR-LA,overlap,median,,ED-T vs PS-K,0.875
+METR-LA,overlap,third quartile,,ED-T vs PS-K,1.0
+METR-LA,overlap,90th percentile,,ED-T vs PS-K,1.0
+METR-LA,overlap,10th percentile,,ED-T vs PS-T,0.0
+METR-LA,overlap,first quartile,,ED-T vs PS-T,0.0
+METR-LA,overlap,median,,ED-T vs PS-T,1.0
+METR-LA,overlap,third quartile,,ED-T vs PS-T,1.0
+METR-LA,overlap,90th percentile,,ED-T vs PS-T,1.0
+METR-LA,overlap,mean,0.810969,ED-K vs SED-K,
+METR-LA,overlap,mean,0.646823,ED-K vs PS-K,
+METR-LA,overlap,mean,0.6845,ED-K vs PS-T,
+METR-LA,overlap,mean,0.547837,SED-K vs PS-K,
+METR-LA,overlap,mean,0.609491,SED-K vs PS-T,
+METR-LA,overlap,mean,0.737644,PS-K vs PS-T,
+METR-LA,overlap,mean,0.954079,ED-K vs ED-T,
+METR-LA,overlap,mean,0.91271,SED-K vs ED-T,
+METR-LA,overlap,mean,0.80145,ED-T vs PS-K,
+METR-LA,overlap,mean,0.688373,ED-T vs PS-T,

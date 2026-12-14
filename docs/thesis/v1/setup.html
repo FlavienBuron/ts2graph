@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data and setup · Online appendix v1 · ts2graph</title>
+<meta name="description" content="The datasets (Section 5.1.2), the intervals removed by the aligned blocks (Annex A.1) and the properties of the constructions that the analysis of Chapter 6 uses (Annex A.2).">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/thesis.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="breadcrumb"><a href="../../index.html">&#8678; Dashboard</a></nav>
+<header>
+<p class="kicker">Online appendix v1 · Mapping Multivariate Time Series into Graphs for Imputation</p>
+<h1>Data and setup</h1>
+</header>
+<nav class="pages" aria-label="Pages of the online appendix"><a href="index.html">Home</a><a href="setup.html" aria-current="page">Data and setup</a><a href="sweeps.html">Selection and sweeps</a><a href="robustness.html">Robustness</a><a href="edges.html">Edges and the core</a><a href="topology.html">Topology</a><a href="additional.html">Additional experiments</a><a href="../../index.html" class="ext">Exploratory runs (earlier setup)</a></nav>
+<main id="main">
+<p class="lead">The datasets (Section 5.1.2), the intervals removed by the aligned blocks (Annex A.1) and the properties of the constructions that the analysis of Chapter 6 uses (Annex A.2).</p>
+<nav class="toc" aria-label="Items on this page"><a href="#table-5-1">Table 5.1</a> <a href="#table-a-1">Table A.1</a> <a href="#table-a-2">Table A.2</a> <a href="#table-a-3">Table A.3</a> <a href="#table-a-4">Table A.4</a> <a href="#table-a-5">Table A.5</a></nav>
+<section class="item" id="table-5-1" data-label="tab:datasets"><div class="item-head"><h2><a class="num" href="#table-5-1">Table 5.1</a> <span class="short">Datasets.</span></h2><span class="badge pdf" title="Printed in the thesis">In the PDF</span></div><p class="caption">Datasets. Sensors: number of series. Missing: share of the entries that are missing in the original data; on METR-LA, zero speeds are counted as missing.</p><div class="view" data-view="table"><div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Dataset"><strong>Dataset</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by Sensors"><strong>Sensors</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-l sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by Sampling"><strong>Sampling</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-l sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by Period"><strong>Period</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="4" scope="col" aria-sort="none"><button type="button" title="Sort by Time steps"><strong>Time steps</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="5" scope="col" aria-sort="none"><button type="button" title="Sort by Missing"><strong>Missing</strong><span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">AirQ</th>
+<td class="a-r" data-v="437">437</td>
+<td class="a-l">1 hour</td>
+<td class="a-l">May 2014 to April 2015</td>
+<td class="a-r" data-v="8760">8,760</td>
+<td class="a-r" data-v="25.67">25.67%</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">METR-LA</th>
+<td class="a-r" data-v="207">207</td>
+<td class="a-l">5 minutes</td>
+<td class="a-l">March to June 2012</td>
+<td class="a-r" data-v="34272">34,272</td>
+<td class="a-r" data-v="8.11">8.11%</td>
+</tr>
+</tbody>
+</table></div></div><div class="downloads"><a class="action small" href="csv/table-5-1.csv" download>CSV</a></div></section>
+<section class="item" id="table-a-1" data-label="tab:ann-impl-intervals"><div class="item-head"><h2><a class="num" href="#table-a-1">Table A.1</a> <span class="short">Intervals removed at each aligned-block level.</span></h2><span class="badge pdf" title="Printed in the thesis">In the PDF</span></div><p class="caption">Intervals removed at each aligned-block level. Series: number of series affected at the level, those of the lower levels included. Interval: start and end of the interval drawn at the level, as shares of the series length; each interval covers 25% of the length (8,568 time steps on METR-LA and 2,190 on AirQ). Time steps in: number of time steps of the interval in the training, validation and test periods (on METR-LA, time steps 0 to 24,676, 24,677 to 27,417 and 27,418 to 34,271; on AirQ, the whole series, the months of February, May, August and November, and the months of March, June, September and December, so that the training period contains every interval). The interval of a level is removed from all series affected at that level. On METR-LA, the part of the first interval that lies in the test period (time steps 27,418 to 28,029) is contained in every interval. On AirQ, the evaluated entries lie in March 2015, which the intervals of the 10%, 30% and 60% levels contain. The interval of the 30% level contains the whole of March 2015 and no other test month. Its start and end are not given by the runs; with a length of 2,190 time steps, it starts in January 2015 and contains February 2015. Observed: share of the other series observed at the time steps of the evaluated entries, from the predictions of the runs with the empty graph (Annex A.7.2).</p><div class="view" data-view="table"><div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l" scope="col"></th>
+<th class="a-l" scope="col"></th>
+<th class="a-r" scope="col"></th>
+<th class="a-c" scope="col"></th>
+<th class="a-c" colspan="3" scope="col"><strong>Time steps in</strong></th>
+<th class="a-r" scope="col"></th>
+</tr>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Dataset"><strong>Dataset</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-l sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by Level"><strong>Level</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by Series"><strong>Series</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by Interval"><strong>Interval</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="4" scope="col" aria-sort="none"><button type="button" title="Sort by Time steps in / Training"><strong>Training</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="5" scope="col" aria-sort="none"><button type="button" title="Sort by Time steps in / Validation"><strong>Validation</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="6" scope="col" aria-sort="none"><button type="button" title="Sort by Time steps in / Test"><strong>Test</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="7" scope="col" aria-sort="none"><button type="button" title="Sort by Observed (%)"><strong>Observed (%)</strong><span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">METR-LA</th>
+<td class="a-l" data-v="10">10%</td>
+<td class="a-r" data-v="20">20</td>
+<td class="a-c">0.568–0.818</td>
+<td class="a-r" data-v="5215">5,215</td>
+<td class="a-r" data-v="2741">2,741</td>
+<td class="a-r" data-v="612">612</td>
+<td class="a-r" data-v="88.8">88.8</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">METR-LA</th>
+<td class="a-l" data-v="30">30%</td>
+<td class="a-r" data-v="62">62</td>
+<td class="a-c">0.583–0.833</td>
+<td class="a-r" data-v="4694">4,694</td>
+<td class="a-r" data-v="2741">2,741</td>
+<td class="a-r" data-v="1133">1,133</td>
+<td class="a-r" data-v="68.7">68.7</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">METR-LA</th>
+<td class="a-l" data-v="60">60%</td>
+<td class="a-r" data-v="124">124</td>
+<td class="a-c">0.721–0.971</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="2707">2,707</td>
+<td class="a-r" data-v="5861">5,861</td>
+<td class="a-r" data-v="39.3">39.3</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">METR-LA</th>
+<td class="a-l" data-v="90">90%</td>
+<td class="a-r" data-v="186">186</td>
+<td class="a-c">0.707–0.957</td>
+<td class="a-r" data-v="433">433</td>
+<td class="a-r" data-v="2741">2,741</td>
+<td class="a-r" data-v="5394">5,394</td>
+<td class="a-r" data-v="9.9">9.9</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">AirQ</th>
+<td class="a-l" data-v="10">10%</td>
+<td class="a-r" data-v="43">43</td>
+<td class="a-c">0.712–0.962</td>
+<td class="a-r" data-v="2190">2,190</td>
+<td class="a-r" data-v="672">672</td>
+<td class="a-r" data-v="744">744</td>
+<td class="a-r" data-v="84.8">84.8</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">AirQ</th>
+<td class="a-l" data-v="30">30%</td>
+<td class="a-r" data-v="131">131</td>
+<td class="a-c">–</td>
+<td class="a-r" data-v="2190">2,190</td>
+<td class="a-r" data-v="672">672</td>
+<td class="a-r" data-v="744">744</td>
+<td class="a-r" data-v="59.7">59.7</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">AirQ</th>
+<td class="a-l" data-v="60">60%</td>
+<td class="a-r" data-v="262">262</td>
+<td class="a-c">0.668–0.918</td>
+<td class="a-r" data-v="2190">2,190</td>
+<td class="a-r" data-v="672">672</td>
+<td class="a-r" data-v="774">774</td>
+<td class="a-r" data-v="33.9">33.9</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">AirQ</th>
+<td class="a-l" data-v="90">90%</td>
+<td class="a-r" data-v="393">393</td>
+<td class="a-c">0.384–0.634</td>
+<td class="a-r" data-v="2190">2,190</td>
+<td class="a-r" data-v="720">720</td>
+<td class="a-r" data-v="726">726</td>
+<td class="a-r" data-v="33.9">33.9</td>
+</tr>
+</tbody>
+</table></div></div><div class="downloads"><a class="action small" href="csv/table-a-1.csv" download>CSV</a></div></section>
+<section class="item" id="table-a-2" data-label="tab:ann-obs"><div class="item-head"><h2><a class="num" href="#table-a-2">Table A.2</a> <span class="short">Observations per series and Euclidean distance under the main condition.</span></h2><span class="badge pdf" title="Printed in the thesis">In the PDF</span></div><p class="caption">Observations per series and Euclidean distance under the main condition (MCAR blocks, 30%), in the time steps from which the graphs are constructed (AirQ: the whole series; METR-LA: the training period; Section 5.4). Observations: minimum, median and maximum number of observed time steps of a series. Least observed: number of series whose number of observations is at most the 10th percentile, ties included, and the value of this percentile. No co-obs.: node pairs without co-observed time steps, whose distance is undefined and whose affinity is zero (Equation 4.16). Spearman: rank correlation, over the node pairs with co-observed time steps, between the number of co-observed time steps and the Euclidean distance as computed in the experiments (Computed) or divided by the square root of this number (Divided).</p><div class="view" data-view="table"><div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l" scope="col"></th>
+<th class="a-r" scope="col"></th>
+<th class="a-c" scope="col"></th>
+<th class="a-c" colspan="2" scope="col"><strong>Least observed</strong></th>
+<th class="a-r" scope="col"></th>
+<th class="a-c" colspan="2" scope="col"><strong>Spearman</strong></th>
+</tr>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Dataset"><strong>Dataset</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by Time steps"><strong>Time steps</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by Observations"><strong>Observations</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by Least observed / Series">Series<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="4" scope="col" aria-sort="none"><button type="button" title="Sort by Least observed / At most">At most<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="5" scope="col" aria-sort="none"><button type="button" title="Sort by No co-obs."><strong>No co-obs.</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="6" scope="col" aria-sort="none"><button type="button" title="Sort by Spearman / Computed">Computed<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="7" scope="col" aria-sort="none"><button type="button" title="Sort by Spearman / Divided">Divided<span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">AirQ</th>
+<td class="a-r" data-v="8760">8,760</td>
+<td class="a-c">1,641 / 6,808 / 7,985</td>
+<td class="a-r" data-v="45">45</td>
+<td class="a-r" data-v="2806">2,806</td>
+<td class="a-r" data-v="105">105</td>
+<td class="a-r" data-v="0.303">0.303</td>
+<td class="a-r" data-v="-0.134">−0.134</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">METR-LA</th>
+<td class="a-r" data-v="24677">24,677</td>
+<td class="a-c">14,355 / 17,534 / 18,509</td>
+<td class="a-r" data-v="21">21</td>
+<td class="a-r" data-v="16836">16,836</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="0.161">0.161</td>
+<td class="a-r" data-v="0.103">0.103</td>
+</tr>
+</tbody>
+</table></div></div><div class="downloads"><a class="action small" href="csv/table-a-2.csv" download>CSV</a></div></section>
+<section class="item" id="table-a-3" data-label="tab:ann-ed-norm"><div class="item-head"><h2><a class="num" href="#table-a-3">Table A.3</a> <span class="short">KNN graphs of the Euclidean distance with and without division by the number of co-observed time steps.</span></h2><span class="badge pdf" title="Printed in the thesis">In the PDF</span></div><p class="caption">KNN graphs of the Euclidean distance as computed in the experiments (Comp.) and divided by the square root of the number of co-observed time steps (Div.), under the main condition. <sup>*</sup>Selected ED-K configuration (Table <a href="sweeps.html#table-6-1">6.1</a>); <i>k</i> = 22 on AirQ and <i>k</i> = 10 on METR-LA correspond to <i>s</i> = 0.05. Selections: share of the <i>N</i><i>k</i> selections of the KNN rule, in which each node selects <i>k</i> nodes, that select one of the least-observed series of Table <a href="setup.html#table-a-2">A.2</a>, which are 45 of the 437 AirQ stations (10.3%) and 21 of the 207 METR-LA sensors (10.1%). Max. degree and degree std.: maximum and standard deviation of the degrees of the graph, as in Table <a href="topology.html#table-6-8">6.8</a>. Hubs: number of least-observed series among the 10 nodes of highest degree. Jaccard: Jaccard index of the edge sets of the two graphs.</p><div class="view" data-view="table"><div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l" scope="col"></th>
+<th class="a-l" scope="col"></th>
+<th class="a-c" colspan="2" scope="col"><strong>Selections (%)</strong></th>
+<th class="a-c" colspan="2" scope="col"><strong>Max. degree</strong></th>
+<th class="a-c" colspan="2" scope="col"><strong>Degree std.</strong></th>
+<th class="a-c" colspan="2" scope="col"><strong>Hubs</strong></th>
+<th class="a-r" scope="col"></th>
+</tr>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Dataset"><strong>Dataset</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-l sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by k"><i>k</i><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by Selections (%) / Comp.">Comp.<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by Selections (%) / Div.">Div.<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="4" scope="col" aria-sort="none"><button type="button" title="Sort by Max. degree / Comp.">Comp.<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="5" scope="col" aria-sort="none"><button type="button" title="Sort by Max. degree / Div.">Div.<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="6" scope="col" aria-sort="none"><button type="button" title="Sort by Degree std. / Comp.">Comp.<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="7" scope="col" aria-sort="none"><button type="button" title="Sort by Degree std. / Div.">Div.<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="8" scope="col" aria-sort="none"><button type="button" title="Sort by Hubs / Comp.">Comp.<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="9" scope="col" aria-sort="none"><button type="button" title="Sort by Hubs / Div.">Div.<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="10" scope="col" aria-sort="none"><button type="button" title="Sort by Jaccard"><strong>Jaccard</strong><span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">AirQ</th>
+<td class="a-l" data-v="5">5</td>
+<td class="a-r" data-v="53.5">53.5</td>
+<td class="a-r" data-v="11.9">11.9</td>
+<td class="a-r" data-v="175">175</td>
+<td class="a-r" data-v="31">31</td>
+<td class="a-r" data-v="14.23">14.23</td>
+<td class="a-r" data-v="3.02">3.02</td>
+<td class="a-r" data-v="10">10</td>
+<td class="a-r" data-v="5">5</td>
+<td class="a-r" data-v="0.267">0.267</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">AirQ</th>
+<td class="a-l" data-v="22">22</td>
+<td class="a-r" data-v="57">57.0</td>
+<td class="a-r" data-v="10.3">10.3</td>
+<td class="a-r" data-v="335">335</td>
+<td class="a-r" data-v="106">106</td>
+<td class="a-r" data-v="49.59">49.59</td>
+<td class="a-r" data-v="10.66">10.66</td>
+<td class="a-r" data-v="10">10</td>
+<td class="a-r" data-v="2">2</td>
+<td class="a-r" data-v="0.268">0.268</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">AirQ</th>
+<td class="a-l" data-v="46">46<sup>*</sup></td>
+<td class="a-r" data-v="47.3">47.3</td>
+<td class="a-r" data-v="9.9">9.9</td>
+<td class="a-r" data-v="414">414</td>
+<td class="a-r" data-v="185">185</td>
+<td class="a-r" data-v="67.47">67.47</td>
+<td class="a-r" data-v="19.4">19.40</td>
+<td class="a-r" data-v="10">10</td>
+<td class="a-r" data-v="2">2</td>
+<td class="a-r" data-v="0.352">0.352</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">METR-LA</th>
+<td class="a-l" data-v="6">6<sup>*</sup></td>
+<td class="a-r" data-v="17.7">17.7</td>
+<td class="a-r" data-v="13">13.0</td>
+<td class="a-r" data-v="30">30</td>
+<td class="a-r" data-v="29">29</td>
+<td class="a-r" data-v="4.52">4.52</td>
+<td class="a-r" data-v="4.25">4.25</td>
+<td class="a-r" data-v="5">5</td>
+<td class="a-r" data-v="2">2</td>
+<td class="a-r" data-v="0.85">0.850</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">METR-LA</th>
+<td class="a-l" data-v="10">10</td>
+<td class="a-r" data-v="18.1">18.1</td>
+<td class="a-r" data-v="13.5">13.5</td>
+<td class="a-r" data-v="47">47</td>
+<td class="a-r" data-v="44">44</td>
+<td class="a-r" data-v="7.32">7.32</td>
+<td class="a-r" data-v="6.87">6.87</td>
+<td class="a-r" data-v="5">5</td>
+<td class="a-r" data-v="2">2</td>
+<td class="a-r" data-v="0.856">0.856</td>
+</tr>
+</tbody>
+</table></div></div><div class="downloads"><a class="action small" href="csv/table-a-3.csv" download>CSV</a></div></section>
+<section class="item" id="table-a-4" data-label="tab:ann-edk-edges"><div class="item-head"><h2><a class="num" href="#table-a-4">Table A.4</a> <span class="short">Edges of ED-K on AirQ by the observations of their endpoints.</span></h2><span class="badge pdf" title="Printed in the thesis">In the PDF</span></div><p class="caption">Edges of the selected ED-K graph of AirQ (<i>k</i> = 46) by their endpoints, under the main condition. Least observed: share of the node pairs with at least one endpoint among the 45 least-observed stations of Table <a href="setup.html#table-a-2">A.2</a>. 10 hubs: share of the node pairs with at least one endpoint among the 10 nodes of highest degree of ED-K, which have 395 to 414 neighbors and 1,641 to 1,926 observations, against a median of 6,808 over all stations. Other four graphs: GEO-K, PS-K, GEO-T and PS-T (Table <a href="edges.html#table-6-3">6.3</a>).</p><div class="view" data-view="table"><div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Node pairs"><strong>Node pairs</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by Number"><strong>Number</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by Least observed (%)"><strong>Least observed (%)</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by 10 hubs (%)"><strong>10 hubs (%)</strong><span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">All node pairs</th>
+<td class="a-r" data-v="95266">95,266</td>
+<td class="a-r" data-v="19.6">19.6</td>
+<td class="a-r" data-v="4.5">4.5</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Edges of ED-K</th>
+<td class="a-r" data-v="16035">16,035</td>
+<td class="a-r" data-v="59.9">59.9</td>
+<td class="a-r" data-v="25.2">25.2</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Edges of ED-K in none of the other four graphs</th>
+<td class="a-r" data-v="12025">12,025</td>
+<td class="a-r" data-v="74.2">74.2</td>
+<td class="a-r" data-v="31.5">31.5</td>
+</tr>
+</tbody>
+</table></div></div><div class="downloads"><a class="action small" href="csv/table-a-4.csv" download>CSV</a></div></section>
+<section class="item" id="table-a-5" data-label="tab:ann-geo-indeg"><div class="item-head"><h2><a class="num" href="#table-a-5">Table A.5</a> <span class="short">Degrees of the directed geographic graphs of METR-LA.</span></h2><span class="badge pdf" title="Printed in the thesis">In the PDF</span></div><p class="caption">Degrees of the directed geographic graphs of METR-LA. <sup>*</sup>Selected configuration (Table <a href="sweeps.html#table-6-1">6.1</a>). Edges: directed edges, so that a pair of sensors connected in both directions counts twice; the topology measures of Chapter 6 count such a pair once (Section 5.5.2). Recipr.: share of the edges whose reverse edge is also present. Degree: minimum, median and maximum of the out-degree (Out), the number of sensors to which a sensor passes information, and of the in-degree (In), the number of sensors from which it receives information. In-degree: number of sensors with no incoming edge (0) and with fewer than <i>k</i> incoming edges (&lt;<i>k</i>). In the threshold graph, 13 sensors have no outgoing edge, 2 of which also have no incoming edge.</p><div class="view" data-view="table"><div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l" scope="col"></th>
+<th class="a-r" scope="col"></th>
+<th class="a-r" scope="col"></th>
+<th class="a-r" scope="col"></th>
+<th class="a-r" scope="col"></th>
+<th class="a-c" colspan="2" scope="col"><strong>Degree</strong></th>
+<th class="a-c" colspan="2" scope="col"><strong>In-degree</strong></th>
+</tr>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Graph"><strong>Graph</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by s"><i>s</i><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by k"><i>k</i><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by Edges"><strong>Edges</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="4" scope="col" aria-sort="none"><button type="button" title="Sort by Recipr. (%)"><strong>Recipr. (%)</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="5" scope="col" aria-sort="none"><button type="button" title="Sort by Degree / Out">Out<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="6" scope="col" aria-sort="none"><button type="button" title="Sort by Degree / In">In<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="7" scope="col" aria-sort="none"><button type="button" title="Sort by In-degree / 0">0<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="8" scope="col" aria-sort="none"><button type="button" title="Sort by In-degree / &lt;k">&lt;<i>k</i><span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">GEO-K</th>
+<td class="a-r" data-v="0.05">0.05<sup>*</sup></td>
+<td class="a-r" data-v="10">10</td>
+<td class="a-r" data-v="2065">2,065</td>
+<td class="a-r" data-v="30.9">30.9</td>
+<td class="a-c">7 / 10 / 10</td>
+<td class="a-c">0 / 10 / 23</td>
+<td class="a-r" data-v="1">1</td>
+<td class="a-r" data-v="103">103</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">GEO-K</th>
+<td class="a-r" data-v="0.1">0.10</td>
+<td class="a-r" data-v="21">21</td>
+<td class="a-r" data-v="4225">4,225</td>
+<td class="a-r" data-v="51.3">51.3</td>
+<td class="a-c">7 / 21 / 21</td>
+<td class="a-c">0 / 21 / 39</td>
+<td class="a-r" data-v="1">1</td>
+<td class="a-r" data-v="103">103</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">GEO-K</th>
+<td class="a-r" data-v="0.25">0.25</td>
+<td class="a-r" data-v="52">52</td>
+<td class="a-r" data-v="9459">9,459</td>
+<td class="a-r" data-v="69.1">69.1</td>
+<td class="a-c">7 / 52 / 52</td>
+<td class="a-c">0 / 46 / 98</td>
+<td class="a-r" data-v="1">1</td>
+<td class="a-r" data-v="132">132</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">GEO-K</th>
+<td class="a-r" data-v="0.5">0.50</td>
+<td class="a-r" data-v="103">103</td>
+<td class="a-r" data-v="11528">11,528</td>
+<td class="a-r" data-v="72.4">72.4</td>
+<td class="a-c">7 / 59 / 103</td>
+<td class="a-c">0 / 59 / 104</td>
+<td class="a-r" data-v="1">1</td>
+<td class="a-r" data-v="205">205</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">GEO-T</th>
+<td class="a-r" data-v="0.15">0.15<sup>*</sup></td>
+<td class="a-r">–</td>
+<td class="a-r" data-v="883">883</td>
+<td class="a-r" data-v="17.2">17.2</td>
+<td class="a-c">0 / 4 / 10</td>
+<td class="a-c">0 / 4 / 11</td>
+<td class="a-r" data-v="10">10</td>
+<td class="a-r">–</td>
+</tr>
+</tbody>
+</table></div></div><div class="downloads"><a class="action small" href="csv/table-a-5.csv" download>CSV</a></div></section>
+
+</main>
+<footer><p>Online appendix v1 of the master&#x27;s thesis “Mapping Multivariate Time Series into Graphs for Imputation” by Flavien Buron · DOI to be assigned · built on 2026-12-14 from the thesis build of 2026-12-14.</p><p>Every table can be sorted by a click on a column header and downloaded as CSV. In the CSV files, empty cells stand for “–” in the tables. Charts: hover for the values, drag to zoom (double-click to reset), click a legend entry to hide a series.</p></footer>
+<script src="assets/thesis.js"></script>
+</body>
+</html>

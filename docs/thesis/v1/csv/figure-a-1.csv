@@ -1,0 +1,113 @@
+series,x,y,value
+,Density,GEO-K (0.05),
+,Degree std,GEO-K (0.05),0.073
+,Conn. ratio,GEO-K (0.05),0.045
+,Clustering,GEO-K (0.05),-0.002
+,Alg. conn.,GEO-K (0.05),-0.008
+,Path length,GEO-K (0.05),0.005
+,Components,GEO-K (0.05),-0.045
+,Density,PS-K (0.05),
+,Degree std,PS-K (0.05),
+,Conn. ratio,PS-K (0.05),
+,Clustering,PS-K (0.05),
+,Alg. conn.,PS-K (0.05),
+,Path length,PS-K (0.05),
+,Components,PS-K (0.05),
+,Density,GEO-T (0.05),
+,Degree std,GEO-T (0.05),
+,Conn. ratio,GEO-T (0.05),
+,Clustering,GEO-T (0.05),
+,Alg. conn.,GEO-T (0.05),
+,Path length,GEO-T (0.05),
+,Components,GEO-T (0.05),
+,Density,PS-T (0.10),0.297
+,Degree std,PS-T (0.10),-0.088
+,Conn. ratio,PS-T (0.10),-0.008
+,Clustering,PS-T (0.10),0.025
+,Alg. conn.,PS-T (0.10),-0.033
+,Path length,PS-T (0.10),0.274
+,Components,PS-T (0.10),0.008
+,Density,ED-K (0.10),
+,Degree std,ED-K (0.10),-0.868
+,Conn. ratio,ED-K (0.10),
+,Clustering,ED-K (0.10),
+,Alg. conn.,ED-K (0.10),0.03
+,Path length,ED-K (0.10),
+,Components,ED-K (0.10),
+,Density,ED-T (0.45),
+,Degree std,ED-T (0.45),-0.978
+,Conn. ratio,ED-T (0.45),-0.564
+,Clustering,ED-T (0.45),-0.144
+,Alg. conn.,ED-T (0.45),0.305
+,Path length,ED-T (0.45),-0.128
+,Components,ED-T (0.45),0.564
+,Density,SED-K (0.40),
+,Degree std,SED-K (0.40),-0.541
+,Conn. ratio,SED-K (0.40),
+,Clustering,SED-K (0.40),0.203
+,Alg. conn.,SED-K (0.40),0.91
+,Path length,SED-K (0.40),
+,Components,SED-K (0.40),
+,Density,SED-T (0.70),
+,Degree std,SED-T (0.70),-0.69
+,Conn. ratio,SED-T (0.70),
+,Clustering,SED-T (0.70),0.972
+,Alg. conn.,SED-T (0.70),0.281
+,Path length,SED-T (0.70),
+,Components,SED-T (0.70),
+,Density,ED-K (0.05),
+,Degree std,ED-K (0.05),
+,Conn. ratio,ED-K (0.05),
+,Clustering,ED-K (0.05),
+,Alg. conn.,ED-K (0.05),
+,Path length,ED-K (0.05),
+,Components,ED-K (0.05),
+,Density,SED-K (0.05),
+,Degree std,SED-K (0.05),
+,Conn. ratio,SED-K (0.05),
+,Clustering,SED-K (0.05),
+,Alg. conn.,SED-K (0.05),
+,Path length,SED-K (0.05),
+,Components,SED-K (0.05),
+,Density,ED-T (0.45),
+,Degree std,ED-T (0.45),-0.585
+,Conn. ratio,ED-T (0.45),-0.51
+,Clustering,ED-T (0.45),
+,Alg. conn.,ED-T (0.45),0.848
+,Path length,ED-T (0.45),-0.703
+,Components,ED-T (0.45),0.51
+,Density,PS-K (0.05),
+,Degree std,PS-K (0.05),
+,Conn. ratio,PS-K (0.05),
+,Clustering,PS-K (0.05),
+,Alg. conn.,PS-K (0.05),
+,Path length,PS-K (0.05),
+,Components,PS-K (0.05),
+,Density,PS-T (0.10),0.291
+,Degree std,PS-T (0.10),-0.152
+,Conn. ratio,PS-T (0.10),0.094
+,Clustering,PS-T (0.10),0.291
+,Alg. conn.,PS-T (0.10),0.694
+,Path length,PS-T (0.10),-0.801
+,Components,PS-T (0.10),-0.094
+,Density,SED-T (0.50),
+,Degree std,SED-T (0.50),-0.642
+,Conn. ratio,SED-T (0.50),-0.315
+,Clustering,SED-T (0.50),
+,Alg. conn.,SED-T (0.50),0.635
+,Path length,SED-T (0.50),-0.535
+,Components,SED-T (0.50),0.315
+,Density,GEO-T (0.15),
+,Degree std,GEO-T (0.15),
+,Conn. ratio,GEO-T (0.15),-0.064
+,Clustering,GEO-T (0.15),
+,Alg. conn.,GEO-T (0.15),0.352
+,Path length,GEO-T (0.15),
+,Components,GEO-T (0.15),0.064
+,Density,GEO-K (0.05),1.0
+,Degree std,GEO-K (0.05),1.0
+,Conn. ratio,GEO-K (0.05),
+,Clustering,GEO-K (0.05),1.0
+,Alg. conn.,GEO-K (0.05),1.0
+,Path length,GEO-K (0.05),
+,Components,GEO-K (0.05),

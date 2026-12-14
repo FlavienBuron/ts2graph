@@ -1,0 +1,23 @@
+diff --git a/docs/index.html b/docs/index.html
+index 8cdb42d..605591f 100644
+--- a/docs/index.html
++++ b/docs/index.html
+@@ -9,7 +9,18 @@
+   <body>
+     <h1>Experiment Dashboard</h1>
+ 
++    <h2>Master's thesis: online appendix</h2>
++    <p>
++      <a class="action" href="thesis/v1/index.html">Online appendix (v1)</a>
++      The tables and figures of the thesis “Mapping Multivariate Time Series into Graphs for Imputation”, with sortable
++      tables, CSV files and interactive charts, and the tables and figures that the thesis cites as O.1, O.2, …
++    </p>
++
+     <h2>Similarity Graph Experiments</h2>
++    <p>
++      Exploratory runs with the GRIN and STGI models that preceded the experiments of the thesis. Their setup differs
++      from the one described in Chapter 5 of the thesis, so their values cannot be compared with those of the thesis.
++    </p>
+ 
+     <table>
+       <thead>

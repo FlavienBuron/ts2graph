@@ -1,0 +1,11 @@
+Pair,Nodes without neighbors in / one graph,Nodes without neighbors in / both,Jaccard index / mean,Jaccard index / median,Jaccard index / <0.25,Jaccard index / <0.5,Overlap coefficient / mean,Overlap coefficient / median,Degree correlation / Spearman,Degree correlation / Pearson
+GEO-K/PS-K,0,0,0.500,0.500,11.2,45.8,0.757,0.800,0.230,0.154
+GEO-K/GEO-T,14,0,0.529,0.500,15.1,47.6,0.952,1.000,0.442,0.386
+GEO-K/PS-T,31,0,0.313,0.278,40.5,82.4,0.830,1.000,0.161,0.136
+GEO-K/ED-K,0,0,0.104,0.104,100.0,100.0,0.901,1.000,-0.093,-0.092
+PS-K/GEO-T,14,0,0.437,0.429,19.0,59.3,0.828,0.900,0.269,0.257
+PS-K/PS-T,31,0,0.405,0.379,18.1,71.2,0.898,1.000,0.492,0.471
+PS-K/ED-K,0,0,0.136,0.131,96.8,100.0,0.953,1.000,0.213,0.295
+GEO-T/PS-T,29,8,0.459,0.471,20.6,51.3,0.827,0.938,0.626,0.589
+GEO-T/ED-K,14,0,0.186,0.140,70.7,96.1,0.854,0.976,0.025,-0.002
+PS-T/ED-K,31,0,0.255,0.261,47.8,88.3,0.858,0.964,0.121,-0.032

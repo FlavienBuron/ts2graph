@@ -1,0 +1,3 @@
+Dataset,Sensors,Sampling,Period,Time steps,Missing (%)
+AirQ,437,1 hour,May 2014 to April 2015,8760,25.67
+METR-LA,207,5 minutes,March to June 2012,34272,8.11

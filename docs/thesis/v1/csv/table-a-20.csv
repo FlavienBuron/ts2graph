@@ -1,0 +1,13 @@
+Dataset,Construction,,Grid / Test MAE / Setting,Grid / Test MAE / MAE (rank),Grid / Test MAE / MAE (rank) [in brackets],Grid / Validation MAE / Setting,Grid / Validation MAE / MAE (rank),Grid / Validation MAE / MAE (rank) [in brackets],All settings run / Setting,All settings run / MAE (rank),All settings run / MAE (rank) [in brackets]
+AirQ,ED-K,Comp.,k = 44,23.469,5,k = 44,23.469,5,k = 46,23.409,5
+AirQ,ED-K,Div.,k = 22,17.758,1,k = 22,17.758,1,k = 10,17.239,3
+AirQ,ED-T,Comp.,s = 0.45,24.714,6,s = 0.50,24.745,6,s = 0.45,24.714,6
+AirQ,ED-T,Div.,s = 0.40,20.541,6,s = 0.45,20.655,6,s = 0.40,20.541,6
+METR-LA,ED-K,Comp.,k = 10,4.821,1,k = 10,4.821,1,k = 6,4.777,1
+METR-LA,ED-K,Div.,k = 10,4.809,1,k = 10,4.809,1,k = 6,4.730,1
+METR-LA,ED-T,Comp.,s = 0.45,5.355,2,s = 0.45,5.355,2,s = 0.44,5.316,3
+METR-LA,ED-T,Div.,s = 0.45,5.365,2,s = 0.45,5.365,2,s = 0.44,5.336,3
+METR-LA,GEO-K,Dir.,k = 10,7.244,8,k = 10,7.244,8,k = 4,7.006,7
+METR-LA,GEO-K,Sym.,k = 10,6.830,8,k = 10,6.830,8,k = 2,6.316,7
+METR-LA,GEO-T,Dir.,s = 0.15,7.130,7,s = 0.15,7.130,7,s = 0.15,7.130,8
+METR-LA,GEO-T,Sym.,s = 0.15,6.447,7,s = 0.15,6.447,7,s = 0.15,6.447,8

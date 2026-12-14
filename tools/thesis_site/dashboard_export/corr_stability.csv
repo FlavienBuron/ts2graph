@@ -1,0 +1,225 @@
+Dataset,Construction,Location of the minimum,Mechanism,Measure,Levels,Raw: smallest,Raw: largest,Raw: range,Partial: levels defined,Partial: smallest,Partial: largest,Partial: range,Rise of the lowest MAE
+AirQ,GEO-K,sparse,MCAR blocks,Density,3,0.998,0.998,0.000,0,,,,6.925
+AirQ,GEO-K,sparse,MCAR blocks,Degree standard deviation,3,0.323,0.323,0.000,3,0.073,0.073,0.000,6.925
+AirQ,GEO-K,sparse,MCAR blocks,Connectivity ratio,3,0.837,0.837,0.000,3,0.045,0.045,0.000,6.925
+AirQ,GEO-K,sparse,MCAR blocks,Clustering coefficient,3,0.989,0.989,0.000,3,-0.002,-0.002,0.000,6.925
+AirQ,GEO-K,sparse,MCAR blocks,Normalized algebraic connectivity,3,0.860,0.860,0.000,3,-0.008,-0.008,0.000,6.925
+AirQ,GEO-K,sparse,MCAR blocks,Average shortest-path length,3,-0.953,-0.953,0.000,3,0.005,0.005,0.000,6.925
+AirQ,GEO-K,sparse,MCAR blocks,Number of components,3,-0.837,-0.837,0.000,3,-0.045,-0.045,0.000,6.925
+AirQ,GEO-K,sparse,Aligned blocks,Density,4,0.998,1.000,0.002,0,,,,10.884
+AirQ,GEO-K,sparse,Aligned blocks,Degree standard deviation,4,0.319,0.323,0.004,1,0.073,0.073,,10.884
+AirQ,GEO-K,sparse,Aligned blocks,Connectivity ratio,4,0.837,0.837,0.000,1,0.045,0.045,,10.884
+AirQ,GEO-K,sparse,Aligned blocks,Clustering coefficient,4,0.989,0.991,0.002,1,-0.002,-0.002,,10.884
+AirQ,GEO-K,sparse,Aligned blocks,Normalized algebraic connectivity,4,0.860,0.861,0.002,1,-0.008,-0.008,,10.884
+AirQ,GEO-K,sparse,Aligned blocks,Average shortest-path length,4,-0.954,-0.953,0.002,1,0.005,0.005,,10.884
+AirQ,GEO-K,sparse,Aligned blocks,Number of components,4,-0.837,-0.837,0.000,1,-0.045,-0.045,,10.884
+AirQ,GEO-T,sparse,MCAR blocks,Density,3,0.993,1.000,0.007,0,,,,6.543
+AirQ,GEO-T,sparse,MCAR blocks,Degree standard deviation,3,0.911,0.916,0.005,2,-0.006,0.205,0.211,6.543
+AirQ,GEO-T,sparse,MCAR blocks,Connectivity ratio,3,,,,0,,,,6.543
+AirQ,GEO-T,sparse,MCAR blocks,Clustering coefficient,3,0.993,1.000,0.007,0,,,,6.543
+AirQ,GEO-T,sparse,MCAR blocks,Normalized algebraic connectivity,3,0.993,1.000,0.007,0,,,,6.543
+AirQ,GEO-T,sparse,MCAR blocks,Average shortest-path length,3,-1.000,-0.993,0.007,0,,,,6.543
+AirQ,GEO-T,sparse,MCAR blocks,Number of components,3,-0.387,-0.387,0.000,2,-0.025,-0.012,0.012,6.543
+AirQ,GEO-T,sparse,Aligned blocks,Density,4,0.946,0.946,0.000,0,,,,8.356
+AirQ,GEO-T,sparse,Aligned blocks,Degree standard deviation,4,0.796,0.796,0.000,4,-0.506,-0.506,0.000,8.356
+AirQ,GEO-T,sparse,Aligned blocks,Connectivity ratio,4,,,,0,,,,8.356
+AirQ,GEO-T,sparse,Aligned blocks,Clustering coefficient,4,0.946,0.946,0.000,0,,,,8.356
+AirQ,GEO-T,sparse,Aligned blocks,Normalized algebraic connectivity,4,0.946,0.946,0.000,0,,,,8.356
+AirQ,GEO-T,sparse,Aligned blocks,Average shortest-path length,4,-0.946,-0.946,0.000,0,,,,8.356
+AirQ,GEO-T,sparse,Aligned blocks,Number of components,4,-0.409,-0.409,0.000,4,-0.144,-0.144,0.000,8.356
+AirQ,PS-K,sparse,MCAR blocks,Density,3,0.998,1.000,0.002,0,,,,6.575
+AirQ,PS-K,sparse,MCAR blocks,Degree standard deviation,3,0.161,0.186,0.025,1,-0.025,-0.025,,6.575
+AirQ,PS-K,sparse,MCAR blocks,Connectivity ratio,3,,,,0,,,,6.575
+AirQ,PS-K,sparse,MCAR blocks,Clustering coefficient,3,0.898,0.905,0.007,1,-0.007,-0.007,,6.575
+AirQ,PS-K,sparse,MCAR blocks,Normalized algebraic connectivity,3,0.995,1.000,0.005,1,1.000,1.000,,6.575
+AirQ,PS-K,sparse,MCAR blocks,Average shortest-path length,3,-1.000,-0.998,0.002,0,,,,6.575
+AirQ,PS-K,sparse,MCAR blocks,Number of components,3,,,,0,,,,6.575
+AirQ,PS-K,sparse,Aligned blocks,Density,4,1.000,1.000,0.000,0,,,,11.037
+AirQ,PS-K,sparse,Aligned blocks,Degree standard deviation,4,0.089,0.165,0.075,0,,,,11.037
+AirQ,PS-K,sparse,Aligned blocks,Connectivity ratio,4,,,,0,,,,11.037
+AirQ,PS-K,sparse,Aligned blocks,Clustering coefficient,4,0.904,0.986,0.082,0,,,,11.037
+AirQ,PS-K,sparse,Aligned blocks,Normalized algebraic connectivity,4,1.000,1.000,0.000,0,,,,11.037
+AirQ,PS-K,sparse,Aligned blocks,Average shortest-path length,4,-1.000,-1.000,0.000,0,,,,11.037
+AirQ,PS-K,sparse,Aligned blocks,Number of components,4,,,,0,,,,11.037
+AirQ,PS-T,sparse,MCAR blocks,Density,3,0.831,0.982,0.151,3,0.088,0.297,0.209,6.685
+AirQ,PS-T,sparse,MCAR blocks,Degree standard deviation,3,-0.231,0.002,0.232,3,-0.371,-0.088,0.283,6.685
+AirQ,PS-T,sparse,MCAR blocks,Connectivity ratio,3,0.680,0.878,0.199,3,-0.263,-0.008,0.255,6.685
+AirQ,PS-T,sparse,MCAR blocks,Clustering coefficient,3,0.720,0.908,0.188,3,-0.144,0.025,0.170,6.685
+AirQ,PS-T,sparse,MCAR blocks,Normalized algebraic connectivity,3,0.680,0.896,0.217,3,-0.033,0.683,0.716,6.685
+AirQ,PS-T,sparse,MCAR blocks,Average shortest-path length,3,-0.880,-0.835,0.046,3,-0.174,0.274,0.448,6.685
+AirQ,PS-T,sparse,MCAR blocks,Number of components,3,-0.878,-0.680,0.199,3,0.008,0.263,0.255,6.685
+AirQ,PS-T,sparse,Aligned blocks,Density,4,0.935,0.982,0.048,4,0.154,0.297,0.143,11.117
+AirQ,PS-T,sparse,Aligned blocks,Degree standard deviation,4,-0.016,0.070,0.086,4,-0.218,-0.087,0.131,11.117
+AirQ,PS-T,sparse,Aligned blocks,Connectivity ratio,4,0.817,0.880,0.063,4,-0.131,-0.007,0.123,11.117
+AirQ,PS-T,sparse,Aligned blocks,Clustering coefficient,4,0.838,0.908,0.070,4,-0.066,0.025,0.091,11.117
+AirQ,PS-T,sparse,Aligned blocks,Normalized algebraic connectivity,4,0.683,0.789,0.106,4,-0.083,0.148,0.231,11.117
+AirQ,PS-T,sparse,Aligned blocks,Average shortest-path length,4,-0.928,-0.877,0.051,4,0.033,0.113,0.079,11.117
+AirQ,PS-T,sparse,Aligned blocks,Number of components,4,-0.880,-0.817,0.063,4,0.007,0.131,0.123,11.117
+AirQ,ED-K,sparse,MCAR blocks,Density,3,0.768,0.898,0.130,0,,,,3.196
+AirQ,ED-K,sparse,MCAR blocks,Degree standard deviation,3,-0.986,-0.947,0.039,3,-0.966,-0.868,0.097,3.196
+AirQ,ED-K,sparse,MCAR blocks,Connectivity ratio,3,,,,0,,,,3.196
+AirQ,ED-K,sparse,MCAR blocks,Clustering coefficient,3,0.768,0.898,0.130,0,,,,3.196
+AirQ,ED-K,sparse,MCAR blocks,Normalized algebraic connectivity,3,0.849,0.974,0.125,3,0.030,0.975,0.945,3.196
+AirQ,ED-K,sparse,MCAR blocks,Average shortest-path length,3,-0.898,-0.768,0.130,0,,,,3.196
+AirQ,ED-K,sparse,MCAR blocks,Number of components,3,,,,0,,,,3.196
+AirQ,ED-K,sparse,Aligned blocks,Density,4,0.618,0.826,0.209,0,,,,2.318
+AirQ,ED-K,sparse,Aligned blocks,Degree standard deviation,4,-0.988,-0.837,0.151,4,-0.977,-0.739,0.238,2.318
+AirQ,ED-K,sparse,Aligned blocks,Connectivity ratio,4,,,,0,,,,2.318
+AirQ,ED-K,sparse,Aligned blocks,Clustering coefficient,4,0.618,0.826,0.209,0,,,,2.318
+AirQ,ED-K,sparse,Aligned blocks,Normalized algebraic connectivity,4,0.830,0.956,0.126,4,0.709,0.907,0.198,2.318
+AirQ,ED-K,sparse,Aligned blocks,Average shortest-path length,4,-0.826,-0.618,0.209,0,,,,2.318
+AirQ,ED-K,sparse,Aligned blocks,Number of components,4,,,,0,,,,2.318
+AirQ,ED-T,interior,MCAR blocks,Density,3,-0.146,-0.086,0.060,0,,,,4.380
+AirQ,ED-T,interior,MCAR blocks,Degree standard deviation,3,-0.977,-0.930,0.047,3,-0.978,-0.946,0.032,4.380
+AirQ,ED-T,interior,MCAR blocks,Connectivity ratio,3,-0.448,-0.236,0.212,3,-0.843,-0.564,0.279,4.380
+AirQ,ED-T,interior,MCAR blocks,Clustering coefficient,3,-0.172,-0.109,0.063,3,-0.144,-0.079,0.065,4.380
+AirQ,ED-T,interior,MCAR blocks,Normalized algebraic connectivity,3,-0.144,0.011,0.154,3,0.026,0.305,0.279,4.380
+AirQ,ED-T,interior,MCAR blocks,Average shortest-path length,3,0.067,0.144,0.077,3,-0.128,-0.026,0.102,4.380
+AirQ,ED-T,interior,MCAR blocks,Number of components,3,0.236,0.448,0.212,3,0.564,0.843,0.279,4.380
+AirQ,ED-T,interior,Aligned blocks,Density,4,0.096,0.353,0.256,0,,,,3.971
+AirQ,ED-T,interior,Aligned blocks,Degree standard deviation,4,-0.961,-0.707,0.254,4,-0.961,-0.769,0.191,3.971
+AirQ,ED-T,interior,Aligned blocks,Connectivity ratio,4,-0.387,-0.387,0.000,3,-0.607,-0.463,0.144,3.971
+AirQ,ED-T,interior,Aligned blocks,Clustering coefficient,4,-0.051,0.498,0.549,4,-0.328,0.499,0.827,3.971
+AirQ,ED-T,interior,Aligned blocks,Normalized algebraic connectivity,4,0.275,0.758,0.482,4,0.550,0.787,0.237,3.971
+AirQ,ED-T,interior,Aligned blocks,Average shortest-path length,4,-0.353,-0.096,0.256,0,,,,3.971
+AirQ,ED-T,interior,Aligned blocks,Number of components,4,0.387,0.387,0.000,3,0.463,0.607,0.144,3.971
+AirQ,SED-K,interior,MCAR blocks,Density,3,0.284,0.325,0.040,0,,,,2.571
+AirQ,SED-K,interior,MCAR blocks,Degree standard deviation,3,-0.474,-0.423,0.051,3,-0.617,-0.541,0.076,2.571
+AirQ,SED-K,interior,MCAR blocks,Connectivity ratio,3,,,,0,,,,2.571
+AirQ,SED-K,interior,MCAR blocks,Clustering coefficient,3,0.307,0.361,0.054,3,0.203,0.411,0.208,2.571
+AirQ,SED-K,interior,MCAR blocks,Normalized algebraic connectivity,3,0.758,0.809,0.051,3,0.910,0.962,0.052,2.571
+AirQ,SED-K,interior,MCAR blocks,Average shortest-path length,3,-0.325,-0.284,0.040,0,,,,2.571
+AirQ,SED-K,interior,MCAR blocks,Number of components,3,,,,0,,,,2.571
+AirQ,SED-K,interior,Aligned blocks,Density,4,-0.349,0.625,0.974,0,,,,-1.805
+AirQ,SED-K,interior,Aligned blocks,Degree standard deviation,4,-0.946,0.214,1.160,4,-0.962,-0.175,0.787,-1.805
+AirQ,SED-K,interior,Aligned blocks,Connectivity ratio,4,,,,0,,,,-1.805
+AirQ,SED-K,interior,Aligned blocks,Clustering coefficient,4,-0.349,0.625,0.974,0,,,,-1.805
+AirQ,SED-K,interior,Aligned blocks,Normalized algebraic connectivity,4,-0.239,0.867,1.105,4,0.127,0.928,0.802,-1.805
+AirQ,SED-K,interior,Aligned blocks,Average shortest-path length,4,-0.625,0.349,0.974,0,,,,-1.805
+AirQ,SED-K,interior,Aligned blocks,Number of components,4,,,,0,,,,-1.805
+AirQ,SED-T,dense,MCAR blocks,Density,3,-0.725,-0.668,0.056,0,,,,3.882
+AirQ,SED-T,dense,MCAR blocks,Degree standard deviation,3,-0.572,-0.367,0.205,3,-0.790,-0.690,0.099,3.882
+AirQ,SED-T,dense,MCAR blocks,Connectivity ratio,3,,,,0,,,,3.882
+AirQ,SED-T,dense,MCAR blocks,Clustering coefficient,3,0.749,0.846,0.096,3,0.928,0.972,0.045,3.882
+AirQ,SED-T,dense,MCAR blocks,Normalized algebraic connectivity,3,-0.411,-0.330,0.081,3,0.271,0.324,0.052,3.882
+AirQ,SED-T,dense,MCAR blocks,Average shortest-path length,3,0.668,0.725,0.056,0,,,,3.882
+AirQ,SED-T,dense,MCAR blocks,Number of components,3,,,,0,,,,3.882
+AirQ,SED-T,dense,Aligned blocks,Density,4,-0.946,-0.151,0.795,0,,,,0.391
+AirQ,SED-T,dense,Aligned blocks,Degree standard deviation,4,-0.863,-0.139,0.725,4,-0.896,-0.385,0.511,0.391
+AirQ,SED-T,dense,Aligned blocks,Connectivity ratio,4,,,,0,,,,0.391
+AirQ,SED-T,dense,Aligned blocks,Clustering coefficient,4,-0.939,-0.212,0.726,4,-0.162,0.252,0.414,0.391
+AirQ,SED-T,dense,Aligned blocks,Normalized algebraic connectivity,4,-0.407,0.421,0.828,4,0.181,0.768,0.586,0.391
+AirQ,SED-T,dense,Aligned blocks,Average shortest-path length,4,0.151,0.946,0.795,0,,,,0.391
+AirQ,SED-T,dense,Aligned blocks,Number of components,4,,,,0,,,,0.391
+METR-LA,GEO-K,sparse,MCAR blocks,Density,3,0.988,1.000,0.012,3,0.903,1.000,0.097,0.489
+METR-LA,GEO-K,sparse,MCAR blocks,Degree standard deviation,3,0.988,1.000,0.012,3,0.903,1.000,0.097,0.489
+METR-LA,GEO-K,sparse,MCAR blocks,Connectivity ratio,3,,,,0,,,,0.489
+METR-LA,GEO-K,sparse,MCAR blocks,Clustering coefficient,3,0.988,1.000,0.012,3,0.903,1.000,0.097,0.489
+METR-LA,GEO-K,sparse,MCAR blocks,Normalized algebraic connectivity,3,0.988,1.000,0.012,3,0.903,1.000,0.097,0.489
+METR-LA,GEO-K,sparse,MCAR blocks,Average shortest-path length,3,,,,0,,,,0.489
+METR-LA,GEO-K,sparse,MCAR blocks,Number of components,3,,,,0,,,,0.489
+METR-LA,GEO-K,sparse,Aligned blocks,Density,4,0.908,1.000,0.092,4,0.575,1.000,0.425,1.415
+METR-LA,GEO-K,sparse,Aligned blocks,Degree standard deviation,4,0.908,1.000,0.092,4,0.575,1.000,0.425,1.415
+METR-LA,GEO-K,sparse,Aligned blocks,Connectivity ratio,4,,,,0,,,,1.415
+METR-LA,GEO-K,sparse,Aligned blocks,Clustering coefficient,4,0.908,1.000,0.092,4,0.575,1.000,0.425,1.415
+METR-LA,GEO-K,sparse,Aligned blocks,Normalized algebraic connectivity,4,0.908,1.000,0.092,4,0.575,1.000,0.425,1.415
+METR-LA,GEO-K,sparse,Aligned blocks,Average shortest-path length,4,,,,0,,,,1.415
+METR-LA,GEO-K,sparse,Aligned blocks,Number of components,4,,,,0,,,,1.415
+METR-LA,GEO-T,sparse,MCAR blocks,Density,3,-0.096,0.986,1.082,0,,,,0.601
+METR-LA,GEO-T,sparse,MCAR blocks,Degree standard deviation,3,-0.096,0.986,1.082,0,,,,0.601
+METR-LA,GEO-T,sparse,MCAR blocks,Connectivity ratio,3,-0.052,0.913,0.964,3,-0.064,0.104,0.168,0.601
+METR-LA,GEO-T,sparse,MCAR blocks,Clustering coefficient,3,-0.096,0.986,1.082,0,,,,0.601
+METR-LA,GEO-T,sparse,MCAR blocks,Normalized algebraic connectivity,3,-0.091,0.988,1.079,3,0.086,0.489,0.402,0.601
+METR-LA,GEO-T,sparse,MCAR blocks,Average shortest-path length,3,-0.702,0.026,0.727,3,-0.703,0.015,0.718,0.601
+METR-LA,GEO-T,sparse,MCAR blocks,Number of components,3,-0.913,0.052,0.964,3,-0.104,0.064,0.168,0.601
+METR-LA,GEO-T,sparse,Aligned blocks,Density,4,0.465,0.947,0.482,0,,,,1.680
+METR-LA,GEO-T,sparse,Aligned blocks,Degree standard deviation,4,0.465,0.947,0.482,0,,,,1.680
+METR-LA,GEO-T,sparse,Aligned blocks,Connectivity ratio,4,0.377,0.887,0.511,4,-0.286,0.055,0.341,1.680
+METR-LA,GEO-T,sparse,Aligned blocks,Clustering coefficient,4,0.465,0.947,0.482,0,,,,1.680
+METR-LA,GEO-T,sparse,Aligned blocks,Normalized algebraic connectivity,4,0.460,0.946,0.486,4,-0.274,-0.005,0.270,1.680
+METR-LA,GEO-T,sparse,Aligned blocks,Average shortest-path length,4,0.038,0.559,0.521,4,0.050,0.620,0.569,1.680
+METR-LA,GEO-T,sparse,Aligned blocks,Number of components,4,-0.887,-0.377,0.511,4,-0.055,0.286,0.341,1.680
+METR-LA,PS-K,sparse,MCAR blocks,Density,3,1.000,1.000,0.000,0,,,,1.051
+METR-LA,PS-K,sparse,MCAR blocks,Degree standard deviation,3,-0.009,0.056,0.065,0,,,,1.051
+METR-LA,PS-K,sparse,MCAR blocks,Connectivity ratio,3,,,,0,,,,1.051
+METR-LA,PS-K,sparse,MCAR blocks,Clustering coefficient,3,1.000,1.000,0.000,0,,,,1.051
+METR-LA,PS-K,sparse,MCAR blocks,Normalized algebraic connectivity,3,1.000,1.000,0.000,0,,,,1.051
+METR-LA,PS-K,sparse,MCAR blocks,Average shortest-path length,3,-1.000,-1.000,0.000,0,,,,1.051
+METR-LA,PS-K,sparse,MCAR blocks,Number of components,3,,,,0,,,,1.051
+METR-LA,PS-K,sparse,Aligned blocks,Density,4,0.984,1.000,0.016,0,,,,3.231
+METR-LA,PS-K,sparse,Aligned blocks,Degree standard deviation,4,0.033,0.060,0.026,1,-0.144,-0.144,,3.231
+METR-LA,PS-K,sparse,Aligned blocks,Connectivity ratio,4,,,,0,,,,3.231
+METR-LA,PS-K,sparse,Aligned blocks,Clustering coefficient,4,0.984,1.000,0.016,0,,,,3.231
+METR-LA,PS-K,sparse,Aligned blocks,Normalized algebraic connectivity,4,0.984,1.000,0.016,0,,,,3.231
+METR-LA,PS-K,sparse,Aligned blocks,Average shortest-path length,4,-1.000,-0.984,0.016,0,,,,3.231
+METR-LA,PS-K,sparse,Aligned blocks,Number of components,4,,,,0,,,,3.231
+METR-LA,PS-T,sparse,MCAR blocks,Density,3,0.834,0.956,0.122,3,0.140,0.291,0.151,1.013
+METR-LA,PS-T,sparse,MCAR blocks,Degree standard deviation,3,-0.219,-0.092,0.127,3,-0.323,-0.152,0.171,1.013
+METR-LA,PS-T,sparse,MCAR blocks,Connectivity ratio,3,0.795,0.934,0.140,3,-0.028,0.094,0.121,1.013
+METR-LA,PS-T,sparse,MCAR blocks,Clustering coefficient,3,0.834,0.956,0.122,3,0.140,0.291,0.151,1.013
+METR-LA,PS-T,sparse,MCAR blocks,Normalized algebraic connectivity,3,0.913,0.963,0.050,3,0.507,0.738,0.231,1.013
+METR-LA,PS-T,sparse,MCAR blocks,Average shortest-path length,3,-0.982,-0.887,0.096,3,-0.801,-0.491,0.310,1.013
+METR-LA,PS-T,sparse,MCAR blocks,Number of components,3,-0.934,-0.795,0.140,3,-0.094,0.028,0.121,1.013
+METR-LA,PS-T,sparse,Aligned blocks,Density,4,0.874,1.000,0.126,4,0.166,1.000,0.834,3.529
+METR-LA,PS-T,sparse,Aligned blocks,Degree standard deviation,4,-0.188,-0.055,0.133,4,-0.285,-0.005,0.280,3.529
+METR-LA,PS-T,sparse,Aligned blocks,Connectivity ratio,4,0.851,0.979,0.128,4,0.021,0.414,0.393,3.529
+METR-LA,PS-T,sparse,Aligned blocks,Clustering coefficient,4,0.874,1.000,0.126,4,0.166,1.000,0.834,3.529
+METR-LA,PS-T,sparse,Aligned blocks,Normalized algebraic connectivity,4,0.791,0.945,0.154,4,-0.022,0.784,0.806,3.529
+METR-LA,PS-T,sparse,Aligned blocks,Average shortest-path length,4,-0.954,-0.819,0.135,4,-0.793,0.199,0.992,3.529
+METR-LA,PS-T,sparse,Aligned blocks,Number of components,4,-0.979,-0.851,0.128,4,-0.414,-0.021,0.393,3.529
+METR-LA,ED-K,sparse,MCAR blocks,Density,3,0.998,1.000,0.002,0,,,,1.224
+METR-LA,ED-K,sparse,MCAR blocks,Degree standard deviation,3,-0.218,-0.193,0.025,1,-0.067,-0.067,,1.224
+METR-LA,ED-K,sparse,MCAR blocks,Connectivity ratio,3,,,,0,,,,1.224
+METR-LA,ED-K,sparse,MCAR blocks,Clustering coefficient,3,0.998,1.000,0.002,0,,,,1.224
+METR-LA,ED-K,sparse,MCAR blocks,Normalized algebraic connectivity,3,0.998,1.000,0.002,0,,,,1.224
+METR-LA,ED-K,sparse,MCAR blocks,Average shortest-path length,3,-1.000,-0.998,0.002,0,,,,1.224
+METR-LA,ED-K,sparse,MCAR blocks,Number of components,3,,,,0,,,,1.224
+METR-LA,ED-K,sparse,Aligned blocks,Density,4,1.000,1.000,0.000,0,,,,2.784
+METR-LA,ED-K,sparse,Aligned blocks,Degree standard deviation,4,-0.319,-0.251,0.068,0,,,,2.784
+METR-LA,ED-K,sparse,Aligned blocks,Connectivity ratio,4,,,,0,,,,2.784
+METR-LA,ED-K,sparse,Aligned blocks,Clustering coefficient,4,1.000,1.000,0.000,0,,,,2.784
+METR-LA,ED-K,sparse,Aligned blocks,Normalized algebraic connectivity,4,1.000,1.000,0.000,0,,,,2.784
+METR-LA,ED-K,sparse,Aligned blocks,Average shortest-path length,4,-1.000,-1.000,0.000,0,,,,2.784
+METR-LA,ED-K,sparse,Aligned blocks,Number of components,4,,,,0,,,,2.784
+METR-LA,ED-T,interior,MCAR blocks,Density,3,-0.228,0.168,0.396,0,,,,1.420
+METR-LA,ED-T,interior,MCAR blocks,Degree standard deviation,3,-0.756,-0.281,0.475,3,-0.855,-0.585,0.270,1.420
+METR-LA,ED-T,interior,MCAR blocks,Connectivity ratio,3,-0.395,-0.004,0.391,3,-0.663,-0.510,0.153,1.420
+METR-LA,ED-T,interior,MCAR blocks,Clustering coefficient,3,-0.228,0.168,0.396,0,,,,1.420
+METR-LA,ED-T,interior,MCAR blocks,Normalized algebraic connectivity,3,0.560,0.777,0.218,3,0.793,0.872,0.079,1.420
+METR-LA,ED-T,interior,MCAR blocks,Average shortest-path length,3,-0.560,-0.060,0.500,3,-0.724,-0.483,0.242,1.420
+METR-LA,ED-T,interior,MCAR blocks,Number of components,3,0.004,0.395,0.391,3,0.510,0.663,0.153,1.420
+METR-LA,ED-T,interior,Aligned blocks,Density,4,-0.047,0.530,0.577,0,,,,4.107
+METR-LA,ED-T,interior,Aligned blocks,Degree standard deviation,4,-0.565,0.111,0.675,4,-0.742,-0.392,0.350,4.107
+METR-LA,ED-T,interior,Aligned blocks,Connectivity ratio,4,-0.284,0.333,0.617,4,-0.737,-0.349,0.389,4.107
+METR-LA,ED-T,interior,Aligned blocks,Clustering coefficient,4,-0.047,0.530,0.577,0,,,,4.107
+METR-LA,ED-T,interior,Aligned blocks,Normalized algebraic connectivity,4,0.563,0.891,0.328,4,0.751,0.870,0.119,4.107
+METR-LA,ED-T,interior,Aligned blocks,Average shortest-path length,4,-0.798,-0.307,0.491,4,-0.733,-0.593,0.140,4.107
+METR-LA,ED-T,interior,Aligned blocks,Number of components,4,-0.333,0.284,0.617,4,0.349,0.737,0.389,4.107
+METR-LA,SED-K,sparse,MCAR blocks,Density,3,1.000,1.000,0.000,0,,,,1.339
+METR-LA,SED-K,sparse,MCAR blocks,Degree standard deviation,3,-0.512,-0.398,0.114,0,,,,1.339
+METR-LA,SED-K,sparse,MCAR blocks,Connectivity ratio,3,,,,0,,,,1.339
+METR-LA,SED-K,sparse,MCAR blocks,Clustering coefficient,3,1.000,1.000,0.000,0,,,,1.339
+METR-LA,SED-K,sparse,MCAR blocks,Normalized algebraic connectivity,3,1.000,1.000,0.000,0,,,,1.339
+METR-LA,SED-K,sparse,MCAR blocks,Average shortest-path length,3,-1.000,-1.000,0.000,0,,,,1.339
+METR-LA,SED-K,sparse,MCAR blocks,Number of components,3,,,,0,,,,1.339
+METR-LA,SED-K,sparse,Aligned blocks,Density,4,0.893,1.000,0.107,0,,,,0.619
+METR-LA,SED-K,sparse,Aligned blocks,Degree standard deviation,4,-0.677,-0.475,0.202,1,-0.677,-0.677,,0.619
+METR-LA,SED-K,sparse,Aligned blocks,Connectivity ratio,4,,,,0,,,,0.619
+METR-LA,SED-K,sparse,Aligned blocks,Clustering coefficient,4,0.893,1.000,0.107,0,,,,0.619
+METR-LA,SED-K,sparse,Aligned blocks,Normalized algebraic connectivity,4,0.893,1.000,0.107,0,,,,0.619
+METR-LA,SED-K,sparse,Aligned blocks,Average shortest-path length,4,-1.000,-0.893,0.107,0,,,,0.619
+METR-LA,SED-K,sparse,Aligned blocks,Number of components,4,,,,0,,,,0.619
+METR-LA,SED-T,interior,MCAR blocks,Density,3,-0.644,-0.051,0.593,0,,,,1.212
+METR-LA,SED-T,interior,MCAR blocks,Degree standard deviation,3,-0.986,-0.465,0.521,3,-0.979,-0.642,0.337,1.212
+METR-LA,SED-T,interior,MCAR blocks,Connectivity ratio,3,-0.674,-0.105,0.569,3,-0.460,-0.315,0.146,1.212
+METR-LA,SED-T,interior,MCAR blocks,Clustering coefficient,3,-0.644,-0.051,0.593,0,,,,1.212
+METR-LA,SED-T,interior,MCAR blocks,Normalized algebraic connectivity,3,0.367,0.604,0.237,3,0.627,0.636,0.010,1.212
+METR-LA,SED-T,interior,MCAR blocks,Average shortest-path length,3,-0.333,0.311,0.644,3,-0.535,-0.320,0.215,1.212
+METR-LA,SED-T,interior,MCAR blocks,Number of components,3,0.105,0.674,0.569,3,0.315,0.460,0.146,1.212
+METR-LA,SED-T,interior,Aligned blocks,Density,4,-0.884,-0.685,0.198,0,,,,0.648
+METR-LA,SED-T,interior,Aligned blocks,Degree standard deviation,4,-0.761,-0.592,0.168,4,-0.467,-0.144,0.323,0.648
+METR-LA,SED-T,interior,Aligned blocks,Connectivity ratio,4,-0.915,-0.694,0.221,4,-0.661,0.085,0.747,0.648
+METR-LA,SED-T,interior,Aligned blocks,Clustering coefficient,4,-0.884,-0.685,0.198,0,,,,0.648
+METR-LA,SED-T,interior,Aligned blocks,Normalized algebraic connectivity,4,-0.318,-0.128,0.190,4,-0.063,0.311,0.374,0.648
+METR-LA,SED-T,interior,Aligned blocks,Average shortest-path length,4,0.283,0.666,0.382,4,-0.355,0.014,0.370,0.648
+METR-LA,SED-T,interior,Aligned blocks,Number of components,4,0.694,0.915,0.221,4,-0.085,0.661,0.747,0.648

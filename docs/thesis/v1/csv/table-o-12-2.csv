@@ -1,0 +1,6 @@
+Core as a graph,AirQ,AirQ [in brackets],METR-LA,METR-LA [in brackets]
+Nodes with a core edge,395 of 437,,154 of 207,
+Others isolated in a smaller graph,37 of 42,,47 of 53,
+"Components (largest, second)",24,"186, 100",27,"24, 18"
+Components within one city,22,,,
+"Core degree (mean, maximum)","4.4, 11",,"2.9, 7",

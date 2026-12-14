@@ -1,0 +1,15 @@
+Group,Mechanism,Level (%),Covered (%),Observed (%),Benefit,Change from the lowest level / Benefit,Change from the lowest level / Coverage,Change from the lowest level / Neighbors,Change from the lowest level / Other
+"AirQ, GEO-K",MCAR blocks,30,100.0,78.3,20.711,,,,
+"AirQ, GEO-K",MCAR blocks,50,100.0,53.7,19.543,-1.168,-0.002,-4.495,3.329
+"AirQ, GEO-K",MCAR blocks,70,99.6,30.2,14.389,-6.322,-0.076,-10.756,4.510
+"AirQ, GEO-K",Aligned blocks,10,100.0,86.1,24.960,,,,
+"AirQ, GEO-K",Aligned blocks,30,100.0,59.5,21.965,-2.995,0.000,-2.767,-0.228
+"AirQ, GEO-K",Aligned blocks,60,100.0,34.4,13.099,-11.860,-0.001,-12.606,0.747
+"AirQ, GEO-K",Aligned blocks,90,100.0,34.4,13.536,-11.423,-0.001,-12.606,1.184
+"METR-LA, ED-K",MCAR blocks,30,100.0,73.4,3.655,,,,
+"METR-LA, ED-K",MCAR blocks,50,100.0,51.5,3.314,-0.342,-0.001,-0.329,-0.011
+"METR-LA, ED-K",MCAR blocks,70,99.8,29.9,2.452,-1.203,-0.006,-1.111,-0.085
+"METR-LA, ED-K",Aligned blocks,10,100.0,91.8,3.586,,,,
+"METR-LA, ED-K",Aligned blocks,30,100.0,71.7,3.893,0.307,0.000,2.860,-2.554
+"METR-LA, ED-K",Aligned blocks,60,100.0,40.3,3.249,-0.338,0.000,1.447,-1.784
+"METR-LA, ED-K",Aligned blocks,90,74.7,9.5,0.805,-2.781,-0.906,-0.388,-1.487

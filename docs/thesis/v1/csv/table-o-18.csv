@@ -1,0 +1,17 @@
+Descriptor,Compared with,n (five / other),Cliff's δ,P,Holm p
+Geodesic distance,four graphs,869 / 578,-0.411,0.706,<0.0001
+Geodesic distance,three graphs,"869 / 1,157",-0.702,0.851,<0.0001
+Geodesic distance,two graphs,"869 / 1,587",-0.926,0.963,<0.0001
+Geodesic distance,one graph,"869 / 12,631",-0.997,0.999,<0.0001
+Pearson dissimilarity,four graphs,869 / 578,-0.388,0.694,<0.0001
+Pearson dissimilarity,three graphs,"869 / 1,157",-0.620,0.810,<0.0001
+Pearson dissimilarity,two graphs,"869 / 1,587",-0.886,0.943,<0.0001
+Pearson dissimilarity,one graph,"869 / 12,631",-0.998,0.999,<0.0001
+Euclidean distance,four graphs,869 / 578,0.032,0.484,0.3155
+Euclidean distance,three graphs,"869 / 1,157",-0.078,0.539,0.0132
+Euclidean distance,two graphs,"869 / 1,572",-0.228,0.614,<0.0001
+Euclidean distance,one graph,"869 / 12,631",-0.233,0.616,<0.0001
+Sliding Euclidean distance,four graphs,869 / 578,0.044,0.478,0.3155
+Sliding Euclidean distance,three graphs,"869 / 1,157",-0.062,0.531,0.0679
+Sliding Euclidean distance,two graphs,"869 / 1,587",-0.188,0.594,<0.0001
+Sliding Euclidean distance,one graph,"869 / 12,631",0.317,0.342,<0.0001

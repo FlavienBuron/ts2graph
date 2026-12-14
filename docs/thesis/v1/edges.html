@@ -1,0 +1,2820 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edges and the core · Online appendix v1 · ts2graph</title>
+<meta name="description" content="The edges of the selected graphs: the overlap of the graphs, the edges that several graphs share (the core), their descriptors, and the runs with graphs derived from the selected configurations (Section 6.2 and Annex A.5).">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/thesis.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="breadcrumb"><a href="../../index.html">&#8678; Dashboard</a></nav>
+<header>
+<p class="kicker">Online appendix v1 · Mapping Multivariate Time Series into Graphs for Imputation</p>
+<h1>Edges and the core</h1>
+</header>
+<nav class="pages" aria-label="Pages of the online appendix"><a href="index.html">Home</a><a href="setup.html">Data and setup</a><a href="sweeps.html">Selection and sweeps</a><a href="robustness.html">Robustness</a><a href="edges.html" aria-current="page">Edges and the core</a><a href="topology.html">Topology</a><a href="additional.html">Additional experiments</a><a href="../../index.html" class="ext">Exploratory runs (earlier setup)</a></nav>
+<main id="main">
+<p class="lead">The edges of the selected graphs: the overlap of the graphs, the edges that several graphs share (the core), their descriptors, and the runs with graphs derived from the selected configurations (Section 6.2 and Annex A.5).</p>
+<nav class="toc" aria-label="Items on this page"><a href="#table-6-3">Table 6.3</a> <a href="#figure-6-3">Figure 6.3</a> <a href="#table-a-7">Table A.7</a> <a href="#table-a-8">Table A.8</a> <a href="#table-a-9">Table A.9</a> <a href="#figure-o-5">Figure O.5</a> <a href="#table-o-9">Table O.9</a> <a href="#figure-6-4">Figure 6.4</a> <a href="#table-6-4">Table 6.4</a> <a href="#table-o-15">Table O.15</a> <a href="#table-o-12">Table O.12</a> <a href="#table-o-13">Table O.13</a> <a href="#table-o-14">Table O.14</a> <a href="#figure-o-6">Figure O.6</a> <a href="#figure-o-7">Figure O.7</a> <a href="#figure-6-5">Figure 6.5</a> <a href="#table-a-10">Table A.10</a> <a href="#table-a-11">Table A.11</a> <a href="#table-o-16">Table O.16</a> <a href="#table-o-17">Table O.17</a> <a href="#table-6-5">Table 6.5</a> <a href="#table-o-10">Table O.10</a> <a href="#table-o-11">Table O.11</a> <a href="#table-o-18">Table O.18</a> <a href="#table-6-6">Table 6.6</a> <a href="#table-a-12">Table A.12</a></nav>
+<section class="item" id="table-6-3" data-label="tab:edge-graphs"><div class="item-head"><h2><a class="num" href="#table-6-3">Table 6.3</a> <span class="short">The graphs compared in each dataset.</span></h2><span class="badge pdf" title="Printed in the thesis">In the PDF</span></div><p class="caption">The five graphs compared in each dataset: the configuration selected for each construction in Section 6.1.1 (Table <a href="sweeps.html#table-6-1">6.1</a>) with its mean absolute error, number of edges, density (edges over the 95,266 node pairs of the 437 AirQ nodes and the 21,321 node pairs of the 207 METR-LA nodes), number of isolated nodes (share of all nodes), degree (minimum/mean/maximum), and share of its edges (in %) that are present in all four smaller graphs ("All four"; not defined for ED-K on AirQ and ED-T on METR-LA) and in all five graphs of the dataset ("All five").</p><div class="view" data-view="table"><div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l" scope="col"></th>
+<th class="a-c" scope="col"></th>
+<th class="a-r" scope="col"></th>
+<th class="a-r" scope="col"></th>
+<th class="a-r" scope="col"></th>
+<th class="a-r" scope="col"></th>
+<th class="a-c" scope="col"></th>
+<th class="a-c" colspan="2" scope="col"><strong>Shared (%)</strong></th>
+</tr>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Graph"><strong>Graph</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by Setting"><strong>Setting</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by MAE"><strong>MAE</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by Edges"><strong>Edges</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="4" scope="col" aria-sort="none"><button type="button" title="Sort by Density"><strong>Density</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="5" scope="col" aria-sort="none"><button type="button" title="Sort by Isolated"><strong>Isolated</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="6" scope="col" aria-sort="none"><button type="button" title="Sort by Degree"><strong>Degree</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="7" scope="col" aria-sort="none"><button type="button" title="Sort by Shared (%) / All four">All four<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="8" scope="col" aria-sort="none"><button type="button" title="Sort by Shared (%) / All five">All five<span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="group-head"><tr class="group"><th colspan="9" scope="rowgroup"><em>AirQ</em></th></tr></tbody>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">GEO-K</th>
+<td class="a-c"><i>k</i> = 5</td>
+<td class="a-r" data-v="16.596">16.596</td>
+<td class="a-r" data-v="1447">1,447</td>
+<td class="a-r" data-v="0.015">0.015</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-c">5 / 6.6 / 11</td>
+<td class="a-r" data-v="60.2">60.2</td>
+<td class="a-r" data-v="60.1">60.1</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">PS-K</th>
+<td class="a-c"><i>k</i> = 6</td>
+<td class="a-r" data-v="17.166">17.166</td>
+<td class="a-r" data-v="1841">1,841</td>
+<td class="a-r" data-v="0.019">0.019</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-c">6 / 8.4 / 30</td>
+<td class="a-r" data-v="47.3">47.3</td>
+<td class="a-r" data-v="47.2">47.2</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">GEO-T</th>
+<td class="a-c"><i>s</i> = 0.01</td>
+<td class="a-r" data-v="17.37">17.370</td>
+<td class="a-r" data-v="2842">2,842</td>
+<td class="a-r" data-v="0.03">0.030</td>
+<td class="a-r" data-v="14">14 (3.2%)</td>
+<td class="a-c">0 / 13.0 / 43</td>
+<td class="a-r" data-v="30.6">30.6</td>
+<td class="a-r" data-v="30.6">30.6</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">PS-T</th>
+<td class="a-c"><i>s</i> = 0.10</td>
+<td class="a-r" data-v="18.774">18.774</td>
+<td class="a-r" data-v="3768">3,768</td>
+<td class="a-r" data-v="0.04">0.040</td>
+<td class="a-r" data-v="31">31 (7.1%)</td>
+<td class="a-c">0 / 17.2 / 48</td>
+<td class="a-r" data-v="23.1">23.1</td>
+<td class="a-r" data-v="23.1">23.1</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">ED-K</th>
+<td class="a-c"><i>k</i> = 46</td>
+<td class="a-r" data-v="23.409">23.409</td>
+<td class="a-r" data-v="16035">16,035</td>
+<td class="a-r" data-v="0.168">0.168</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-c">46 / 73.4 / 414</td>
+<td class="a-r">–</td>
+<td class="a-r" data-v="5.4">5.4</td>
+</tr>
+</tbody>
+<tbody class="group-head"><tr class="group"><th colspan="9" scope="rowgroup"><em>METR-LA</em></th></tr></tbody>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">ED-K</th>
+<td class="a-c"><i>k</i> = 6</td>
+<td class="a-r" data-v="4.777">4.777</td>
+<td class="a-r" data-v="911">911</td>
+<td class="a-r" data-v="0.043">0.043</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-c">6 / 8.8 / 30</td>
+<td class="a-r" data-v="24.3">24.3</td>
+<td class="a-r" data-v="22.1">22.1</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">SED-K</th>
+<td class="a-c"><i>k</i> = 4</td>
+<td class="a-r" data-v="5.181">5.181</td>
+<td class="a-r" data-v="649">649</td>
+<td class="a-r" data-v="0.03">0.030</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-c">4 / 6.3 / 36</td>
+<td class="a-r" data-v="34.1">34.1</td>
+<td class="a-r" data-v="31">31.0</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">ED-T</th>
+<td class="a-c"><i>s</i> = 0.44</td>
+<td class="a-r" data-v="5.316">5.316</td>
+<td class="a-r" data-v="4502">4,502</td>
+<td class="a-r" data-v="0.211">0.211</td>
+<td class="a-r" data-v="4">4 (1.9%)</td>
+<td class="a-c">0 / 43.5 / 116</td>
+<td class="a-r">–</td>
+<td class="a-r" data-v="4.5">4.5</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">PS-K</th>
+<td class="a-c"><i>k</i> = 6</td>
+<td class="a-r" data-v="5.47">5.470</td>
+<td class="a-r" data-v="839">839</td>
+<td class="a-r" data-v="0.039">0.039</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-c">6 / 8.1 / 20</td>
+<td class="a-r" data-v="26.3">26.3</td>
+<td class="a-r" data-v="24">24.0</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">PS-T</th>
+<td class="a-c"><i>s</i> = 0.11</td>
+<td class="a-r" data-v="5.666">5.666</td>
+<td class="a-r" data-v="403">403</td>
+<td class="a-r" data-v="0.019">0.019</td>
+<td class="a-r" data-v="47">47 (22.7%)</td>
+<td class="a-c">0 / 3.9 / 19</td>
+<td class="a-r" data-v="54.8">54.8</td>
+<td class="a-r" data-v="49.9">49.9</td>
+</tr>
+</tbody>
+</table></div></div><div class="downloads"><a class="action small" href="csv/table-6-3.csv" download>CSV</a></div></section>
+<section class="item" id="figure-6-3" data-label="fig:edge-overlap"><div class="item-head"><h2><a class="num" href="#figure-6-3">Figure 6.3</a> <span class="short">Edge-set overlap of the compared graphs.</span></h2><span class="badge pdf" title="Printed in the thesis">In the PDF</span></div><p class="caption">Edge-set overlap of the five compared graphs of each dataset (top: AirQ; bottom: METR-LA): Jaccard index (left) and overlap coefficient (right) of every pair, with the values written in the cells. The graphs are ordered by number of edges, given in brackets.</p><div class="tabs" role="tablist"><button type="button" role="tab" data-view="chart" aria-selected="true">Interactive chart</button><button type="button" role="tab" data-view="image" aria-selected="false">As in the PDF</button></div><div class="view" data-view="chart"><div class="controls"></div><div class="plot" data-chart="figure-6-3" style="height:900px" role="img" aria-label="Interactive version of Figure 6.3"></div></div><div class="view" data-view="image" hidden><img src="img/figure-6-3.png" alt="Figure 6.3 as printed in the thesis" loading="lazy"></div><div class="downloads"><a class="action small" href="csv/figure-6-3.csv" download>Data of the chart (CSV)</a></div></section>
+<section class="item" id="table-a-7" data-label="tab:ann-edge-pairs"><div class="item-head"><h2><a class="num" href="#table-a-7">Table A.7</a> <span class="short">Edge-set overlap of every pair of graphs.</span></h2><span class="badge pdf" title="Printed in the thesis">In the PDF</span></div><p class="caption">Edge-set overlap of every pair of graphs. |<i>A</i>| and |<i>B</i>|: numbers of edges; ratio: larger over smaller graph; <i>J</i>: Jaccard index; <i>J</i><sub>max</sub>: largest Jaccard index attainable given the two sizes (smaller over larger graph); <i>J</i>/<i>J</i><sub>max</sub>: observed share of that limit; <i>J</i><sub>rand</sub> and <i>O</i><sub>rand</sub>: Jaccard index and overlap coefficient expected for two independent random graphs with the same numbers of edges, computed from an expected intersection of |<i>A</i>||<i>B</i>|/<i>N</i> with <i>N</i> the number of node pairs; <i>O</i>: overlap coefficient; ΔMAE: absolute difference between the MAE of the two graphs (Table <a href="edges.html#table-6-3">6.3</a>). Spearman correlation of ΔMAE with <i>J</i> (with <i>O</i>) over the pairs among the four smaller graphs, i.e. excluding the pairs that include the largest graph of the dataset: −0.49 (0.60) for the six AirQ pairs, −0.14 (−0.20) for the six METR-LA pairs and −0.10 (0.24) for the twelve pairs together.</p><div class="tabs" role="tablist"><button type="button" role="tab" data-view="table" aria-selected="true">Table</button><button type="button" role="tab" data-view="chart" aria-selected="false">Chart</button></div><div class="view" data-view="table"><div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Pair"><strong>Pair</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by |A|">|<i>A</i>|<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by |B|">|<i>B</i>|<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by Ratio"><strong>Ratio</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="4" scope="col" aria-sort="none"><button type="button" title="Sort by |A ∩ B|">|<i>A</i> ∩ <i>B</i>|<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="5" scope="col" aria-sort="none"><button type="button" title="Sort by J"><i>J</i><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="6" scope="col" aria-sort="none"><button type="button" title="Sort by J_max"><i>J</i><sub>max</sub><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="7" scope="col" aria-sort="none"><button type="button" title="Sort by J/J_max"><i>J</i>/<i>J</i><sub>max</sub><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="8" scope="col" aria-sort="none"><button type="button" title="Sort by J_rand"><i>J</i><sub>rand</sub><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="9" scope="col" aria-sort="none"><button type="button" title="Sort by O"><i>O</i><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="10" scope="col" aria-sort="none"><button type="button" title="Sort by O_rand"><i>O</i><sub>rand</sub><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="11" scope="col" aria-sort="none"><button type="button" title="Sort by ΔMAE">ΔMAE<span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="group-head"><tr class="group"><th colspan="12" scope="rowgroup"><strong>AirQ</strong></th></tr></tbody>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">GEO-K/PS-K</th>
+<td class="a-r" data-v="1447">1,447</td>
+<td class="a-r" data-v="1841">1,841</td>
+<td class="a-r" data-v="1.3">1.3</td>
+<td class="a-r" data-v="1045">1,045</td>
+<td class="a-r" data-v="0.466">0.466</td>
+<td class="a-r" data-v="0.786">0.786</td>
+<td class="a-r" data-v="59.3">59.3%</td>
+<td class="a-r" data-v="0.009">0.009</td>
+<td class="a-r" data-v="0.722">0.722</td>
+<td class="a-r" data-v="0.019">0.019</td>
+<td class="a-r" data-v="0.57">0.57</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">GEO-K/GEO-T</th>
+<td class="a-r" data-v="1447">1,447</td>
+<td class="a-r" data-v="2842">2,842</td>
+<td class="a-r" data-v="2">2.0</td>
+<td class="a-r" data-v="1264">1,264</td>
+<td class="a-r" data-v="0.418">0.418</td>
+<td class="a-r" data-v="0.509">0.509</td>
+<td class="a-r" data-v="82.1">82.1%</td>
+<td class="a-r" data-v="0.01">0.010</td>
+<td class="a-r" data-v="0.874">0.874</td>
+<td class="a-r" data-v="0.03">0.030</td>
+<td class="a-r" data-v="0.77">0.77</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">GEO-K/PS-T</th>
+<td class="a-r" data-v="1447">1,447</td>
+<td class="a-r" data-v="3768">3,768</td>
+<td class="a-r" data-v="2.6">2.6</td>
+<td class="a-r" data-v="1098">1,098</td>
+<td class="a-r" data-v="0.267">0.267</td>
+<td class="a-r" data-v="0.384">0.384</td>
+<td class="a-r" data-v="69.4">69.4%</td>
+<td class="a-r" data-v="0.011">0.011</td>
+<td class="a-r" data-v="0.759">0.759</td>
+<td class="a-r" data-v="0.04">0.040</td>
+<td class="a-r" data-v="2.18">2.18</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">GEO-K/ED-K</th>
+<td class="a-r" data-v="1447">1,447</td>
+<td class="a-r" data-v="16035">16,035</td>
+<td class="a-r" data-v="11.1">11.1</td>
+<td class="a-r" data-v="1302">1,302</td>
+<td class="a-r" data-v="0.08">0.080</td>
+<td class="a-r" data-v="0.09">0.090</td>
+<td class="a-r" data-v="89.2">89.2%</td>
+<td class="a-r" data-v="0.014">0.014</td>
+<td class="a-r" data-v="0.9">0.900</td>
+<td class="a-r" data-v="0.168">0.168</td>
+<td class="a-r" data-v="6.81">6.81</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">PS-K/GEO-T</th>
+<td class="a-r" data-v="1841">1,841</td>
+<td class="a-r" data-v="2842">2,842</td>
+<td class="a-r" data-v="1.5">1.5</td>
+<td class="a-r" data-v="1299">1,299</td>
+<td class="a-r" data-v="0.384">0.384</td>
+<td class="a-r" data-v="0.648">0.648</td>
+<td class="a-r" data-v="59.3">59.3%</td>
+<td class="a-r" data-v="0.012">0.012</td>
+<td class="a-r" data-v="0.706">0.706</td>
+<td class="a-r" data-v="0.03">0.030</td>
+<td class="a-r" data-v="0.2">0.20</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">PS-K/PS-T</th>
+<td class="a-r" data-v="1841">1,841</td>
+<td class="a-r" data-v="3768">3,768</td>
+<td class="a-r" data-v="2">2.0</td>
+<td class="a-r" data-v="1493">1,493</td>
+<td class="a-r" data-v="0.363">0.363</td>
+<td class="a-r" data-v="0.489">0.489</td>
+<td class="a-r" data-v="74.2">74.2%</td>
+<td class="a-r" data-v="0.013">0.013</td>
+<td class="a-r" data-v="0.811">0.811</td>
+<td class="a-r" data-v="0.04">0.040</td>
+<td class="a-r" data-v="1.61">1.61</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">PS-K/ED-K</th>
+<td class="a-r" data-v="1841">1,841</td>
+<td class="a-r" data-v="16035">16,035</td>
+<td class="a-r" data-v="8.7">8.7</td>
+<td class="a-r" data-v="1759">1,759</td>
+<td class="a-r" data-v="0.109">0.109</td>
+<td class="a-r" data-v="0.115">0.115</td>
+<td class="a-r" data-v="95.1">95.1%</td>
+<td class="a-r" data-v="0.018">0.018</td>
+<td class="a-r" data-v="0.955">0.955</td>
+<td class="a-r" data-v="0.168">0.168</td>
+<td class="a-r" data-v="6.24">6.24</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">GEO-T/PS-T</th>
+<td class="a-r" data-v="2842">2,842</td>
+<td class="a-r" data-v="3768">3,768</td>
+<td class="a-r" data-v="1.3">1.3</td>
+<td class="a-r" data-v="2128">2,128</td>
+<td class="a-r" data-v="0.475">0.475</td>
+<td class="a-r" data-v="0.754">0.754</td>
+<td class="a-r" data-v="62.9">62.9%</td>
+<td class="a-r" data-v="0.017">0.017</td>
+<td class="a-r" data-v="0.749">0.749</td>
+<td class="a-r" data-v="0.04">0.040</td>
+<td class="a-r" data-v="1.4">1.40</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">GEO-T/ED-K</th>
+<td class="a-r" data-v="2842">2,842</td>
+<td class="a-r" data-v="16035">16,035</td>
+<td class="a-r" data-v="5.6">5.6</td>
+<td class="a-r" data-v="2453">2,453</td>
+<td class="a-r" data-v="0.149">0.149</td>
+<td class="a-r" data-v="0.177">0.177</td>
+<td class="a-r" data-v="84.3">84.3%</td>
+<td class="a-r" data-v="0.026">0.026</td>
+<td class="a-r" data-v="0.863">0.863</td>
+<td class="a-r" data-v="0.168">0.168</td>
+<td class="a-r" data-v="6.04">6.04</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">PS-T/ED-K</th>
+<td class="a-r" data-v="3768">3,768</td>
+<td class="a-r" data-v="16035">16,035</td>
+<td class="a-r" data-v="4.3">4.3</td>
+<td class="a-r" data-v="3375">3,375</td>
+<td class="a-r" data-v="0.205">0.205</td>
+<td class="a-r" data-v="0.235">0.235</td>
+<td class="a-r" data-v="87.4">87.4%</td>
+<td class="a-r" data-v="0.033">0.033</td>
+<td class="a-r" data-v="0.896">0.896</td>
+<td class="a-r" data-v="0.168">0.168</td>
+<td class="a-r" data-v="4.64">4.64</td>
+</tr>
+</tbody>
+<tbody class="group-head"><tr class="group"><th colspan="12" scope="rowgroup"><strong>METR-LA</strong></th></tr></tbody>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">ED-K/SED-K</th>
+<td class="a-r" data-v="911">911</td>
+<td class="a-r" data-v="649">649</td>
+<td class="a-r" data-v="1.4">1.4</td>
+<td class="a-r" data-v="500">500</td>
+<td class="a-r" data-v="0.472">0.472</td>
+<td class="a-r" data-v="0.712">0.712</td>
+<td class="a-r" data-v="66.2">66.2%</td>
+<td class="a-r" data-v="0.018">0.018</td>
+<td class="a-r" data-v="0.77">0.770</td>
+<td class="a-r" data-v="0.043">0.043</td>
+<td class="a-r" data-v="0.4">0.40</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">ED-K/ED-T</th>
+<td class="a-r" data-v="911">911</td>
+<td class="a-r" data-v="4502">4,502</td>
+<td class="a-r" data-v="4.9">4.9</td>
+<td class="a-r" data-v="776">776</td>
+<td class="a-r" data-v="0.167">0.167</td>
+<td class="a-r" data-v="0.202">0.202</td>
+<td class="a-r" data-v="82.7">82.7%</td>
+<td class="a-r" data-v="0.037">0.037</td>
+<td class="a-r" data-v="0.852">0.852</td>
+<td class="a-r" data-v="0.211">0.211</td>
+<td class="a-r" data-v="0.54">0.54</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">ED-K/PS-K</th>
+<td class="a-r" data-v="911">911</td>
+<td class="a-r" data-v="839">839</td>
+<td class="a-r" data-v="1.1">1.1</td>
+<td class="a-r" data-v="479">479</td>
+<td class="a-r" data-v="0.377">0.377</td>
+<td class="a-r" data-v="0.921">0.921</td>
+<td class="a-r" data-v="40.9">40.9%</td>
+<td class="a-r" data-v="0.021">0.021</td>
+<td class="a-r" data-v="0.571">0.571</td>
+<td class="a-r" data-v="0.043">0.043</td>
+<td class="a-r" data-v="0.69">0.69</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">ED-K/PS-T</th>
+<td class="a-r" data-v="911">911</td>
+<td class="a-r" data-v="403">403</td>
+<td class="a-r" data-v="2.3">2.3</td>
+<td class="a-r" data-v="306">306</td>
+<td class="a-r" data-v="0.304">0.304</td>
+<td class="a-r" data-v="0.442">0.442</td>
+<td class="a-r" data-v="68.6">68.6%</td>
+<td class="a-r" data-v="0.013">0.013</td>
+<td class="a-r" data-v="0.759">0.759</td>
+<td class="a-r" data-v="0.043">0.043</td>
+<td class="a-r" data-v="0.89">0.89</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">SED-K/ED-T</th>
+<td class="a-r" data-v="649">649</td>
+<td class="a-r" data-v="4502">4,502</td>
+<td class="a-r" data-v="6.9">6.9</td>
+<td class="a-r" data-v="546">546</td>
+<td class="a-r" data-v="0.119">0.119</td>
+<td class="a-r" data-v="0.144">0.144</td>
+<td class="a-r" data-v="82.2">82.2%</td>
+<td class="a-r" data-v="0.027">0.027</td>
+<td class="a-r" data-v="0.841">0.841</td>
+<td class="a-r" data-v="0.211">0.211</td>
+<td class="a-r" data-v="0.13">0.13</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">SED-K/PS-K</th>
+<td class="a-r" data-v="649">649</td>
+<td class="a-r" data-v="839">839</td>
+<td class="a-r" data-v="1.3">1.3</td>
+<td class="a-r" data-v="291">291</td>
+<td class="a-r" data-v="0.243">0.243</td>
+<td class="a-r" data-v="0.774">0.774</td>
+<td class="a-r" data-v="31.4">31.4%</td>
+<td class="a-r" data-v="0.017">0.017</td>
+<td class="a-r" data-v="0.448">0.448</td>
+<td class="a-r" data-v="0.039">0.039</td>
+<td class="a-r" data-v="0.29">0.29</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">SED-K/PS-T</th>
+<td class="a-r" data-v="649">649</td>
+<td class="a-r" data-v="403">403</td>
+<td class="a-r" data-v="1.6">1.6</td>
+<td class="a-r" data-v="225">225</td>
+<td class="a-r" data-v="0.272">0.272</td>
+<td class="a-r" data-v="0.621">0.621</td>
+<td class="a-r" data-v="43.8">43.8%</td>
+<td class="a-r" data-v="0.012">0.012</td>
+<td class="a-r" data-v="0.558">0.558</td>
+<td class="a-r" data-v="0.03">0.030</td>
+<td class="a-r" data-v="0.48">0.48</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">ED-T/PS-K</th>
+<td class="a-r" data-v="4502">4,502</td>
+<td class="a-r" data-v="839">839</td>
+<td class="a-r" data-v="5.4">5.4</td>
+<td class="a-r" data-v="577">577</td>
+<td class="a-r" data-v="0.121">0.121</td>
+<td class="a-r" data-v="0.186">0.186</td>
+<td class="a-r" data-v="65">65.0%</td>
+<td class="a-r" data-v="0.034">0.034</td>
+<td class="a-r" data-v="0.688">0.688</td>
+<td class="a-r" data-v="0.211">0.211</td>
+<td class="a-r" data-v="0.15">0.15</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">ED-T/PS-T</th>
+<td class="a-r" data-v="4502">4,502</td>
+<td class="a-r" data-v="403">403</td>
+<td class="a-r" data-v="11.2">11.2</td>
+<td class="a-r" data-v="312">312</td>
+<td class="a-r" data-v="0.068">0.068</td>
+<td class="a-r" data-v="0.09">0.090</td>
+<td class="a-r" data-v="75.9">75.9%</td>
+<td class="a-r" data-v="0.018">0.018</td>
+<td class="a-r" data-v="0.774">0.774</td>
+<td class="a-r" data-v="0.211">0.211</td>
+<td class="a-r" data-v="0.35">0.35</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">PS-K/PS-T</th>
+<td class="a-r" data-v="839">839</td>
+<td class="a-r" data-v="403">403</td>
+<td class="a-r" data-v="2.1">2.1</td>
+<td class="a-r" data-v="348">348</td>
+<td class="a-r" data-v="0.389">0.389</td>
+<td class="a-r" data-v="0.48">0.480</td>
+<td class="a-r" data-v="81">81.0%</td>
+<td class="a-r" data-v="0.013">0.013</td>
+<td class="a-r" data-v="0.864">0.864</td>
+<td class="a-r" data-v="0.039">0.039</td>
+<td class="a-r" data-v="0.2">0.20</td>
+</tr>
+</tbody>
+</table></div></div><div class="view" data-view="chart" hidden><div class="controls"></div><div class="plot" data-chart="table-a-7" style="height:420px" role="img" aria-label="Interactive version of Table A.7"></div></div><div class="downloads"><a class="action small" href="csv/table-a-7.csv" download>CSV</a></div></section>
+<section class="item" id="table-a-8" data-label="tab:ann-node-airq"><div class="item-head"><h2><a class="num" href="#table-a-8">Table A.8</a> <span class="short">Node-level neighborhood agreement, AirQ.</span></h2><span class="badge pdf" title="Printed in the thesis">In the PDF</span></div><p class="caption">Node-level agreement of the neighborhoods of the same node in two graphs, AirQ, over its 437 nodes. A node without neighbors in both graphs is assigned a value of 1 on both measures and a node without neighbors in only one graph a value of 0. The last two columns are the rank (Spearman) and linear (Pearson) correlation of the node degrees in the two graphs. Excluding the 8 nodes without neighbors in either graph of GEO-T/PS-T instead gives a mean Jaccard index of 0.449 and a mean overlap coefficient of 0.8235 (0.8267 including them).</p><div class="tabs" role="tablist"><button type="button" role="tab" data-view="table" aria-selected="true">Table</button><button type="button" role="tab" data-view="chart" aria-selected="false">Chart</button></div><div class="view" data-view="table"><div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l" scope="col"></th>
+<th class="a-c" colspan="2" scope="col"><strong>Nodes without</strong></th>
+<th class="a-c" colspan="4" scope="col"><strong>Jaccard index</strong></th>
+<th class="a-c" colspan="2" scope="col"><strong>Overlap coefficient</strong></th>
+<th class="a-c" colspan="2" scope="col"><strong>Degree correlation</strong></th>
+</tr>
+<tr>
+<th class="a-l" scope="col"></th>
+<th class="a-c" colspan="2" scope="col"><strong>neighbors in</strong></th>
+<th class="a-r" scope="col"></th>
+<th class="a-r" scope="col"></th>
+<th class="a-r" scope="col"></th>
+<th class="a-r" scope="col"></th>
+<th class="a-r" scope="col"></th>
+<th class="a-r" scope="col"></th>
+<th class="a-r" scope="col"></th>
+<th class="a-r" scope="col"></th>
+</tr>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Pair"><strong>Pair</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by Nodes without neighbors in / one graph">one graph<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by Nodes without neighbors in / both">both<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by Jaccard index / mean">mean<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="4" scope="col" aria-sort="none"><button type="button" title="Sort by Jaccard index / median">median<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="5" scope="col" aria-sort="none"><button type="button" title="Sort by Jaccard index / &lt;0.25">&lt;0.25<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="6" scope="col" aria-sort="none"><button type="button" title="Sort by Jaccard index / &lt;0.5">&lt;0.5<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="7" scope="col" aria-sort="none"><button type="button" title="Sort by Overlap coefficient / mean">mean<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="8" scope="col" aria-sort="none"><button type="button" title="Sort by Overlap coefficient / median">median<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="9" scope="col" aria-sort="none"><button type="button" title="Sort by Degree correlation / Spearman">Spearman<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="10" scope="col" aria-sort="none"><button type="button" title="Sort by Degree correlation / Pearson">Pearson<span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">GEO-K/PS-K</th>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="0.5">0.500</td>
+<td class="a-r" data-v="0.5">0.500</td>
+<td class="a-r" data-v="11.2">11.2</td>
+<td class="a-r" data-v="45.8">45.8</td>
+<td class="a-r" data-v="0.757">0.757</td>
+<td class="a-r" data-v="0.8">0.800</td>
+<td class="a-r" data-v="0.23">0.230</td>
+<td class="a-r" data-v="0.154">0.154</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">GEO-K/GEO-T</th>
+<td class="a-r" data-v="14">14</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="0.529">0.529</td>
+<td class="a-r" data-v="0.5">0.500</td>
+<td class="a-r" data-v="15.1">15.1</td>
+<td class="a-r" data-v="47.6">47.6</td>
+<td class="a-r" data-v="0.952">0.952</td>
+<td class="a-r" data-v="1">1.000</td>
+<td class="a-r" data-v="0.442">0.442</td>
+<td class="a-r" data-v="0.386">0.386</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">GEO-K/PS-T</th>
+<td class="a-r" data-v="31">31</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="0.313">0.313</td>
+<td class="a-r" data-v="0.278">0.278</td>
+<td class="a-r" data-v="40.5">40.5</td>
+<td class="a-r" data-v="82.4">82.4</td>
+<td class="a-r" data-v="0.83">0.830</td>
+<td class="a-r" data-v="1">1.000</td>
+<td class="a-r" data-v="0.161">0.161</td>
+<td class="a-r" data-v="0.136">0.136</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">GEO-K/ED-K</th>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="0.104">0.104</td>
+<td class="a-r" data-v="0.104">0.104</td>
+<td class="a-r" data-v="100">100.0</td>
+<td class="a-r" data-v="100">100.0</td>
+<td class="a-r" data-v="0.901">0.901</td>
+<td class="a-r" data-v="1">1.000</td>
+<td class="a-r" data-v="-0.093">−0.093</td>
+<td class="a-r" data-v="-0.092">−0.092</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">PS-K/GEO-T</th>
+<td class="a-r" data-v="14">14</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="0.437">0.437</td>
+<td class="a-r" data-v="0.429">0.429</td>
+<td class="a-r" data-v="19">19.0</td>
+<td class="a-r" data-v="59.3">59.3</td>
+<td class="a-r" data-v="0.828">0.828</td>
+<td class="a-r" data-v="0.9">0.900</td>
+<td class="a-r" data-v="0.269">0.269</td>
+<td class="a-r" data-v="0.257">0.257</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">PS-K/PS-T</th>
+<td class="a-r" data-v="31">31</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="0.405">0.405</td>
+<td class="a-r" data-v="0.379">0.379</td>
+<td class="a-r" data-v="18.1">18.1</td>
+<td class="a-r" data-v="71.2">71.2</td>
+<td class="a-r" data-v="0.898">0.898</td>
+<td class="a-r" data-v="1">1.000</td>
+<td class="a-r" data-v="0.492">0.492</td>
+<td class="a-r" data-v="0.471">0.471</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">PS-K/ED-K</th>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="0.136">0.136</td>
+<td class="a-r" data-v="0.131">0.131</td>
+<td class="a-r" data-v="96.8">96.8</td>
+<td class="a-r" data-v="100">100.0</td>
+<td class="a-r" data-v="0.953">0.953</td>
+<td class="a-r" data-v="1">1.000</td>
+<td class="a-r" data-v="0.213">0.213</td>
+<td class="a-r" data-v="0.295">0.295</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">GEO-T/PS-T</th>
+<td class="a-r" data-v="29">29</td>
+<td class="a-r" data-v="8">8</td>
+<td class="a-r" data-v="0.459">0.459</td>
+<td class="a-r" data-v="0.471">0.471</td>
+<td class="a-r" data-v="20.6">20.6</td>
+<td class="a-r" data-v="51.3">51.3</td>
+<td class="a-r" data-v="0.827">0.827</td>
+<td class="a-r" data-v="0.938">0.938</td>
+<td class="a-r" data-v="0.626">0.626</td>
+<td class="a-r" data-v="0.589">0.589</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">GEO-T/ED-K</th>
+<td class="a-r" data-v="14">14</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="0.186">0.186</td>
+<td class="a-r" data-v="0.14">0.140</td>
+<td class="a-r" data-v="70.7">70.7</td>
+<td class="a-r" data-v="96.1">96.1</td>
+<td class="a-r" data-v="0.854">0.854</td>
+<td class="a-r" data-v="0.976">0.976</td>
+<td class="a-r" data-v="0.025">0.025</td>
+<td class="a-r" data-v="-0.002">−0.002</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">PS-T/ED-K</th>
+<td class="a-r" data-v="31">31</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="0.255">0.255</td>
+<td class="a-r" data-v="0.261">0.261</td>
+<td class="a-r" data-v="47.8">47.8</td>
+<td class="a-r" data-v="88.3">88.3</td>
+<td class="a-r" data-v="0.858">0.858</td>
+<td class="a-r" data-v="0.964">0.964</td>
+<td class="a-r" data-v="0.121">0.121</td>
+<td class="a-r" data-v="-0.032">−0.032</td>
+</tr>
+</tbody>
+</table></div></div><div class="view" data-view="chart" hidden><div class="controls"></div><div class="plot" data-chart="table-a-8" style="height:420px" role="img" aria-label="Interactive version of Table A.8"></div></div><div class="downloads"><a class="action small" href="csv/table-a-8.csv" download>CSV</a></div></section>
+<section class="item" id="table-a-9" data-label="tab:ann-node-metrla"><div class="item-head"><h2><a class="num" href="#table-a-9">Table A.9</a> <span class="short">Node-level neighborhood agreement, METR-LA.</span></h2><span class="badge pdf" title="Printed in the thesis">In the PDF</span></div><p class="caption">Node-level agreement of the neighborhoods of the same node in two graphs, METR-LA, over its 207 nodes. A node without neighbors in both graphs is assigned a value of 1 on both measures and a node without neighbors in only one graph a value of 0. The last two columns are the rank (Spearman) and linear (Pearson) correlation of the node degrees in the two graphs.</p><div class="tabs" role="tablist"><button type="button" role="tab" data-view="table" aria-selected="true">Table</button><button type="button" role="tab" data-view="chart" aria-selected="false">Chart</button></div><div class="view" data-view="table"><div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l" scope="col"></th>
+<th class="a-c" colspan="2" scope="col"><strong>Nodes without</strong></th>
+<th class="a-c" colspan="4" scope="col"><strong>Jaccard index</strong></th>
+<th class="a-c" colspan="2" scope="col"><strong>Overlap coefficient</strong></th>
+<th class="a-c" colspan="2" scope="col"><strong>Degree correlation</strong></th>
+</tr>
+<tr>
+<th class="a-l" scope="col"></th>
+<th class="a-c" colspan="2" scope="col"><strong>neighbors in</strong></th>
+<th class="a-r" scope="col"></th>
+<th class="a-r" scope="col"></th>
+<th class="a-r" scope="col"></th>
+<th class="a-r" scope="col"></th>
+<th class="a-r" scope="col"></th>
+<th class="a-r" scope="col"></th>
+<th class="a-r" scope="col"></th>
+<th class="a-r" scope="col"></th>
+</tr>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Pair"><strong>Pair</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by Nodes without neighbors in / one graph">one graph<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by Nodes without neighbors in / both">both<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by Jaccard index / mean">mean<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="4" scope="col" aria-sort="none"><button type="button" title="Sort by Jaccard index / median">median<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="5" scope="col" aria-sort="none"><button type="button" title="Sort by Jaccard index / &lt;0.25">&lt;0.25<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="6" scope="col" aria-sort="none"><button type="button" title="Sort by Jaccard index / &lt;0.5">&lt;0.5<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="7" scope="col" aria-sort="none"><button type="button" title="Sort by Overlap coefficient / mean">mean<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="8" scope="col" aria-sort="none"><button type="button" title="Sort by Overlap coefficient / median">median<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="9" scope="col" aria-sort="none"><button type="button" title="Sort by Degree correlation / Spearman">Spearman<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="10" scope="col" aria-sort="none"><button type="button" title="Sort by Degree correlation / Pearson">Pearson<span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">ED-K/SED-K</th>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="0.495">0.495</td>
+<td class="a-r" data-v="0.5">0.500</td>
+<td class="a-r" data-v="6.8">6.8</td>
+<td class="a-r" data-v="48.3">48.3</td>
+<td class="a-r" data-v="0.811">0.811</td>
+<td class="a-r" data-v="0.8">0.800</td>
+<td class="a-r" data-v="0.647">0.647</td>
+<td class="a-r" data-v="0.839">0.839</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">ED-K/ED-T</th>
+<td class="a-r" data-v="4">4</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="0.285">0.285</td>
+<td class="a-r" data-v="0.178">0.178</td>
+<td class="a-r" data-v="60.9">60.9</td>
+<td class="a-r" data-v="78.7">78.7</td>
+<td class="a-r" data-v="0.954">0.954</td>
+<td class="a-r" data-v="1">1.000</td>
+<td class="a-r" data-v="0.463">0.463</td>
+<td class="a-r" data-v="0.46">0.460</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">ED-K/PS-K</th>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="0.425">0.425</td>
+<td class="a-r" data-v="0.417">0.417</td>
+<td class="a-r" data-v="26.1">26.1</td>
+<td class="a-r" data-v="55.6">55.6</td>
+<td class="a-r" data-v="0.647">0.647</td>
+<td class="a-r" data-v="0.667">0.667</td>
+<td class="a-r" data-v="0.252">0.252</td>
+<td class="a-r" data-v="0.176">0.176</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">ED-K/PS-T</th>
+<td class="a-r" data-v="47">47</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="0.334">0.334</td>
+<td class="a-r" data-v="0.286">0.286</td>
+<td class="a-r" data-v="42">42.0</td>
+<td class="a-r" data-v="66.2">66.2</td>
+<td class="a-r" data-v="0.685">0.685</td>
+<td class="a-r" data-v="0.875">0.875</td>
+<td class="a-r" data-v="-0.083">−0.083</td>
+<td class="a-r" data-v="-0.057">−0.057</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">SED-K/ED-T</th>
+<td class="a-r" data-v="4">4</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="0.239">0.239</td>
+<td class="a-r" data-v="0.134">0.134</td>
+<td class="a-r" data-v="66.7">66.7</td>
+<td class="a-r" data-v="81.6">81.6</td>
+<td class="a-r" data-v="0.913">0.913</td>
+<td class="a-r" data-v="1">1.000</td>
+<td class="a-r" data-v="0.361">0.361</td>
+<td class="a-r" data-v="0.397">0.397</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">SED-K/PS-K</th>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="0.28">0.280</td>
+<td class="a-r" data-v="0.25">0.250</td>
+<td class="a-r" data-v="47.3">47.3</td>
+<td class="a-r" data-v="82.6">82.6</td>
+<td class="a-r" data-v="0.548">0.548</td>
+<td class="a-r" data-v="0.5">0.500</td>
+<td class="a-r" data-v="0.28">0.280</td>
+<td class="a-r" data-v="0.078">0.078</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">SED-K/PS-T</th>
+<td class="a-r" data-v="47">47</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="0.315">0.315</td>
+<td class="a-r" data-v="0.263">0.263</td>
+<td class="a-r" data-v="41.1">41.1</td>
+<td class="a-r" data-v="72.5">72.5</td>
+<td class="a-r" data-v="0.609">0.609</td>
+<td class="a-r" data-v="0.75">0.750</td>
+<td class="a-r" data-v="-0.029">−0.029</td>
+<td class="a-r" data-v="-0.101">−0.101</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">ED-T/PS-K</th>
+<td class="a-r" data-v="4">4</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="0.214">0.214</td>
+<td class="a-r" data-v="0.153">0.153</td>
+<td class="a-r" data-v="69.1">69.1</td>
+<td class="a-r" data-v="89.4">89.4</td>
+<td class="a-r" data-v="0.801">0.801</td>
+<td class="a-r" data-v="0.875">0.875</td>
+<td class="a-r" data-v="-0.074">−0.074</td>
+<td class="a-r" data-v="-0.083">−0.083</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">ED-T/PS-T</th>
+<td class="a-r" data-v="51">51</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="0.207">0.207</td>
+<td class="a-r" data-v="0.083">0.083</td>
+<td class="a-r" data-v="69.6">69.6</td>
+<td class="a-r" data-v="83.1">83.1</td>
+<td class="a-r" data-v="0.688">0.688</td>
+<td class="a-r" data-v="1">1.000</td>
+<td class="a-r" data-v="-0.455">−0.455</td>
+<td class="a-r" data-v="-0.392">−0.392</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">PS-K/PS-T</th>
+<td class="a-r" data-v="47">47</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="0.37">0.370</td>
+<td class="a-r" data-v="0.333">0.333</td>
+<td class="a-r" data-v="38.6">38.6</td>
+<td class="a-r" data-v="59.4">59.4</td>
+<td class="a-r" data-v="0.738">0.738</td>
+<td class="a-r" data-v="1">1.000</td>
+<td class="a-r" data-v="0.483">0.483</td>
+<td class="a-r" data-v="0.578">0.578</td>
+</tr>
+</tbody>
+</table></div></div><div class="view" data-view="chart" hidden><div class="controls"></div><div class="plot" data-chart="table-a-9" style="height:420px" role="img" aria-label="Interactive version of Table A.9"></div></div><div class="downloads"><a class="action small" href="csv/table-a-9.csv" download>CSV</a></div></section>
+<section class="item" id="figure-o-5" data-label="ofig:node-overlap"><div class="item-head"><h2><a class="num" href="#figure-o-5">Figure O.5</a> <span class="short">Node-level neighborhood agreement, all five graphs.</span></h2><span class="badge online" title="Shown only in the online appendix">Online appendix</span></div><p class="caption">Agreement of the neighborhoods of the same node in two graphs, for the ten pairs of the five graphs of each dataset (left: AirQ; right: METR-LA): Jaccard index (top) and overlap coefficient (bottom). The six pairs among the four smaller graphs (Section 6.3.3) come first. The four pairs that include the largest graph of the dataset (ED-K on AirQ, ED-T on METR-LA) follow and are shaded. Boxes show the quartiles with the median as a line, whiskers the 10th and 90th percentiles, and markers the mean. Nodes without neighbors in only one graph are included with a value of 0 and nodes without neighbors in both graphs with a value of 1. The statistics are given in Tables <a href="edges.html#table-a-8">A.8</a> and <a href="edges.html#table-a-9">A.9</a>.</p><div class="tabs" role="tablist"><button type="button" role="tab" data-view="chart" aria-selected="true">Interactive chart</button><button type="button" role="tab" data-view="image" aria-selected="false">As in the PDF</button></div><div class="view" data-view="chart"><div class="controls"></div><div class="plot" data-chart="figure-o-5" style="height:520px" role="img" aria-label="Interactive version of Figure O.5"></div></div><div class="view" data-view="image" hidden><img src="img/figure-o-5.png" alt="Figure O.5 as printed in the thesis" loading="lazy"></div><div class="downloads"><a class="action small" href="csv/figure-o-5.csv" download>Data of the chart (CSV)</a></div></section>
+<section class="item" id="table-o-9" data-label="otab:edge-nbhd"><div class="item-head"><h2><a class="num" href="#table-o-9">Table O.9</a> <span class="short">Mean overlap coefficient of the neighbor sets of the two endpoints of an edge in two graphs, after removing the other endpoint, for the edges contained in both graphs and in only one of them, for every pair of the five graphs of each dataset (Section 6.3.3).</span></h2><span class="badge online" title="Shown only in the online appendix">Online appendix</span></div><p class="caption">Mean overlap coefficient of the neighbor sets of the two endpoints of an edge in two graphs, after removing the other endpoint, for the edges contained in both graphs and in only one of them, for every pair of the five graphs of each dataset (Section 6.3.3).</p><div class="tabs" role="tablist"><button type="button" role="tab" data-view="table" aria-selected="true">Table</button><button type="button" role="tab" data-view="chart" aria-selected="false">Chart</button></div><div class="view" data-view="table"><div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l" scope="col"></th>
+<th class="a-l" scope="col"></th>
+<th class="a-c" colspan="2" scope="col"><strong>Edge in both graphs</strong></th>
+<th class="a-c" colspan="2" scope="col"><strong>Edge in one graph</strong></th>
+<th class="a-r" scope="col"></th>
+</tr>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Dataset"><strong>Dataset</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-l sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by Pair"><strong>Pair</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by Edge in both graphs / n"><i>n</i><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by Edge in both graphs / mean">mean<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="4" scope="col" aria-sort="none"><button type="button" title="Sort by Edge in one graph / n"><i>n</i><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="5" scope="col" aria-sort="none"><button type="button" title="Sort by Edge in one graph / mean">mean<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="6" scope="col" aria-sort="none"><button type="button" title="Sort by difference">difference<span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">AirQ</th>
+<td class="a-l">GEO-K/PS-K</td>
+<td class="a-r" data-v="1045">1,045</td>
+<td class="a-r" data-v="0.784">0.784</td>
+<td class="a-r" data-v="1198">1,198</td>
+<td class="a-r" data-v="0.703">0.703</td>
+<td class="a-r" data-v="0.08">0.080</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">AirQ</th>
+<td class="a-l">GEO-K/GEO-T</td>
+<td class="a-r" data-v="1264">1,264</td>
+<td class="a-r" data-v="0.979">0.979</td>
+<td class="a-r" data-v="1761">1,761</td>
+<td class="a-r" data-v="0.967">0.967</td>
+<td class="a-r" data-v="0.013">0.013</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">AirQ</th>
+<td class="a-l">GEO-K/PS-T</td>
+<td class="a-r" data-v="1098">1,098</td>
+<td class="a-r" data-v="0.909">0.909</td>
+<td class="a-r" data-v="3019">3,019</td>
+<td class="a-r" data-v="0.885">0.885</td>
+<td class="a-r" data-v="0.023">0.023</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">AirQ</th>
+<td class="a-l">GEO-K/ED-K</td>
+<td class="a-r" data-v="1302">1,302</td>
+<td class="a-r" data-v="0.921">0.921</td>
+<td class="a-r" data-v="14878">14,878</td>
+<td class="a-r" data-v="0.886">0.886</td>
+<td class="a-r" data-v="0.035">0.035</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">AirQ</th>
+<td class="a-l">PS-K/GEO-T</td>
+<td class="a-r" data-v="1299">1,299</td>
+<td class="a-r" data-v="0.871">0.871</td>
+<td class="a-r" data-v="2085">2,085</td>
+<td class="a-r" data-v="0.832">0.832</td>
+<td class="a-r" data-v="0.04">0.040</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">AirQ</th>
+<td class="a-l">PS-K/PS-T</td>
+<td class="a-r" data-v="1493">1,493</td>
+<td class="a-r" data-v="0.954">0.954</td>
+<td class="a-r" data-v="2623">2,623</td>
+<td class="a-r" data-v="0.925">0.925</td>
+<td class="a-r" data-v="0.029">0.029</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">AirQ</th>
+<td class="a-l">PS-K/ED-K</td>
+<td class="a-r" data-v="1759">1,759</td>
+<td class="a-r" data-v="0.966">0.966</td>
+<td class="a-r" data-v="14358">14,358</td>
+<td class="a-r" data-v="0.961">0.961</td>
+<td class="a-r" data-v="0.005">0.005</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">AirQ</th>
+<td class="a-l">GEO-T/PS-T</td>
+<td class="a-r" data-v="2128">2,128</td>
+<td class="a-r" data-v="0.899">0.899</td>
+<td class="a-r" data-v="2354">2,354</td>
+<td class="a-r" data-v="0.848">0.848</td>
+<td class="a-r" data-v="0.051">0.051</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">AirQ</th>
+<td class="a-l">GEO-T/ED-K</td>
+<td class="a-r" data-v="2453">2,453</td>
+<td class="a-r" data-v="0.885">0.885</td>
+<td class="a-r" data-v="13971">13,971</td>
+<td class="a-r" data-v="0.849">0.849</td>
+<td class="a-r" data-v="0.036">0.036</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">AirQ</th>
+<td class="a-l">PS-T/ED-K</td>
+<td class="a-r" data-v="3375">3,375</td>
+<td class="a-r" data-v="0.904">0.904</td>
+<td class="a-r" data-v="13053">13,053</td>
+<td class="a-r" data-v="0.886">0.886</td>
+<td class="a-r" data-v="0.018">0.018</td>
+</tr>
+</tbody>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">METR-LA</th>
+<td class="a-l">ED-K/SED-K</td>
+<td class="a-r" data-v="500">500</td>
+<td class="a-r" data-v="0.812">0.812</td>
+<td class="a-r" data-v="560">560</td>
+<td class="a-r" data-v="0.761">0.761</td>
+<td class="a-r" data-v="0.051">0.051</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">METR-LA</th>
+<td class="a-l">ED-K/ED-T</td>
+<td class="a-r" data-v="776">776</td>
+<td class="a-r" data-v="0.962">0.962</td>
+<td class="a-r" data-v="3861">3,861</td>
+<td class="a-r" data-v="0.979">0.979</td>
+<td class="a-r" data-v="-0.017">−0.017</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">METR-LA</th>
+<td class="a-l">ED-K/PS-K</td>
+<td class="a-r" data-v="479">479</td>
+<td class="a-r" data-v="0.707">0.707</td>
+<td class="a-r" data-v="792">792</td>
+<td class="a-r" data-v="0.571">0.571</td>
+<td class="a-r" data-v="0.136">0.136</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">METR-LA</th>
+<td class="a-l">ED-K/PS-T</td>
+<td class="a-r" data-v="306">306</td>
+<td class="a-r" data-v="0.837">0.837</td>
+<td class="a-r" data-v="702">702</td>
+<td class="a-r" data-v="0.527">0.527</td>
+<td class="a-r" data-v="0.31">0.310</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">METR-LA</th>
+<td class="a-l">SED-K/ED-T</td>
+<td class="a-r" data-v="546">546</td>
+<td class="a-r" data-v="0.913">0.913</td>
+<td class="a-r" data-v="4059">4,059</td>
+<td class="a-r" data-v="0.95">0.950</td>
+<td class="a-r" data-v="-0.038">−0.038</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">METR-LA</th>
+<td class="a-l">SED-K/PS-K</td>
+<td class="a-r" data-v="291">291</td>
+<td class="a-r" data-v="0.666">0.666</td>
+<td class="a-r" data-v="906">906</td>
+<td class="a-r" data-v="0.465">0.465</td>
+<td class="a-r" data-v="0.201">0.201</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">METR-LA</th>
+<td class="a-l">SED-K/PS-T</td>
+<td class="a-r" data-v="225">225</td>
+<td class="a-r" data-v="0.766">0.766</td>
+<td class="a-r" data-v="602">602</td>
+<td class="a-r" data-v="0.467">0.467</td>
+<td class="a-r" data-v="0.298">0.298</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">METR-LA</th>
+<td class="a-l">ED-T/PS-K</td>
+<td class="a-r" data-v="577">577</td>
+<td class="a-r" data-v="0.842">0.842</td>
+<td class="a-r" data-v="4187">4,187</td>
+<td class="a-r" data-v="0.827">0.827</td>
+<td class="a-r" data-v="0.015">0.015</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">METR-LA</th>
+<td class="a-l">ED-T/PS-T</td>
+<td class="a-r" data-v="312">312</td>
+<td class="a-r" data-v="0.88">0.880</td>
+<td class="a-r" data-v="4281">4,281</td>
+<td class="a-r" data-v="0.564">0.564</td>
+<td class="a-r" data-v="0.317">0.317</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">METR-LA</th>
+<td class="a-l">PS-K/PS-T</td>
+<td class="a-r" data-v="348">348</td>
+<td class="a-r" data-v="0.883">0.883</td>
+<td class="a-r" data-v="546">546</td>
+<td class="a-r" data-v="0.65">0.650</td>
+<td class="a-r" data-v="0.233">0.233</td>
+</tr>
+</tbody>
+</table></div></div><div class="view" data-view="chart" hidden><div class="controls"></div><div class="plot" data-chart="table-o-9" style="height:420px" role="img" aria-label="Interactive version of Table O.9"></div></div><div class="downloads"><a class="action small" href="csv/table-o-9.csv" download>CSV</a></div></section>
+<section class="item" id="figure-6-4" data-label="fig:edge-backbone-map"><div class="item-head"><h2><a class="num" href="#figure-6-4">Figure 6.4</a> <span class="short">The core on the map of the nodes.</span></h2><span class="badge pdf" title="Printed in the thesis">In the PDF</span></div><p class="caption">Core of the four smaller graphs (violet) and the other edges of the most accurate graph (gray): GEO-K for the AirQ stations, shown in two panels divided at the largest gap between their latitudes (a, b), and ED-K for the METR-LA sensors (c). Filled markers are nodes with a core edge, and open markers are nodes without one. The axes give longitude and latitude, with the aspect ratio of the mean latitude of each panel. The bar gives the scale.</p><div class="tabs" role="tablist"><button type="button" role="tab" data-view="chart" aria-selected="true">Interactive chart</button><button type="button" role="tab" data-view="image" aria-selected="false">As in the PDF</button></div><div class="view" data-view="chart"><div class="controls"></div><div class="plot" data-chart="figure-6-4" style="height:640px" role="img" aria-label="Interactive version of Figure 6.4"></div></div><div class="view" data-view="image" hidden><img src="img/figure-6-4.png" alt="Figure 6.4 as printed in the thesis" loading="lazy"></div><div class="downloads"><a class="action small" href="csv/figure-6-4.csv" download>Data of the chart (CSV)</a></div></section>
+<section class="item" id="table-6-4" data-label="tab:edge-frequency"><div class="item-head"><h2><a class="num" href="#table-6-4">Table 6.4</a> <span class="short">Number of edges present in one to four of the four smaller graphs.</span></h2><span class="badge pdf" title="Printed in the thesis">In the PDF</span></div><p class="caption">Number of distinct edges present in exactly one to four of the four smaller graphs of each dataset (without ED-K on AirQ and without ED-T on METR-LA), their share of the union of the four graphs (%), and the share of these edges that is also present in the largest graph (% in ED-K, % in ED-T). Graphs: number of graphs containing the edge.</p><div class="view" data-view="table"><div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l" scope="col"></th>
+<th class="a-c" colspan="3" scope="col"><strong>AirQ</strong> (without ED-K)</th>
+<th class="a-c" colspan="3" scope="col"><strong>METR-LA</strong> (without ED-T)</th>
+</tr>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Graphs"><strong>Graphs</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by AirQ (without ED-K) / Edges">Edges<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by AirQ (without ED-K) / %">%<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by AirQ (without ED-K) / % in ED-K">% in ED-K<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="4" scope="col" aria-sort="none"><button type="button" title="Sort by METR-LA (without ED-T) / Edges">Edges<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="5" scope="col" aria-sort="none"><button type="button" title="Sort by METR-LA (without ED-T) / %">%<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="6" scope="col" aria-sort="none"><button type="button" title="Sort by METR-LA (without ED-T) / % in ED-T">% in ED-T<span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">One</th>
+<td class="a-r" data-v="2051">2,051</td>
+<td class="a-r" data-v="42.8">42.8</td>
+<td class="a-r" data-v="70.5">70.5</td>
+<td class="a-r" data-v="707">707</td>
+<td class="a-r" data-v="48.4">48.4</td>
+<td class="a-r" data-v="61.2">61.2</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Two</th>
+<td class="a-r" data-v="1262">1,262</td>
+<td class="a-r" data-v="26.3">26.3</td>
+<td class="a-r" data-v="88.7">88.7</td>
+<td class="a-r" data-v="388">388</td>
+<td class="a-r" data-v="26.6">26.6</td>
+<td class="a-r" data-v="79.1">79.1</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Three</th>
+<td class="a-r" data-v="613">613</td>
+<td class="a-r" data-v="12.8">12.8</td>
+<td class="a-r" data-v="94">94.0</td>
+<td class="a-r" data-v="145">145</td>
+<td class="a-r" data-v="9.9">9.9</td>
+<td class="a-r" data-v="82.8">82.8</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Four</th>
+<td class="a-r" data-v="871">871</td>
+<td class="a-r" data-v="18.2">18.2</td>
+<td class="a-r" data-v="99.8">99.8</td>
+<td class="a-r" data-v="221">221</td>
+<td class="a-r" data-v="15.1">15.1</td>
+<td class="a-r" data-v="91">91.0</td>
+</tr>
+</tbody>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">At least three</th>
+<td class="a-r" data-v="1484">1,484</td>
+<td class="a-r" data-v="30.9">30.9</td>
+<td class="a-r" data-v="97.4">97.4</td>
+<td class="a-r" data-v="366">366</td>
+<td class="a-r" data-v="25.1">25.1</td>
+<td class="a-r" data-v="87.7">87.7</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Union</th>
+<td class="a-r" data-v="4797">4,797</td>
+<td class="a-r" data-v="100">100</td>
+<td class="a-r" data-v="83.6">83.6</td>
+<td class="a-r" data-v="1461">1,461</td>
+<td class="a-r" data-v="100">100</td>
+<td class="a-r" data-v="72.6">72.6</td>
+</tr>
+</tbody>
+</table></div></div><div class="downloads"><a class="action small" href="csv/table-6-4.csv" download>CSV</a></div></section>
+<section class="item" id="table-o-15" data-label="otab:freq-five"><div class="item-head"><h2><a class="num" href="#table-o-15">Table O.15</a> <span class="short">Number of edges present in one to five of the five graphs of each dataset (five-graph version of Table <a href="edges.html#table-6-4">6.4</a>).</span></h2><span class="badge online" title="Shown only in the online appendix">Online appendix</span></div><p class="caption">Number of edges present in one to five of the five graphs of each dataset (five-graph version of Table <a href="edges.html#table-6-4">6.4</a>).</p><div class="view" data-view="table"><div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l" scope="col"></th>
+<th class="a-c" colspan="2" scope="col"><strong>AirQ</strong></th>
+<th class="a-c" colspan="2" scope="col"><strong>METR-LA</strong></th>
+</tr>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Graphs"><strong>Graphs</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by AirQ / Edges">Edges<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by AirQ / %">%<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by METR-LA / Edges">Edges<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="4" scope="col" aria-sort="none"><button type="button" title="Sort by METR-LA / %">%<span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">One</th>
+<td class="a-r" data-v="12631">12,631</td>
+<td class="a-r" data-v="75.1">75.1</td>
+<td class="a-r" data-v="3715">3,715</td>
+<td class="a-r" data-v="75.8">75.8</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Two</th>
+<td class="a-r" data-v="1587">1,587</td>
+<td class="a-r" data-v="9.4">9.4</td>
+<td class="a-r" data-v="514">514</td>
+<td class="a-r" data-v="10.5">10.5</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Three</th>
+<td class="a-r" data-v="1157">1,157</td>
+<td class="a-r" data-v="6.9">6.9</td>
+<td class="a-r" data-v="332">332</td>
+<td class="a-r" data-v="6.8">6.8</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Four</th>
+<td class="a-r" data-v="578">578</td>
+<td class="a-r" data-v="3.4">3.4</td>
+<td class="a-r" data-v="140">140</td>
+<td class="a-r" data-v="2.9">2.9</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Five</th>
+<td class="a-r" data-v="869">869</td>
+<td class="a-r" data-v="5.2">5.2</td>
+<td class="a-r" data-v="201">201</td>
+<td class="a-r" data-v="4.1">4.1</td>
+</tr>
+</tbody>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">At least three</th>
+<td class="a-r" data-v="2604">2,604</td>
+<td class="a-r" data-v="15.5">15.5</td>
+<td class="a-r" data-v="673">673</td>
+<td class="a-r" data-v="13.7">13.7</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">At least four</th>
+<td class="a-r" data-v="1447">1,447</td>
+<td class="a-r" data-v="8.6">8.6</td>
+<td class="a-r" data-v="341">341</td>
+<td class="a-r" data-v="7">7.0</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Union</th>
+<td class="a-r" data-v="16822">16,822</td>
+<td class="a-r" data-v="100">100</td>
+<td class="a-r" data-v="4902">4,902</td>
+<td class="a-r" data-v="100">100</td>
+</tr>
+</tbody>
+</table></div></div><div class="downloads"><a class="action small" href="csv/table-o-15.csv" download>CSV</a></div></section>
+<section class="item" id="table-o-12" data-label="otab:edge-backbone"><div class="item-head"><h2><a class="num" href="#table-o-12">Table O.12</a> <span class="short">The edges of the four smaller graphs by number of graphs, and the core as a graph.</span></h2><span class="badge online" title="Shown only in the online appendix">Online appendix</span></div><p class="caption">Upper part: edges of the union of the four smaller graphs of each dataset by the number of graphs that contain them (four: the core), the edges of the most accurate graph outside the core, and all node pairs. For each group: number of edges, median and 90th percentile of the straight-line distance between the two nodes, share of the pairs within one city (AirQ), and share of the pairs with a road-network route (METR-LA). Lower part: the core as a graph. Nodes with a core edge; nodes without one that are isolated in at least one of the four smaller graphs; connected components of the core and the sizes of the two largest; components within one city; mean and maximum number of core edges of a node.</p><div class="view" data-view="table"><div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l" scope="col"></th>
+<th class="a-r" scope="col"></th>
+<th class="a-c" colspan="2" scope="col"><strong>Distance (km)</strong></th>
+<th class="a-r" scope="col"><strong>Same</strong></th>
+<th class="a-r" scope="col"><strong>Road</strong></th>
+</tr>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Graphs"><strong>Graphs</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by Edges"><strong>Edges</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by Distance (km) / Median">Median<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by Distance (km) / 90th pct.">90th pct.<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="4" scope="col" aria-sort="none"><button type="button" title="Sort by Same city (%)"><strong>city (%)</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="5" scope="col" aria-sort="none"><button type="button" title="Sort by Road route (%)"><strong>route (%)</strong><span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="group-head"><tr class="group"><th colspan="6" scope="rowgroup"><em>AirQ</em></th></tr></tbody>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">Four (core)</th>
+<td class="a-r" data-v="871">871</td>
+<td class="a-r" data-v="12.2">12.2</td>
+<td class="a-r" data-v="30.9">30.9</td>
+<td class="a-r" data-v="87.4">87.4</td>
+<td class="a-r">–</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Three</th>
+<td class="a-r" data-v="613">613</td>
+<td class="a-r" data-v="23">23.0</td>
+<td class="a-r" data-v="40">40.0</td>
+<td class="a-r" data-v="76.3">76.3</td>
+<td class="a-r">–</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Two</th>
+<td class="a-r" data-v="1262">1,262</td>
+<td class="a-r" data-v="32.8">32.8</td>
+<td class="a-r" data-v="65.2">65.2</td>
+<td class="a-r" data-v="64.3">64.3</td>
+<td class="a-r">–</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">One</th>
+<td class="a-r" data-v="2051">2,051</td>
+<td class="a-r" data-v="56.8">56.8</td>
+<td class="a-r" data-v="109.7">109.7</td>
+<td class="a-r" data-v="37.2">37.2</td>
+<td class="a-r">–</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">GEO-K without the core</th>
+<td class="a-r" data-v="576">576</td>
+<td class="a-r" data-v="28.2">28.2</td>
+<td class="a-r" data-v="88.1">88.1</td>
+<td class="a-r" data-v="69.8">69.8</td>
+<td class="a-r">–</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">All node pairs</th>
+<td class="a-r" data-v="95266">95,266</td>
+<td class="a-r" data-v="422.3">422.3</td>
+<td class="a-r" data-v="1932.4">1,932.4</td>
+<td class="a-r" data-v="4">4.0</td>
+<td class="a-r">–</td>
+</tr>
+</tbody>
+<tbody class="group-head"><tr class="group"><th colspan="6" scope="rowgroup"><em>METR-LA</em></th></tr></tbody>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">Four (core)</th>
+<td class="a-r" data-v="221">221</td>
+<td class="a-r" data-v="1.1">1.1</td>
+<td class="a-r" data-v="2.8">2.8</td>
+<td class="a-r">–</td>
+<td class="a-r" data-v="97.3">97.3</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Three</th>
+<td class="a-r" data-v="145">145</td>
+<td class="a-r" data-v="2.1">2.1</td>
+<td class="a-r" data-v="8.5">8.5</td>
+<td class="a-r">–</td>
+<td class="a-r" data-v="89.7">89.7</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Two</th>
+<td class="a-r" data-v="388">388</td>
+<td class="a-r" data-v="4.7">4.7</td>
+<td class="a-r" data-v="16">16.0</td>
+<td class="a-r">–</td>
+<td class="a-r" data-v="61.3">61.3</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">One</th>
+<td class="a-r" data-v="707">707</td>
+<td class="a-r" data-v="6.9">6.9</td>
+<td class="a-r" data-v="19.4">19.4</td>
+<td class="a-r">–</td>
+<td class="a-r" data-v="53.3">53.3</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">ED-K without the core</th>
+<td class="a-r" data-v="690">690</td>
+<td class="a-r" data-v="5.4">5.4</td>
+<td class="a-r" data-v="18.1">18.1</td>
+<td class="a-r">–</td>
+<td class="a-r" data-v="60.6">60.6</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">All node pairs</th>
+<td class="a-r" data-v="21321">21,321</td>
+<td class="a-r" data-v="10.3">10.3</td>
+<td class="a-r" data-v="22.5">22.5</td>
+<td class="a-r">–</td>
+<td class="a-r" data-v="34.6">34.6</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Core as a graph"><strong>Core as a graph</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by AirQ"><em>AirQ</em><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by METR-LA"><em>METR-LA</em><span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">Nodes with a core edge</th>
+<td class="a-r">395 of 437</td>
+<td class="a-r">154 of 207</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Others isolated in a smaller graph</th>
+<td class="a-r">37 of 42</td>
+<td class="a-r">47 of 53</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Components (largest, second)</th>
+<td class="a-r" data-v="24">24 (186, 100)</td>
+<td class="a-r" data-v="27">27 (24, 18)</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Components within one city</th>
+<td class="a-r" data-v="22">22</td>
+<td class="a-r">–</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Core degree (mean, maximum)</th>
+<td class="a-r">4.4, 11</td>
+<td class="a-r">2.9, 7</td>
+</tr>
+</tbody>
+</table></div></div><div class="downloads"><a class="action small" href="csv/table-o-12.csv" download>CSV, part 1</a><a class="action small" href="csv/table-o-12-2.csv" download>CSV, part 2</a></div></section>
+<section class="item" id="table-o-13" data-label="otab:edge-own"><div class="item-head"><h2><a class="num" href="#table-o-13">Table O.13</a> <span class="short">Edges present in only one of the four smaller graphs, by graph.</span></h2><span class="badge online" title="Shown only in the online appendix">Online appendix</span></div><p class="caption">Edges present in only one of the four smaller graphs of each dataset, by the graph that contains them: number of edges of the graph; number of its edges that are in none of the other three smaller graphs, also as a share of the edges of the graph and of all such edges of the dataset (%); and how many of these are also present in the largest graph (ED-K on AirQ, ED-T on METR-LA) or in none of the five graphs. The counts follow by inclusion–exclusion from the sizes of the unions of all 31 subsets of the five graphs, which reproduce the graph sizes, the pairwise intersections and the multiplicities of Table <a href="edges.html#table-6-4">6.4</a>.</p><div class="view" data-view="table"><div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l" scope="col"></th>
+<th class="a-r" scope="col"></th>
+<th class="a-c" colspan="3" scope="col"><strong>In none of the other three</strong></th>
+<th class="a-c" colspan="2" scope="col"><strong>Of these, present</strong></th>
+</tr>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Graph"><strong>Graph</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by Edges"><strong>Edges</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by In none of the other three / Edges">Edges<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by In none of the other three / % of graph">% of graph<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="4" scope="col" aria-sort="none"><button type="button" title="Sort by In none of the other three / % of total">% of total<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="5" scope="col" aria-sort="none"><button type="button" title="Sort by Of these, present / in largest">in largest<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="6" scope="col" aria-sort="none"><button type="button" title="Sort by Of these, present / in no other">in no other<span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="group-head"><tr class="group"><th colspan="7" scope="rowgroup"><em>AirQ</em> (without ED-K)</th></tr></tbody>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">GEO-K</th>
+<td class="a-r" data-v="1447">1,447</td>
+<td class="a-r" data-v="89">89</td>
+<td class="a-r" data-v="6.2">6.2</td>
+<td class="a-r" data-v="4.3">4.3</td>
+<td class="a-r" data-v="48">48</td>
+<td class="a-r" data-v="41">41</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">PS-K</th>
+<td class="a-r" data-v="1841">1,841</td>
+<td class="a-r" data-v="186">186</td>
+<td class="a-r" data-v="10.1">10.1</td>
+<td class="a-r" data-v="9.1">9.1</td>
+<td class="a-r" data-v="155">155</td>
+<td class="a-r" data-v="31">31</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">GEO-T</th>
+<td class="a-r" data-v="2842">2,842</td>
+<td class="a-r" data-v="461">461</td>
+<td class="a-r" data-v="16.2">16.2</td>
+<td class="a-r" data-v="22.5">22.5</td>
+<td class="a-r" data-v="229">229</td>
+<td class="a-r" data-v="232">232</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">PS-T</th>
+<td class="a-r" data-v="3768">3,768</td>
+<td class="a-r" data-v="1315">1,315</td>
+<td class="a-r" data-v="34.9">34.9</td>
+<td class="a-r" data-v="64.1">64.1</td>
+<td class="a-r" data-v="1013">1,013</td>
+<td class="a-r" data-v="302">302</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Total</th>
+<td class="a-r"></td>
+<td class="a-r" data-v="2051">2,051</td>
+<td class="a-r"></td>
+<td class="a-r" data-v="100">100</td>
+<td class="a-r" data-v="1445">1,445</td>
+<td class="a-r" data-v="606">606</td>
+</tr>
+</tbody>
+<tbody class="group-head"><tr class="group"><th colspan="7" scope="rowgroup"><em>METR-LA</em> (without ED-T)</th></tr></tbody>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">ED-K</th>
+<td class="a-r" data-v="911">911</td>
+<td class="a-r" data-v="213">213</td>
+<td class="a-r" data-v="23.4">23.4</td>
+<td class="a-r" data-v="30.1">30.1</td>
+<td class="a-r" data-v="168">168</td>
+<td class="a-r" data-v="45">45</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">SED-K</th>
+<td class="a-r" data-v="649">649</td>
+<td class="a-r" data-v="146">146</td>
+<td class="a-r" data-v="22.5">22.5</td>
+<td class="a-r" data-v="20.7">20.7</td>
+<td class="a-r" data-v="93">93</td>
+<td class="a-r" data-v="53">53</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">PS-K</th>
+<td class="a-r" data-v="839">839</td>
+<td class="a-r" data-v="306">306</td>
+<td class="a-r" data-v="36.5">36.5</td>
+<td class="a-r" data-v="43.3">43.3</td>
+<td class="a-r" data-v="143">143</td>
+<td class="a-r" data-v="163">163</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">PS-T</th>
+<td class="a-r" data-v="403">403</td>
+<td class="a-r" data-v="42">42</td>
+<td class="a-r" data-v="10.4">10.4</td>
+<td class="a-r" data-v="5.9">5.9</td>
+<td class="a-r" data-v="29">29</td>
+<td class="a-r" data-v="13">13</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Total</th>
+<td class="a-r"></td>
+<td class="a-r" data-v="707">707</td>
+<td class="a-r"></td>
+<td class="a-r" data-v="100">100</td>
+<td class="a-r" data-v="433">433</td>
+<td class="a-r" data-v="274">274</td>
+</tr>
+</tbody>
+</table></div></div><div class="downloads"><a class="action small" href="csv/table-o-13.csv" download>CSV</a></div></section>
+<section class="item" id="table-o-14" data-label="otab:edge-backbone-k"><div class="item-head"><h2><a class="num" href="#table-o-14">Table O.14</a> <span class="short">Edges common to the first two to five selected graphs.</span></h2><span class="badge online" title="Shown only in the online appendix">Online appendix</span></div><p class="caption">Edges common to the first two to five selected graphs of each dataset, with the four smaller graphs in the order of their MAE and the largest graph last. Added: the graph added at each step. Share of the best graph: share of the edges of the most accurate graph. Nodes: nodes with at least one of these edges. Components: number of connected components of these edges, with the size of the largest in brackets. Median distance: median straight-line distance between the two nodes. Same city: share of the pairs within one city (AirQ). Road route: share of the pairs with a road-network route (METR-LA).</p><div class="view" data-view="table"><div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l" scope="col"></th>
+<th class="a-l" scope="col"></th>
+<th class="a-r" scope="col"></th>
+<th class="a-r" scope="col"><strong>Share of the</strong></th>
+<th class="a-r" scope="col"></th>
+<th class="a-r" scope="col"></th>
+<th class="a-r" scope="col"><strong>Median</strong></th>
+<th class="a-r" scope="col"><strong>Same</strong></th>
+<th class="a-r" scope="col"><strong>Road</strong></th>
+</tr>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Graphs"><strong>Graphs</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-l sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by Added"><strong>Added</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by Edges"><strong>Edges</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by Share of the best graph (%)"><strong>best graph (%)</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="4" scope="col" aria-sort="none"><button type="button" title="Sort by Nodes"><strong>Nodes</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="5" scope="col" aria-sort="none"><button type="button" title="Sort by Components"><strong>Components</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="6" scope="col" aria-sort="none"><button type="button" title="Sort by Median distance (km)"><strong>distance (km)</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="7" scope="col" aria-sort="none"><button type="button" title="Sort by Same city (%)"><strong>city (%)</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="8" scope="col" aria-sort="none"><button type="button" title="Sort by Road route (%)"><strong>route (%)</strong><span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="group-head"><tr class="group"><th colspan="9" scope="rowgroup"><em>AirQ</em> (best graph: GEO-K)</th></tr></tbody>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">Two</th>
+<td class="a-l">PS-K</td>
+<td class="a-r" data-v="1045">1,045</td>
+<td class="a-r" data-v="72.2">72.2</td>
+<td class="a-r" data-v="435">435</td>
+<td class="a-r" data-v="16">16 (225)</td>
+<td class="a-r" data-v="13.8">13.8</td>
+<td class="a-r" data-v="84.8">84.8</td>
+<td class="a-r">–</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Three</th>
+<td class="a-l">GEO-T</td>
+<td class="a-r" data-v="960">960</td>
+<td class="a-r" data-v="66.3">66.3</td>
+<td class="a-r" data-v="420">420</td>
+<td class="a-r" data-v="22">22 (202)</td>
+<td class="a-r" data-v="12.5">12.5</td>
+<td class="a-r" data-v="87.5">87.5</td>
+<td class="a-r">–</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Four</th>
+<td class="a-l">PS-T</td>
+<td class="a-r" data-v="871">871</td>
+<td class="a-r" data-v="60.2">60.2</td>
+<td class="a-r" data-v="395">395</td>
+<td class="a-r" data-v="24">24 (186)</td>
+<td class="a-r" data-v="12.2">12.2</td>
+<td class="a-r" data-v="87.4">87.4</td>
+<td class="a-r">–</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Five</th>
+<td class="a-l">ED-K</td>
+<td class="a-r" data-v="869">869</td>
+<td class="a-r" data-v="60.1">60.1</td>
+<td class="a-r" data-v="395">395</td>
+<td class="a-r" data-v="24">24 (186)</td>
+<td class="a-r" data-v="12.1">12.1</td>
+<td class="a-r" data-v="87.3">87.3</td>
+<td class="a-r">–</td>
+</tr>
+</tbody>
+<tbody class="group-head"><tr class="group"><th colspan="9" scope="rowgroup"><em>METR-LA</em> (best graph: ED-K)</th></tr></tbody>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">Two</th>
+<td class="a-l">SED-K</td>
+<td class="a-r" data-v="500">500</td>
+<td class="a-r" data-v="54.9">54.9</td>
+<td class="a-r" data-v="207">207</td>
+<td class="a-r" data-v="1">1 (207)</td>
+<td class="a-r" data-v="2.5">2.5</td>
+<td class="a-r">–</td>
+<td class="a-r" data-v="75.4">75.4</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Three</th>
+<td class="a-l">PS-K</td>
+<td class="a-r" data-v="290">290</td>
+<td class="a-r" data-v="31.8">31.8</td>
+<td class="a-r" data-v="184">184</td>
+<td class="a-r" data-v="24">24 (28)</td>
+<td class="a-r" data-v="1.4">1.4</td>
+<td class="a-r">–</td>
+<td class="a-r" data-v="95.2">95.2</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Four</th>
+<td class="a-l">PS-T</td>
+<td class="a-r" data-v="221">221</td>
+<td class="a-r" data-v="24.3">24.3</td>
+<td class="a-r" data-v="154">154</td>
+<td class="a-r" data-v="27">27 (24)</td>
+<td class="a-r" data-v="1.1">1.1</td>
+<td class="a-r">–</td>
+<td class="a-r" data-v="97.3">97.3</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Five</th>
+<td class="a-l">ED-T</td>
+<td class="a-r" data-v="201">201</td>
+<td class="a-r" data-v="22.1">22.1</td>
+<td class="a-r" data-v="150">150</td>
+<td class="a-r" data-v="28">28 (24)</td>
+<td class="a-r" data-v="1.1">1.1</td>
+<td class="a-r">–</td>
+<td class="a-r" data-v="98.5">98.5</td>
+</tr>
+</tbody>
+</table></div></div><div class="downloads"><a class="action small" href="csv/table-o-14.csv" download>CSV</a></div></section>
+<section class="item" id="figure-o-6" data-label="ofig:backbone-k-airq"><div class="item-head"><h2><a class="num" href="#figure-o-6">Figure O.6</a> <span class="short">Edges common to the first two to five selected graphs of AirQ.</span></h2><span class="badge online" title="Shown only in the online appendix">Online appendix</span></div><p class="caption">Edges common to the first two to five selected graphs of AirQ (rows, with GEO-K, PS-K, GEO-T, PS-T and ED-K in this order) in violet, on top of the other edges of GEO-K, the most accurate graph, in gray. Left: northern stations. Right: southern stations. Filled markers are stations with such an edge, and open markers are stations without one. The title of each panel gives the graphs and the number of common edges.</p><div class="tabs" role="tablist"><button type="button" role="tab" data-view="chart" aria-selected="true">Interactive chart</button><button type="button" role="tab" data-view="image" aria-selected="false">As in the PDF</button></div><div class="view" data-view="chart"><div class="controls"></div><div class="plot" data-chart="figure-o-6" style="height:620px" role="img" aria-label="Interactive version of Figure O.6"></div></div><div class="view" data-view="image" hidden><img src="img/figure-o-6.png" alt="Figure O.6 as printed in the thesis" loading="lazy"></div><div class="downloads"><a class="action small" href="csv/figure-o-6.csv" download>Data of the chart (CSV)</a></div></section>
+<section class="item" id="figure-o-7" data-label="ofig:backbone-k-metrla"><div class="item-head"><h2><a class="num" href="#figure-o-7">Figure O.7</a> <span class="short">Edges common to the first two to five selected graphs of METR-LA.</span></h2><span class="badge online" title="Shown only in the online appendix">Online appendix</span></div><p class="caption">Edges common to the first two to five selected graphs of METR-LA (panels a to d, with ED-K, SED-K, PS-K, PS-T and ED-T in this order) in violet, on top of the other edges of ED-K, the most accurate graph, in gray. Filled markers are sensors with such an edge, and open markers are sensors without one. The title of each panel gives the graphs and the number of common edges.</p><div class="tabs" role="tablist"><button type="button" role="tab" data-view="chart" aria-selected="true">Interactive chart</button><button type="button" role="tab" data-view="image" aria-selected="false">As in the PDF</button></div><div class="view" data-view="chart"><div class="controls"></div><div class="plot" data-chart="figure-o-7" style="height:620px" role="img" aria-label="Interactive version of Figure O.7"></div></div><div class="view" data-view="image" hidden><img src="img/figure-o-7.png" alt="Figure O.7 as printed in the thesis" loading="lazy"></div><div class="downloads"><a class="action small" href="csv/figure-o-7.csv" download>Data of the chart (CSV)</a></div></section>
+<section class="item" id="figure-6-5" data-label="fig:edge-descriptors"><div class="item-head"><h2><a class="num" href="#figure-6-5">Figure 6.5</a> <span class="short">Descriptors of the edges by number of graphs.</span></h2><span class="badge pdf" title="Printed in the thesis">In the PDF</span></div><p class="caption">Median all-pairs percentile of the edges of the union of the four smaller graphs (without ED-K on AirQ and without ED-T on METR-LA), by the number of graphs that contain the edge, for each descriptor (left: AirQ; right: METR-LA). A percentile of 0 corresponds to the closest or most similar node pair in the dataset and 50 (dashed line) to the median node pair. The geographic distance of METR-LA (open markers) is available only for a subset of the edges (Table <a href="edges.html#table-a-11">A.11</a>). Medians in the units of each descriptor are given in Tables <a href="edges.html#table-a-10">A.10</a> and <a href="edges.html#table-a-11">A.11</a>.</p><div class="tabs" role="tablist"><button type="button" role="tab" data-view="chart" aria-selected="true">Interactive chart</button><button type="button" role="tab" data-view="image" aria-selected="false">As in the PDF</button></div><div class="view" data-view="chart"><div class="controls"></div><div class="plot" data-chart="figure-6-5" style="height:470px" role="img" aria-label="Interactive version of Figure 6.5"></div></div><div class="view" data-view="image" hidden><img src="img/figure-6-5.png" alt="Figure 6.5 as printed in the thesis" loading="lazy"></div><div class="downloads"><a class="action small" href="csv/figure-6-5.csv" download>Data of the chart (CSV)</a></div></section>
+<section class="item" id="table-a-10" data-label="tab:ann-desc-airq-4"><div class="item-head"><h2><a class="num" href="#table-a-10">Table A.10</a> <span class="short">Descriptors of the edges by number of graphs, AirQ, four smaller graphs.</span></h2><span class="badge pdf" title="Printed in the thesis">In the PDF</span></div><p class="caption">Descriptors of the edges of the union of the four smaller graphs of AirQ (without ED-K), by number of graphs containing the edge: median value, followed in brackets by the median of the all-pairs percentile (0: closest or most similar node pair of the dataset; 50: median node pair). Geodesic distance and Pearson dissimilarity are the relational measures of GEO-K and GEO-T, and of PS-K and PS-T, respectively; the Euclidean distance and the sliding Euclidean distance are used by none of the four graphs. The Euclidean distance is undefined for the 105 of the 95,266 station pairs that are never observed at the same time step, 15 of them edges present in two graphs (1,247 defined).</p><div class="view" data-view="table"><div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Row">&nbsp;<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by Four graphs"><strong>Four graphs</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by Three graphs"><strong>Three graphs</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by Two graphs"><strong>Two graphs</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="4" scope="col" aria-sort="none"><button type="button" title="Sort by One graph"><strong>One graph</strong><span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">Edges</th>
+<td class="a-c" data-v="871">871</td>
+<td class="a-c" data-v="613">613</td>
+<td class="a-c" data-v="1262">1,262</td>
+<td class="a-c" data-v="2051">2,051</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">Geodesic distance (km)</th>
+<td class="a-c" data-v="12.2">12.2 (0.7)</td>
+<td class="a-c" data-v="23">23.0 (1.4)</td>
+<td class="a-c" data-v="32.8">32.8 (2.2)</td>
+<td class="a-c" data-v="56.8">56.8 (4.5)</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Pearson dissimilarity</th>
+<td class="a-c" data-v="0.124">0.124 (0.7)</td>
+<td class="a-c" data-v="0.167">0.167 (1.5)</td>
+<td class="a-c" data-v="0.196">0.196 (2.2)</td>
+<td class="a-c" data-v="0.233">0.233 (3.5)</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Euclidean distance</th>
+<td class="a-c" data-v="2081">2,081 (10.8)</td>
+<td class="a-c" data-v="2012">2,012 (10.0)</td>
+<td class="a-c" data-v="2139">2,139 (11.4)</td>
+<td class="a-c" data-v="3072">3,072 (20.9)</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Sliding Euclidean distance</th>
+<td class="a-c" data-v="2040">2,040 (18.9)</td>
+<td class="a-c" data-v="1931">1,931 (17.4)</td>
+<td class="a-c" data-v="1961">1,961 (17.8)</td>
+<td class="a-c" data-v="2930">2,930 (31.8)</td>
+</tr>
+</tbody>
+</table></div></div><div class="downloads"><a class="action small" href="csv/table-a-10.csv" download>CSV</a></div></section>
+<section class="item" id="table-a-11" data-label="tab:ann-desc-metrla-4"><div class="item-head"><h2><a class="num" href="#table-a-11">Table A.11</a> <span class="short">Descriptors of the edges by number of graphs, METR-LA, four smaller graphs.</span></h2><span class="badge pdf" title="Printed in the thesis">In the PDF</span></div><p class="caption">Descriptors of the edges of the union of the four smaller graphs of METR-LA (without ED-T), by number of graphs containing the edge: median value, followed in brackets by the median of the all-pairs percentile (0: closest or most similar node pair of the dataset; 50: median node pair). Pearson dissimilarity, Euclidean distance and sliding Euclidean distance are the relational measures of PS-K and PS-T, of ED-K, and of SED-K, respectively; the geographic distance is used by none of the four graphs. The geographic distance, the road-network distance between two sensors, is available for 34.6% of the 21,321 node pairs; the first row gives the share of the edges of each group for which it is available and the second its ratio to that baseline; the median and percentile of the geographic distance refer to the edges for which it is available.</p><div class="view" data-view="table"><div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Row">&nbsp;<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by Four graphs"><strong>Four graphs</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by Three graphs"><strong>Three graphs</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by Two graphs"><strong>Two graphs</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="4" scope="col" aria-sort="none"><button type="button" title="Sort by One graph"><strong>One graph</strong><span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">Edges</th>
+<td class="a-c" data-v="221">221</td>
+<td class="a-c" data-v="145">145</td>
+<td class="a-c" data-v="388">388</td>
+<td class="a-c" data-v="707">707</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Geographic distance available (%)</th>
+<td class="a-c" data-v="97.3">97.3</td>
+<td class="a-c" data-v="89.7">89.7</td>
+<td class="a-c" data-v="61.3">61.3</td>
+<td class="a-c" data-v="53.3">53.3</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Ratio to all node pairs (34.6%)</th>
+<td class="a-c" data-v="2.82">2.82</td>
+<td class="a-c" data-v="2.59">2.59</td>
+<td class="a-c" data-v="1.78">1.78</td>
+<td class="a-c" data-v="1.54">1.54</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">Geographic distance</th>
+<td class="a-c" data-v="3756">3,756 (6.8)</td>
+<td class="a-c" data-v="4518">4,518 (11.7)</td>
+<td class="a-c" data-v="5514">5,514 (21.7)</td>
+<td class="a-c" data-v="6430">6,430 (31.5)</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Pearson dissimilarity</th>
+<td class="a-c" data-v="0.156">0.156 (0.6)</td>
+<td class="a-c" data-v="0.277">0.277 (1.9)</td>
+<td class="a-c" data-v="0.522">0.522 (12.1)</td>
+<td class="a-c" data-v="0.578">0.578 (17.5)</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Euclidean distance</th>
+<td class="a-c" data-v="837">837 (4.5)</td>
+<td class="a-c" data-v="949">949 (6.8)</td>
+<td class="a-c" data-v="947">947 (6.7)</td>
+<td class="a-c" data-v="1186">1,186 (14.6)</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Sliding Euclidean distance</th>
+<td class="a-c" data-v="820">820 (8.2)</td>
+<td class="a-c" data-v="921">921 (12.8)</td>
+<td class="a-c" data-v="819">819 (8.1)</td>
+<td class="a-c" data-v="998">998 (17.8)</td>
+</tr>
+</tbody>
+</table></div></div><div class="downloads"><a class="action small" href="csv/table-a-11.csv" download>CSV</a></div></section>
+<section class="item" id="table-o-16" data-label="otab:desc-five-airq"><div class="item-head"><h2><a class="num" href="#table-o-16">Table O.16</a> <span class="short">Descriptors of the edges of the union of the five graphs of AirQ by the number of graphs containing the edge: median value and, in brackets, its percentile among all node pairs (five-graph version of Table <a href="edges.html#table-a-10">A.10</a>).</span></h2><span class="badge online" title="Shown only in the online appendix">Online appendix</span></div><p class="caption">Descriptors of the edges of the union of the five graphs of AirQ by the number of graphs containing the edge: median value and, in brackets, its percentile among all node pairs (five-graph version of Table <a href="edges.html#table-a-10">A.10</a>).</p><div class="view" data-view="table"><div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Row">&nbsp;<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by Five graphs"><strong>Five graphs</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by Four graphs"><strong>Four graphs</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by Three graphs"><strong>Three graphs</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="4" scope="col" aria-sort="none"><button type="button" title="Sort by Two graphs"><strong>Two graphs</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="5" scope="col" aria-sort="none"><button type="button" title="Sort by One graph"><strong>One graph</strong><span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">Edges</th>
+<td class="a-c" data-v="869">869</td>
+<td class="a-c" data-v="578">578</td>
+<td class="a-c" data-v="1157">1,157</td>
+<td class="a-c" data-v="1587">1,587</td>
+<td class="a-c" data-v="12631">12,631</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">Geodesic distance (km)</th>
+<td class="a-c" data-v="12.1">12.1 (0.7)</td>
+<td class="a-c" data-v="22.9">22.9 (1.4)</td>
+<td class="a-c" data-v="32.6">32.6 (2.2)</td>
+<td class="a-c" data-v="56.8">56.8 (4.5)</td>
+<td class="a-c" data-v="320.2">320.2 (41.5)</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Pearson dissimilarity</th>
+<td class="a-c" data-v="0.124">0.124 (0.7)</td>
+<td class="a-c" data-v="0.163">0.163 (1.4)</td>
+<td class="a-c" data-v="0.191">0.191 (2.1)</td>
+<td class="a-c" data-v="0.228">0.228 (3.3)</td>
+<td class="a-c" data-v="0.621">0.621 (38.9)</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Euclidean distance</th>
+<td class="a-c" data-v="2073">2,073 (10.7)</td>
+<td class="a-c" data-v="1809">1,809 (7.8)</td>
+<td class="a-c" data-v="2019">2,019 (10.1)</td>
+<td class="a-c" data-v="2835">2,835 (18.6)</td>
+<td class="a-c" data-v="2649">2,649 (16.8)</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Sliding Euclidean distance</th>
+<td class="a-c" data-v="2037">2,037 (18.9)</td>
+<td class="a-c" data-v="1750">1,750 (14.7)</td>
+<td class="a-c" data-v="1921">1,921 (17.3)</td>
+<td class="a-c" data-v="2634">2,634 (27.2)</td>
+<td class="a-c" data-v="1218">1,218 (8.4)</td>
+</tr>
+</tbody>
+</table></div></div><div class="downloads"><a class="action small" href="csv/table-o-16.csv" download>CSV</a></div></section>
+<section class="item" id="table-o-17" data-label="otab:desc-five-metrla"><div class="item-head"><h2><a class="num" href="#table-o-17">Table O.17</a> <span class="short">Descriptors of the edges of the union of the five graphs of METR-LA by the number of graphs containing the edge: median value and, in brackets, its percentile among all node pairs (five-graph version of Table <a href="edges.html#table-a-11">A.11</a>).</span></h2><span class="badge online" title="Shown only in the online appendix">Online appendix</span></div><p class="caption">Descriptors of the edges of the union of the five graphs of METR-LA by the number of graphs containing the edge: median value and, in brackets, its percentile among all node pairs (five-graph version of Table <a href="edges.html#table-a-11">A.11</a>).</p><div class="view" data-view="table"><div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Row">&nbsp;<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by Five graphs"><strong>Five graphs</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by Four graphs"><strong>Four graphs</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by Three graphs"><strong>Three graphs</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="4" scope="col" aria-sort="none"><button type="button" title="Sort by Two graphs"><strong>Two graphs</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="5" scope="col" aria-sort="none"><button type="button" title="Sort by One graph"><strong>One graph</strong><span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">Edges</th>
+<td class="a-c" data-v="201">201</td>
+<td class="a-c" data-v="140">140</td>
+<td class="a-c" data-v="332">332</td>
+<td class="a-c" data-v="514">514</td>
+<td class="a-c" data-v="3715">3,715</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Geographic distance available (%)</th>
+<td class="a-c" data-v="98.5">98.5</td>
+<td class="a-c" data-v="90">90.0</td>
+<td class="a-c" data-v="62.7">62.7</td>
+<td class="a-c" data-v="53.7">53.7</td>
+<td class="a-c" data-v="42.2">42.2</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Ratio to all node pairs (34.6%)</th>
+<td class="a-c" data-v="2.85">2.85</td>
+<td class="a-c" data-v="2.6">2.60</td>
+<td class="a-c" data-v="1.81">1.81</td>
+<td class="a-c" data-v="1.55">1.55</td>
+<td class="a-c" data-v="1.22">1.22</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">Geographic distance</th>
+<td class="a-c" data-v="3786">3,786 (6.9)</td>
+<td class="a-c" data-v="4427">4,427 (11.2)</td>
+<td class="a-c" data-v="5492">5,492 (21.4)</td>
+<td class="a-c" data-v="6489">6,489 (32.6)</td>
+<td class="a-c" data-v="7467">7,467 (48.2)</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Pearson dissimilarity</th>
+<td class="a-c" data-v="0.146">0.146 (0.6)</td>
+<td class="a-c" data-v="0.268">0.268 (1.7)</td>
+<td class="a-c" data-v="0.591">0.591 (19.1)</td>
+<td class="a-c" data-v="0.616">0.616 (21.7)</td>
+<td class="a-c" data-v="0.829">0.829 (51.7)</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Euclidean distance</th>
+<td class="a-c" data-v="806">806 (4.0)</td>
+<td class="a-c" data-v="945">945 (6.7)</td>
+<td class="a-c" data-v="863">863 (5.0)</td>
+<td class="a-c" data-v="1071">1,071 (10.1)</td>
+<td class="a-c" data-v="1144">1,144 (12.7)</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Sliding Euclidean distance</th>
+<td class="a-c" data-v="788">788 (7.2)</td>
+<td class="a-c" data-v="910">910 (12.2)</td>
+<td class="a-c" data-v="748">748 (6.1)</td>
+<td class="a-c" data-v="886">886 (11.0)</td>
+<td class="a-c" data-v="921">921 (12.8)</td>
+</tr>
+</tbody>
+</table></div></div><div class="downloads"><a class="action small" href="csv/table-o-17.csv" download>CSV</a></div></section>
+<section class="item" id="table-6-5" data-label="tab:edge-probabilities"><div class="item-head"><h2><a class="num" href="#table-6-5">Table 6.5</a> <span class="short">Probability that an edge present in all four smaller graphs is closer than an edge present in fewer of them.</span></h2><span class="badge pdf" title="Printed in the thesis">In the PDF</span></div><p class="caption">Probability that an edge present in all four smaller graphs has a smaller descriptor value (is closer or more similar) than an edge present in the number of graphs given in the column, with ties counted as one half (without ED-K on AirQ and without ED-T on METR-LA). A probability of 0.5 means no difference. Geographic distance: geodesic distance between stations on AirQ; road-network distance between sensors on METR-LA, defined only for pairs with an available route (Table <a href="edges.html#table-a-11">A.11</a>). <sup>†</sup>: Holm-adjusted <i>p</i> ≥ 0.05 of the two-sided Mann–Whitney test among the 24 comparisons of each dataset (Section 5.5.3). Cliff's <i>δ</i> and the <i>p</i>-values are given in Tables <a href="edges.html#table-o-10">O.10</a> and <a href="edges.html#table-o-11">O.11</a> of the online appendix.</p><div class="view" data-view="table"><div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l" scope="col"></th>
+<th class="a-c" colspan="3" scope="col"><strong>AirQ</strong></th>
+<th class="a-c" colspan="3" scope="col"><strong>METR-LA</strong></th>
+</tr>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Compared with edges present in"><strong>Compared with edges present in</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by AirQ / three">three<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by AirQ / two">two<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by AirQ / one">one<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="4" scope="col" aria-sort="none"><button type="button" title="Sort by METR-LA / three">three<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="5" scope="col" aria-sort="none"><button type="button" title="Sort by METR-LA / two">two<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="6" scope="col" aria-sort="none"><button type="button" title="Sort by METR-LA / one">one<span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">Geographic distance</th>
+<td class="a-c" data-v="0.709">0.709</td>
+<td class="a-c" data-v="0.845">0.845</td>
+<td class="a-c" data-v="0.977">0.977</td>
+<td class="a-c" data-v="0.644">0.644</td>
+<td class="a-c" data-v="0.783">0.783</td>
+<td class="a-c" data-v="0.839">0.839</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Pearson dissimilarity</th>
+<td class="a-c" data-v="0.71">0.710</td>
+<td class="a-c" data-v="0.822">0.822</td>
+<td class="a-c" data-v="0.952">0.952</td>
+<td class="a-c" data-v="0.863">0.863</td>
+<td class="a-c" data-v="0.969">0.969</td>
+<td class="a-c" data-v="0.996">0.996</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Euclidean distance</th>
+<td class="a-c" data-v="0.505">0.505<sup>†</sup></td>
+<td class="a-c" data-v="0.554">0.554</td>
+<td class="a-c" data-v="0.646">0.646</td>
+<td class="a-c" data-v="0.57">0.570<sup>†</sup></td>
+<td class="a-c" data-v="0.569">0.569</td>
+<td class="a-c" data-v="0.746">0.746</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Sliding Euclidean distance</th>
+<td class="a-c" data-v="0.499">0.499<sup>†</sup></td>
+<td class="a-c" data-v="0.539">0.539</td>
+<td class="a-c" data-v="0.634">0.634</td>
+<td class="a-c" data-v="0.546">0.546<sup>†</sup></td>
+<td class="a-c" data-v="0.496">0.496<sup>†</sup></td>
+<td class="a-c" data-v="0.644">0.644</td>
+</tr>
+</tbody>
+</table></div></div><div class="downloads"><a class="action small" href="csv/table-6-5.csv" download>CSV</a></div></section>
+<section class="item" id="table-o-10" data-label="otab:tests-airq"><div class="item-head"><h2><a class="num" href="#table-o-10">Table O.10</a> <span class="short">Cliff's <i>δ</i>, probability <i>P</i> = (1−<i>δ</i>)/2 and Holm-adjusted <i>p</i>-value of the two-sided Mann–Whitney test of each comparison of Table <a href="edges.html#table-6-5">6.5</a>, AirQ (24 comparisons per dataset).</span></h2><span class="badge online" title="Shown only in the online appendix">Online appendix</span></div><p class="caption">Cliff's <i>δ</i>, probability <i>P</i> = (1−<i>δ</i>)/2 and Holm-adjusted <i>p</i>-value of the two-sided Mann–Whitney test of each comparison of Table <a href="edges.html#table-6-5">6.5</a>, AirQ (24 comparisons per dataset).</p><div class="view" data-view="table"><div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Descriptor"><strong>Descriptor</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-l sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by Compared with"><strong>Compared with</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by n (four / other)"><i>n</i> (four / other)<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by Cliff&#x27;s δ">Cliff's <i>δ</i><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="4" scope="col" aria-sort="none"><button type="button" title="Sort by P"><i>P</i><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="5" scope="col" aria-sort="none"><button type="button" title="Sort by Holm p">Holm <i>p</i><span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">Geodesic distance</th>
+<td class="a-l">three graphs</td>
+<td class="a-r">871 / 613</td>
+<td class="a-c" data-v="-0.417">−0.417</td>
+<td class="a-c" data-v="0.709">0.709</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Geodesic distance</th>
+<td class="a-l">two graphs</td>
+<td class="a-r">871 / 1,262</td>
+<td class="a-c" data-v="-0.689">−0.689</td>
+<td class="a-c" data-v="0.845">0.845</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Geodesic distance</th>
+<td class="a-l">one graph</td>
+<td class="a-r">871 / 2,051</td>
+<td class="a-c" data-v="-0.954">−0.954</td>
+<td class="a-c" data-v="0.977">0.977</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">Pearson dissimilarity</th>
+<td class="a-l">three graphs</td>
+<td class="a-r">871 / 613</td>
+<td class="a-c" data-v="-0.419">−0.419</td>
+<td class="a-c" data-v="0.71">0.710</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Pearson dissimilarity</th>
+<td class="a-l">two graphs</td>
+<td class="a-r">871 / 1,262</td>
+<td class="a-c" data-v="-0.645">−0.645</td>
+<td class="a-c" data-v="0.822">0.822</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Pearson dissimilarity</th>
+<td class="a-l">one graph</td>
+<td class="a-r">871 / 2,051</td>
+<td class="a-c" data-v="-0.904">−0.904</td>
+<td class="a-c" data-v="0.952">0.952</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">Euclidean distance</th>
+<td class="a-l">three graphs</td>
+<td class="a-r">871 / 613</td>
+<td class="a-c" data-v="-0.009">−0.009</td>
+<td class="a-c" data-v="0.505">0.505</td>
+<td class="a-c" data-v="1">1.000</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Euclidean distance</th>
+<td class="a-l">two graphs</td>
+<td class="a-r">871 / 1,247</td>
+<td class="a-c" data-v="-0.107">−0.107</td>
+<td class="a-c" data-v="0.554">0.554</td>
+<td class="a-c" data-v="0.0002">0.0002</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Euclidean distance</th>
+<td class="a-l">one graph</td>
+<td class="a-r">871 / 2,051</td>
+<td class="a-c" data-v="-0.292">−0.292</td>
+<td class="a-c" data-v="0.646">0.646</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">Sliding Euclidean distance</th>
+<td class="a-l">three graphs</td>
+<td class="a-r">871 / 613</td>
+<td class="a-c" data-v="0.002">0.002</td>
+<td class="a-c" data-v="0.499">0.499</td>
+<td class="a-c" data-v="1">1.000</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Sliding Euclidean distance</th>
+<td class="a-l">two graphs</td>
+<td class="a-r">871 / 1,262</td>
+<td class="a-c" data-v="-0.079">−0.079</td>
+<td class="a-c" data-v="0.539">0.539</td>
+<td class="a-c" data-v="0.0078">0.0078</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Sliding Euclidean distance</th>
+<td class="a-l">one graph</td>
+<td class="a-r">871 / 2,051</td>
+<td class="a-c" data-v="-0.268">−0.268</td>
+<td class="a-c" data-v="0.634">0.634</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+</tbody>
+</table></div></div><div class="downloads"><a class="action small" href="csv/table-o-10.csv" download>CSV</a></div></section>
+<section class="item" id="table-o-11" data-label="otab:tests-metrla"><div class="item-head"><h2><a class="num" href="#table-o-11">Table O.11</a> <span class="short">Cliff's <i>δ</i>, probability <i>P</i> = (1−<i>δ</i>)/2 and Holm-adjusted <i>p</i>-value of the two-sided Mann–Whitney test of each comparison of Table <a href="edges.html#table-6-5">6.5</a>, METR-LA (24 comparisons per dataset).</span></h2><span class="badge online" title="Shown only in the online appendix">Online appendix</span></div><p class="caption">Cliff's <i>δ</i>, probability <i>P</i> = (1−<i>δ</i>)/2 and Holm-adjusted <i>p</i>-value of the two-sided Mann–Whitney test of each comparison of Table <a href="edges.html#table-6-5">6.5</a>, METR-LA (24 comparisons per dataset).</p><div class="view" data-view="table"><div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Descriptor"><strong>Descriptor</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-l sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by Compared with"><strong>Compared with</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by n (four / other)"><i>n</i> (four / other)<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by Cliff&#x27;s δ">Cliff's <i>δ</i><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="4" scope="col" aria-sort="none"><button type="button" title="Sort by P"><i>P</i><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="5" scope="col" aria-sort="none"><button type="button" title="Sort by Holm p">Holm <i>p</i><span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">Geographic distance</th>
+<td class="a-l">three graphs</td>
+<td class="a-r">215 / 130</td>
+<td class="a-c" data-v="-0.287">−0.287</td>
+<td class="a-c" data-v="0.644">0.644</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Geographic distance</th>
+<td class="a-l">two graphs</td>
+<td class="a-r">215 / 238</td>
+<td class="a-c" data-v="-0.567">−0.567</td>
+<td class="a-c" data-v="0.783">0.783</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Geographic distance</th>
+<td class="a-l">one graph</td>
+<td class="a-r">215 / 377</td>
+<td class="a-c" data-v="-0.678">−0.678</td>
+<td class="a-c" data-v="0.839">0.839</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">Pearson dissimilarity</th>
+<td class="a-l">three graphs</td>
+<td class="a-r">221 / 145</td>
+<td class="a-c" data-v="-0.727">−0.727</td>
+<td class="a-c" data-v="0.863">0.863</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Pearson dissimilarity</th>
+<td class="a-l">two graphs</td>
+<td class="a-r">221 / 388</td>
+<td class="a-c" data-v="-0.937">−0.937</td>
+<td class="a-c" data-v="0.969">0.969</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Pearson dissimilarity</th>
+<td class="a-l">one graph</td>
+<td class="a-r">221 / 707</td>
+<td class="a-c" data-v="-0.993">−0.993</td>
+<td class="a-c" data-v="0.996">0.996</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">Euclidean distance</th>
+<td class="a-l">three graphs</td>
+<td class="a-r">221 / 145</td>
+<td class="a-c" data-v="-0.14">−0.140</td>
+<td class="a-c" data-v="0.57">0.570</td>
+<td class="a-c" data-v="0.1198">0.1198</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Euclidean distance</th>
+<td class="a-l">two graphs</td>
+<td class="a-r">221 / 388</td>
+<td class="a-c" data-v="-0.137">−0.137</td>
+<td class="a-c" data-v="0.569">0.569</td>
+<td class="a-c" data-v="0.0341">0.0341</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Euclidean distance</th>
+<td class="a-l">one graph</td>
+<td class="a-r">221 / 707</td>
+<td class="a-c" data-v="-0.491">−0.491</td>
+<td class="a-c" data-v="0.746">0.746</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">Sliding Euclidean distance</th>
+<td class="a-l">three graphs</td>
+<td class="a-r">221 / 145</td>
+<td class="a-c" data-v="-0.093">−0.093</td>
+<td class="a-c" data-v="0.546">0.546</td>
+<td class="a-c" data-v="0.5355">0.5355</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Sliding Euclidean distance</th>
+<td class="a-l">two graphs</td>
+<td class="a-r">221 / 388</td>
+<td class="a-c" data-v="0.008">0.008</td>
+<td class="a-c" data-v="0.496">0.496</td>
+<td class="a-c" data-v="1">1.000</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Sliding Euclidean distance</th>
+<td class="a-l">one graph</td>
+<td class="a-r">221 / 707</td>
+<td class="a-c" data-v="-0.287">−0.287</td>
+<td class="a-c" data-v="0.644">0.644</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+</tbody>
+</table></div></div><div class="downloads"><a class="action small" href="csv/table-o-11.csv" download>CSV</a></div></section>
+<section class="item" id="table-o-18" data-label="otab:prob-five"><div class="item-head"><h2><a class="num" href="#table-o-18">Table O.18</a> <span class="short">Five-graph version of Table <a href="edges.html#table-6-5">6.5</a>: probabilities, Cliff's <i>δ</i> and Holm-adjusted <i>p</i>-values.</span></h2><span class="badge online" title="Shown only in the online appendix">Online appendix</span></div><p class="caption">Five-graph version of Table <a href="edges.html#table-6-5">6.5</a>: edges present in all five graphs compared with edges present in four, three, two or one of them (top: AirQ; bottom: METR-LA). <i>n</i>: number of edges in the two groups. <i>P</i> = (1−<i>δ</i>)/2: probability that the edge present in all five graphs has the smaller descriptor value, with ties counted as one half. Holm <i>p</i>: <i>p</i>-value of the two-sided Mann–Whitney test, Holm-adjusted over the 40 comparisons of each dataset (every pair of numbers of graphs).</p><div class="view" data-view="table"><h4 class="extra-title">AirQ</h4><div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Descriptor"><strong>Descriptor</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-l sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by Compared with"><strong>Compared with</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by n (five / other)"><i>n</i> (five / other)<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by Cliff&#x27;s δ">Cliff's <i>δ</i><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="4" scope="col" aria-sort="none"><button type="button" title="Sort by P"><i>P</i><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="5" scope="col" aria-sort="none"><button type="button" title="Sort by Holm p">Holm <i>p</i><span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">Geodesic distance</th>
+<td class="a-l">four graphs</td>
+<td class="a-r">869 / 578</td>
+<td class="a-c" data-v="-0.411">−0.411</td>
+<td class="a-c" data-v="0.706">0.706</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Geodesic distance</th>
+<td class="a-l">three graphs</td>
+<td class="a-r">869 / 1,157</td>
+<td class="a-c" data-v="-0.702">−0.702</td>
+<td class="a-c" data-v="0.851">0.851</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Geodesic distance</th>
+<td class="a-l">two graphs</td>
+<td class="a-r">869 / 1,587</td>
+<td class="a-c" data-v="-0.926">−0.926</td>
+<td class="a-c" data-v="0.963">0.963</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Geodesic distance</th>
+<td class="a-l">one graph</td>
+<td class="a-r">869 / 12,631</td>
+<td class="a-c" data-v="-0.997">−0.997</td>
+<td class="a-c" data-v="0.999">0.999</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">Pearson dissimilarity</th>
+<td class="a-l">four graphs</td>
+<td class="a-r">869 / 578</td>
+<td class="a-c" data-v="-0.388">−0.388</td>
+<td class="a-c" data-v="0.694">0.694</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Pearson dissimilarity</th>
+<td class="a-l">three graphs</td>
+<td class="a-r">869 / 1,157</td>
+<td class="a-c" data-v="-0.62">−0.620</td>
+<td class="a-c" data-v="0.81">0.810</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Pearson dissimilarity</th>
+<td class="a-l">two graphs</td>
+<td class="a-r">869 / 1,587</td>
+<td class="a-c" data-v="-0.886">−0.886</td>
+<td class="a-c" data-v="0.943">0.943</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Pearson dissimilarity</th>
+<td class="a-l">one graph</td>
+<td class="a-r">869 / 12,631</td>
+<td class="a-c" data-v="-0.998">−0.998</td>
+<td class="a-c" data-v="0.999">0.999</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">Euclidean distance</th>
+<td class="a-l">four graphs</td>
+<td class="a-r">869 / 578</td>
+<td class="a-c" data-v="0.032">0.032</td>
+<td class="a-c" data-v="0.484">0.484</td>
+<td class="a-c" data-v="0.3155">0.3155</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Euclidean distance</th>
+<td class="a-l">three graphs</td>
+<td class="a-r">869 / 1,157</td>
+<td class="a-c" data-v="-0.078">−0.078</td>
+<td class="a-c" data-v="0.539">0.539</td>
+<td class="a-c" data-v="0.0132">0.0132</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Euclidean distance</th>
+<td class="a-l">two graphs</td>
+<td class="a-r">869 / 1,572</td>
+<td class="a-c" data-v="-0.228">−0.228</td>
+<td class="a-c" data-v="0.614">0.614</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Euclidean distance</th>
+<td class="a-l">one graph</td>
+<td class="a-r">869 / 12,631</td>
+<td class="a-c" data-v="-0.233">−0.233</td>
+<td class="a-c" data-v="0.616">0.616</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">Sliding Euclidean distance</th>
+<td class="a-l">four graphs</td>
+<td class="a-r">869 / 578</td>
+<td class="a-c" data-v="0.044">0.044</td>
+<td class="a-c" data-v="0.478">0.478</td>
+<td class="a-c" data-v="0.3155">0.3155</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Sliding Euclidean distance</th>
+<td class="a-l">three graphs</td>
+<td class="a-r">869 / 1,157</td>
+<td class="a-c" data-v="-0.062">−0.062</td>
+<td class="a-c" data-v="0.531">0.531</td>
+<td class="a-c" data-v="0.0679">0.0679</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Sliding Euclidean distance</th>
+<td class="a-l">two graphs</td>
+<td class="a-r">869 / 1,587</td>
+<td class="a-c" data-v="-0.188">−0.188</td>
+<td class="a-c" data-v="0.594">0.594</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Sliding Euclidean distance</th>
+<td class="a-l">one graph</td>
+<td class="a-r">869 / 12,631</td>
+<td class="a-c" data-v="0.317">0.317</td>
+<td class="a-c" data-v="0.342">0.342</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+</tbody>
+</table></div><h4 class="extra-title">METR-LA</h4><div class="table-wrap"><table class="data" data-sortable="1" data-src="extra">
+<thead>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Descriptor"><strong>Descriptor</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-l sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by Compared with"><strong>Compared with</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by n (five / other)"><i>n</i> (five / other)<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by Cliff&#x27;s δ">Cliff's <i>δ</i><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="4" scope="col" aria-sort="none"><button type="button" title="Sort by P"><i>P</i><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-c sortable" data-col="5" scope="col" aria-sort="none"><button type="button" title="Sort by Holm p">Holm <i>p</i><span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">Geographic distance</th>
+<td class="a-l">four graphs</td>
+<td class="a-r">198 / 126</td>
+<td class="a-c" data-v="-0.283">−0.283</td>
+<td class="a-c" data-v="0.642">0.642</td>
+<td class="a-c" data-v="0.0002">0.0002</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Geographic distance</th>
+<td class="a-l">three graphs</td>
+<td class="a-r">198 / 208</td>
+<td class="a-c" data-v="-0.542">−0.542</td>
+<td class="a-c" data-v="0.771">0.771</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Geographic distance</th>
+<td class="a-l">two graphs</td>
+<td class="a-r">198 / 276</td>
+<td class="a-c" data-v="-0.701">−0.701</td>
+<td class="a-c" data-v="0.851">0.851</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Geographic distance</th>
+<td class="a-l">one graph</td>
+<td class="a-r">198 / 1,566</td>
+<td class="a-c" data-v="-0.821">−0.821</td>
+<td class="a-c" data-v="0.911">0.911</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">Pearson dissimilarity</th>
+<td class="a-l">four graphs</td>
+<td class="a-r">201 / 140</td>
+<td class="a-c" data-v="-0.714">−0.714</td>
+<td class="a-c" data-v="0.857">0.857</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Pearson dissimilarity</th>
+<td class="a-l">three graphs</td>
+<td class="a-r">201 / 332</td>
+<td class="a-c" data-v="-0.946">−0.946</td>
+<td class="a-c" data-v="0.973">0.973</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Pearson dissimilarity</th>
+<td class="a-l">two graphs</td>
+<td class="a-r">201 / 514</td>
+<td class="a-c" data-v="-0.966">−0.966</td>
+<td class="a-c" data-v="0.983">0.983</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Pearson dissimilarity</th>
+<td class="a-l">one graph</td>
+<td class="a-r">201 / 3,715</td>
+<td class="a-c" data-v="-1">−1.000</td>
+<td class="a-c">&gt;0.999</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">Euclidean distance</th>
+<td class="a-l">four graphs</td>
+<td class="a-r">201 / 140</td>
+<td class="a-c" data-v="-0.207">−0.207</td>
+<td class="a-c" data-v="0.604">0.604</td>
+<td class="a-c" data-v="0.0115">0.0115</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Euclidean distance</th>
+<td class="a-l">three graphs</td>
+<td class="a-r">201 / 332</td>
+<td class="a-c" data-v="-0.095">−0.095</td>
+<td class="a-c" data-v="0.547">0.547</td>
+<td class="a-c" data-v="0.4623">0.4623</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Euclidean distance</th>
+<td class="a-l">two graphs</td>
+<td class="a-r">201 / 514</td>
+<td class="a-c" data-v="-0.442">−0.442</td>
+<td class="a-c" data-v="0.721">0.721</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Euclidean distance</th>
+<td class="a-l">one graph</td>
+<td class="a-r">201 / 3,715</td>
+<td class="a-c" data-v="-0.638">−0.638</td>
+<td class="a-c" data-v="0.819">0.819</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">Sliding Euclidean distance</th>
+<td class="a-l">four graphs</td>
+<td class="a-r">201 / 140</td>
+<td class="a-c" data-v="-0.151">−0.151</td>
+<td class="a-c" data-v="0.575">0.575</td>
+<td class="a-c" data-v="0.1423">0.1423</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Sliding Euclidean distance</th>
+<td class="a-l">three graphs</td>
+<td class="a-r">201 / 332</td>
+<td class="a-c" data-v="0.085">0.085</td>
+<td class="a-c" data-v="0.458">0.458</td>
+<td class="a-c" data-v="0.6094">0.6094</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Sliding Euclidean distance</th>
+<td class="a-l">two graphs</td>
+<td class="a-r">201 / 514</td>
+<td class="a-c" data-v="-0.194">−0.194</td>
+<td class="a-c" data-v="0.597">0.597</td>
+<td class="a-c" data-v="0.0007">0.0007</td>
+</tr>
+<tr>
+<th class="a-l filled" scope="row">Sliding Euclidean distance</th>
+<td class="a-l">one graph</td>
+<td class="a-r">201 / 3,715</td>
+<td class="a-c" data-v="-0.281">−0.281</td>
+<td class="a-c" data-v="0.64">0.640</td>
+<td class="a-c">&lt;0.0001</td>
+</tr>
+</tbody>
+</table></div></div><div class="downloads"><a class="action small" href="csv/table-o-18.csv" download>CSV, AirQ (five graphs)</a><a class="action small" href="csv/table-o-18-2.csv" download>CSV, METR-LA (five graphs)</a></div></section>
+<section class="item" id="table-6-6" data-label="tab:edge-backbone-runs"><div class="item-head"><h2><a class="num" href="#table-6-6">Table 6.6</a> <span class="short">Imputation with graphs derived from the selected configurations.</span></h2><span class="badge pdf" title="Printed in the thesis">In the PDF</span></div><p class="caption">MAE of the graphs derived from the selected configurations under the main condition (Section 5.6). Edges: number of edges. Isolated: number of nodes without an edge. Reference MAE: MAE of the graph with which the derived graph is compared, which is the most accurate graph of the dataset (GEO-K, ED-K), except for a selected graph without the core, whose reference is the same graph with the core. ΔMAE: MAE minus the reference MAE. Benefit kept: Equation 5.5. The core is the set of pairs connected in all four smaller graphs. The first two rows of each dataset compare the most accurate graph and the empty graph, passed to the model in the same way as the derived graphs, with their original runs. Random edges: five sets drawn from the most accurate graph, each with as many edges as the core. These sets are removed in the row “without these random edges” and weighted in the last row. In these rows, the MAE is the mean ± the standard deviation over the five sets, and the numbers of edges and isolated nodes are means. Geographically nearest pairs: smallest geodesic distance on AirQ and road-network distance on METR-LA. Weighted graphs: weight 1 on the core edges or on the edges of the random set, and 0.5 on the other edges.</p><div class="view" data-view="table"><div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Graph"><strong>Graph</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by Edges"><strong>Edges</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by No edge"><strong>No edge</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by MAE"><strong>MAE</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="4" scope="col" aria-sort="none"><button type="button" title="Sort by Reference"><strong>Reference</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="5" scope="col" aria-sort="none"><button type="button" title="Sort by ΔMAE"><strong>ΔMAE</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="6" scope="col" aria-sort="none"><button type="button" title="Sort by Benefit kept (%)"><strong>Benefit kept (%)</strong><span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="group-head"><tr class="group"><th colspan="7" scope="rowgroup"><em>AirQ</em></th></tr></tbody>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">GEO-K from file</th>
+<td class="a-r" data-v="1447">1,447</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="16.596">16.596</td>
+<td class="a-r">GEO-K (thesis) 16.596</td>
+<td class="a-r" data-v="0">0.000</td>
+<td class="a-r">–</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Empty graph from file</th>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="437">437</td>
+<td class="a-r" data-v="38.53">38.530</td>
+<td class="a-r">Empty (thesis) 38.530</td>
+<td class="a-r" data-v="0">0.000</td>
+<td class="a-r">–</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">Backbone of two graphs</th>
+<td class="a-r" data-v="1045">1,045</td>
+<td class="a-r" data-v="2">2</td>
+<td class="a-r" data-v="17.059">17.059</td>
+<td class="a-r">GEO-K 16.596</td>
+<td class="a-r" data-v="0.463">+0.463</td>
+<td class="a-r" data-v="97.9">97.9</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Backbone of three graphs</th>
+<td class="a-r" data-v="960">960</td>
+<td class="a-r" data-v="17">17</td>
+<td class="a-r" data-v="17.479">17.479</td>
+<td class="a-r">GEO-K 16.596</td>
+<td class="a-r" data-v="0.883">+0.883</td>
+<td class="a-r" data-v="96">96.0</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Backbone of four graphs (core)</th>
+<td class="a-r" data-v="871">871</td>
+<td class="a-r" data-v="42">42</td>
+<td class="a-r" data-v="18.504">18.504</td>
+<td class="a-r">GEO-K 16.596</td>
+<td class="a-r" data-v="1.908">+1.908</td>
+<td class="a-r" data-v="91.3">91.3</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Backbone of five graphs</th>
+<td class="a-r" data-v="869">869</td>
+<td class="a-r" data-v="42">42</td>
+<td class="a-r" data-v="18.518">18.518</td>
+<td class="a-r">GEO-K 16.596</td>
+<td class="a-r" data-v="1.922">+1.922</td>
+<td class="a-r" data-v="91.2">91.2</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">Backbone (core), isolated nodes reconnected</th>
+<td class="a-r" data-v="909">909</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="17.38">17.380</td>
+<td class="a-r">GEO-K 16.596</td>
+<td class="a-r" data-v="0.784">+0.784</td>
+<td class="a-r" data-v="96.4">96.4</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Backbone plus the edges of GEO-K at its isolated nodes</th>
+<td class="a-r" data-v="1082">1,082</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="17.016">17.016</td>
+<td class="a-r">GEO-K 16.596</td>
+<td class="a-r" data-v="0.42">+0.420</td>
+<td class="a-r" data-v="98.1">98.1</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">Random edges of GEO-K, as many as the backbone</th>
+<td class="a-r" data-v="871">871</td>
+<td class="a-r" data-v="1.8">1.8</td>
+<td class="a-r">19.269 ± 0.275</td>
+<td class="a-r">GEO-K 16.596</td>
+<td class="a-r" data-v="2.673">+2.673</td>
+<td class="a-r" data-v="87.8">87.8</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">GEO-K without these random edges</th>
+<td class="a-r" data-v="576">576</td>
+<td class="a-r" data-v="16.8">16.8</td>
+<td class="a-r">21.888 ± 0.540</td>
+<td class="a-r">GEO-K 16.596</td>
+<td class="a-r" data-v="5.292">+5.292</td>
+<td class="a-r" data-v="75.9">75.9</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">GEO-K without the backbone</th>
+<td class="a-r" data-v="576">576</td>
+<td class="a-r" data-v="59">59</td>
+<td class="a-r" data-v="27.947">27.947</td>
+<td class="a-r">GEO-K 16.596</td>
+<td class="a-r" data-v="11.351">+11.351</td>
+<td class="a-r" data-v="48.2">48.2</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">PS-K without the backbone</th>
+<td class="a-r" data-v="970">970</td>
+<td class="a-r" data-v="15">15</td>
+<td class="a-r" data-v="23.928">23.928</td>
+<td class="a-r">PS-K 17.166</td>
+<td class="a-r" data-v="6.762">+6.762</td>
+<td class="a-r" data-v="68.4">68.4</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">GEO-T without the backbone</th>
+<td class="a-r" data-v="1971">1,971</td>
+<td class="a-r" data-v="64">64</td>
+<td class="a-r" data-v="24.314">24.314</td>
+<td class="a-r">GEO-T 17.370</td>
+<td class="a-r" data-v="6.944">+6.944</td>
+<td class="a-r" data-v="67.2">67.2</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">PS-T without the backbone</th>
+<td class="a-r" data-v="2897">2,897</td>
+<td class="a-r" data-v="76">76</td>
+<td class="a-r" data-v="23.895">23.895</td>
+<td class="a-r">PS-T 18.774</td>
+<td class="a-r" data-v="5.121">+5.121</td>
+<td class="a-r" data-v="74.1">74.1</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">ED-K without the backbone</th>
+<td class="a-r" data-v="15166">15,166</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="25.552">25.552</td>
+<td class="a-r">ED-K 23.409</td>
+<td class="a-r" data-v="2.143">+2.143</td>
+<td class="a-r" data-v="85.8">85.8</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">Pairs in at least two of the four graphs</th>
+<td class="a-r" data-v="2746">2,746</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="16.925">16.925</td>
+<td class="a-r">GEO-K 16.596</td>
+<td class="a-r" data-v="0.329">+0.329</td>
+<td class="a-r" data-v="98.5">98.5</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Pairs in at least three of the four graphs</th>
+<td class="a-r" data-v="1484">1,484</td>
+<td class="a-r" data-v="11">11</td>
+<td class="a-r" data-v="16.846">16.846</td>
+<td class="a-r">GEO-K 16.596</td>
+<td class="a-r" data-v="0.25">+0.250</td>
+<td class="a-r" data-v="98.9">98.9</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Geographically nearest pairs, as many as the backbone</th>
+<td class="a-r" data-v="871">871</td>
+<td class="a-r" data-v="103">103</td>
+<td class="a-r" data-v="22.845">22.845</td>
+<td class="a-r">GEO-K 16.596</td>
+<td class="a-r" data-v="6.249">+6.249</td>
+<td class="a-r" data-v="71.5">71.5</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">GEO-K, backbone edges weighted 1, others 0.5</th>
+<td class="a-r" data-v="1447">1,447</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="16.257">16.257</td>
+<td class="a-r">GEO-K 16.596</td>
+<td class="a-r" data-v="-0.339">−0.339</td>
+<td class="a-r" data-v="101.5">101.5</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">GEO-K, random edges (as many as the backbone) weighted 1, others 0.5</th>
+<td class="a-r" data-v="1447">1,447</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r">16.905 ± 0.101</td>
+<td class="a-r">GEO-K 16.596</td>
+<td class="a-r" data-v="0.309">+0.309</td>
+<td class="a-r" data-v="98.6">98.6</td>
+</tr>
+</tbody>
+<tbody class="group-head"><tr class="group"><th colspan="7" scope="rowgroup"><em>METR-LA</em></th></tr></tbody>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">ED-K from file</th>
+<td class="a-r" data-v="911">911</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="4.777">4.777</td>
+<td class="a-r">ED-K (thesis) 4.777</td>
+<td class="a-r" data-v="0">0.000</td>
+<td class="a-r">–</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Empty graph from file</th>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="207">207</td>
+<td class="a-r" data-v="8.476">8.476</td>
+<td class="a-r">Empty (thesis) 8.476</td>
+<td class="a-r" data-v="0">0.000</td>
+<td class="a-r">–</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">Backbone of two graphs</th>
+<td class="a-r" data-v="500">500</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="5.001">5.001</td>
+<td class="a-r">ED-K 4.777</td>
+<td class="a-r" data-v="0.224">+0.224</td>
+<td class="a-r" data-v="93.9">93.9</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Backbone of three graphs</th>
+<td class="a-r" data-v="290">290</td>
+<td class="a-r" data-v="23">23</td>
+<td class="a-r" data-v="5.26">5.260</td>
+<td class="a-r">ED-K 4.777</td>
+<td class="a-r" data-v="0.483">+0.483</td>
+<td class="a-r" data-v="86.9">86.9</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Backbone of four graphs (core)</th>
+<td class="a-r" data-v="221">221</td>
+<td class="a-r" data-v="53">53</td>
+<td class="a-r" data-v="5.602">5.602</td>
+<td class="a-r">ED-K 4.777</td>
+<td class="a-r" data-v="0.825">+0.825</td>
+<td class="a-r" data-v="77.7">77.7</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Backbone of five graphs</th>
+<td class="a-r" data-v="201">201</td>
+<td class="a-r" data-v="57">57</td>
+<td class="a-r" data-v="5.631">5.631</td>
+<td class="a-r">ED-K 4.777</td>
+<td class="a-r" data-v="0.854">+0.854</td>
+<td class="a-r" data-v="76.9">76.9</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">Backbone (core), isolated nodes reconnected</th>
+<td class="a-r" data-v="268">268</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="5.155">5.155</td>
+<td class="a-r">ED-K 4.777</td>
+<td class="a-r" data-v="0.378">+0.378</td>
+<td class="a-r" data-v="89.8">89.8</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Backbone plus the edges of ED-K at its isolated nodes</th>
+<td class="a-r" data-v="614">614</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="4.884">4.884</td>
+<td class="a-r">ED-K 4.777</td>
+<td class="a-r" data-v="0.107">+0.107</td>
+<td class="a-r" data-v="97.1">97.1</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">Random edges of ED-K, as many as the backbone</th>
+<td class="a-r" data-v="221">221</td>
+<td class="a-r" data-v="25.4">25.4</td>
+<td class="a-r">6.404 ± 0.097</td>
+<td class="a-r">ED-K 4.777</td>
+<td class="a-r" data-v="1.627">+1.627</td>
+<td class="a-r" data-v="56">56.0</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">ED-K without these random edges</th>
+<td class="a-r" data-v="690">690</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r">5.060 ± 0.075</td>
+<td class="a-r">ED-K 4.777</td>
+<td class="a-r" data-v="0.283">+0.283</td>
+<td class="a-r" data-v="92.3">92.3</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">ED-K without the backbone</th>
+<td class="a-r" data-v="690">690</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="5.904">5.904</td>
+<td class="a-r">ED-K 4.777</td>
+<td class="a-r" data-v="1.127">+1.127</td>
+<td class="a-r" data-v="69.5">69.5</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">SED-K without the backbone</th>
+<td class="a-r" data-v="428">428</td>
+<td class="a-r" data-v="35">35</td>
+<td class="a-r" data-v="7.549">7.549</td>
+<td class="a-r">SED-K 5.181</td>
+<td class="a-r" data-v="2.368">+2.368</td>
+<td class="a-r" data-v="28.1">28.1</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">ED-T without the backbone</th>
+<td class="a-r" data-v="4301">4,301</td>
+<td class="a-r" data-v="27">27</td>
+<td class="a-r" data-v="6.716">6.716</td>
+<td class="a-r">ED-T 5.316</td>
+<td class="a-r" data-v="1.4">+1.400</td>
+<td class="a-r" data-v="55.7">55.7</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">PS-K without the backbone</th>
+<td class="a-r" data-v="618">618</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="6.419">6.419</td>
+<td class="a-r">PS-K 5.470</td>
+<td class="a-r" data-v="0.949">+0.949</td>
+<td class="a-r" data-v="68.4">68.4</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">PS-T without the backbone</th>
+<td class="a-r" data-v="182">182</td>
+<td class="a-r" data-v="101">101</td>
+<td class="a-r" data-v="7.41">7.410</td>
+<td class="a-r">PS-T 5.666</td>
+<td class="a-r" data-v="1.744">+1.744</td>
+<td class="a-r" data-v="37.9">37.9</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">Pairs in at least two of the four graphs</th>
+<td class="a-r" data-v="754">754</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="4.788">4.788</td>
+<td class="a-r">ED-K 4.777</td>
+<td class="a-r" data-v="0.011">+0.011</td>
+<td class="a-r" data-v="99.7">99.7</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Pairs in at least three of the four graphs</th>
+<td class="a-r" data-v="366">366</td>
+<td class="a-r" data-v="23">23</td>
+<td class="a-r" data-v="5.219">5.219</td>
+<td class="a-r">ED-K 4.777</td>
+<td class="a-r" data-v="0.442">+0.442</td>
+<td class="a-r" data-v="88.1">88.1</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Geographically nearest pairs, as many as the backbone</th>
+<td class="a-r" data-v="221">221</td>
+<td class="a-r" data-v="48">48</td>
+<td class="a-r" data-v="7.672">7.672</td>
+<td class="a-r">ED-K 4.777</td>
+<td class="a-r" data-v="2.895">+2.895</td>
+<td class="a-r" data-v="21.7">21.7</td>
+</tr>
+<tr class="space">
+<th class="a-l" scope="row">ED-K, backbone edges weighted 1, others 0.5</th>
+<td class="a-r" data-v="911">911</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r" data-v="4.589">4.589</td>
+<td class="a-r">ED-K 4.777</td>
+<td class="a-r" data-v="-0.187">−0.187</td>
+<td class="a-r" data-v="105.1">105.1</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">ED-K, random edges (as many as the backbone) weighted 1, others 0.5</th>
+<td class="a-r" data-v="911">911</td>
+<td class="a-r" data-v="0">0</td>
+<td class="a-r">4.836 ± 0.031</td>
+<td class="a-r">ED-K 4.777</td>
+<td class="a-r" data-v="0.059">+0.059</td>
+<td class="a-r" data-v="98.4">98.4</td>
+</tr>
+</tbody>
+</table></div></div><div class="downloads"><a class="action small" href="csv/table-6-6.csv" download>CSV</a></div></section>
+<section class="item" id="table-a-12" data-label="tab:edge-backbone-seeds"><div class="item-head"><h2><a class="num" href="#table-a-12">Table A.12</a> <span class="short">MAE of the most accurate graphs and of their weighted versions for five training seeds.</span></h2><span class="badge pdf" title="Printed in the thesis">In the PDF</span></div><p class="caption">MAE of the most accurate graph of each dataset and of its version with the weight 1 on the core edges and 0.5 on the other edges, for five training seeds with the same missing data, and the difference between the two graphs trained with the same seed. Seed 42 is that of the original runs. Mean and SD: mean and standard deviation over the five seeds.</p><div class="view" data-view="table"><div class="table-wrap"><table class="data" data-sortable="1" data-src="main">
+<thead>
+<tr>
+<th class="a-l" scope="col"></th>
+<th class="a-c" colspan="5" scope="col"><strong>Training seed</strong></th>
+<th class="a-r" scope="col"></th>
+<th class="a-r" scope="col"></th>
+</tr>
+<tr>
+<th class="a-l sortable" data-col="0" scope="col" aria-sort="none"><button type="button" title="Sort by Graph"><strong>Graph</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="1" scope="col" aria-sort="none"><button type="button" title="Sort by Training seed / 42">42<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="2" scope="col" aria-sort="none"><button type="button" title="Sort by Training seed / 43">43<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="3" scope="col" aria-sort="none"><button type="button" title="Sort by Training seed / 44">44<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="4" scope="col" aria-sort="none"><button type="button" title="Sort by Training seed / 45">45<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="5" scope="col" aria-sort="none"><button type="button" title="Sort by Training seed / 46">46<span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="6" scope="col" aria-sort="none"><button type="button" title="Sort by Mean"><strong>Mean</strong><span class="arrow" aria-hidden="true"></span></button></th>
+<th class="a-r sortable" data-col="7" scope="col" aria-sort="none"><button type="button" title="Sort by SD"><strong>SD</strong><span class="arrow" aria-hidden="true"></span></button></th>
+</tr>
+</thead>
+<tbody class="group-head"><tr class="group"><th colspan="8" scope="rowgroup"><em>AirQ</em></th></tr></tbody>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">GEO-K from file</th>
+<td class="a-r" data-v="16.596">16.596</td>
+<td class="a-r" data-v="16.597">16.597</td>
+<td class="a-r" data-v="16.594">16.594</td>
+<td class="a-r" data-v="16.595">16.595</td>
+<td class="a-r" data-v="16.597">16.597</td>
+<td class="a-r" data-v="16.596">16.596</td>
+<td class="a-r" data-v="0.001">0.001</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">GEO-K, backbone edges weighted 1, others 0.5</th>
+<td class="a-r" data-v="16.257">16.257</td>
+<td class="a-r" data-v="16.257">16.257</td>
+<td class="a-r" data-v="16.256">16.256</td>
+<td class="a-r" data-v="16.256">16.256</td>
+<td class="a-r" data-v="16.259">16.259</td>
+<td class="a-r" data-v="16.257">16.257</td>
+<td class="a-r" data-v="0.001">0.001</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Difference from GEO-K</th>
+<td class="a-r" data-v="-0.339">−0.339</td>
+<td class="a-r" data-v="-0.34">−0.340</td>
+<td class="a-r" data-v="-0.339">−0.339</td>
+<td class="a-r" data-v="-0.339">−0.339</td>
+<td class="a-r" data-v="-0.338">−0.338</td>
+<td class="a-r" data-v="-0.339">−0.339</td>
+<td class="a-r" data-v="0.001">0.001</td>
+</tr>
+</tbody>
+<tbody class="group-head"><tr class="group"><th colspan="8" scope="rowgroup"><em>METR-LA</em></th></tr></tbody>
+<tbody class="rows">
+<tr>
+<th class="a-l" scope="row">ED-K from file</th>
+<td class="a-r" data-v="4.777">4.777</td>
+<td class="a-r" data-v="4.78">4.780</td>
+<td class="a-r" data-v="4.778">4.778</td>
+<td class="a-r" data-v="4.777">4.777</td>
+<td class="a-r" data-v="4.779">4.779</td>
+<td class="a-r" data-v="4.778">4.778</td>
+<td class="a-r" data-v="0.001">0.001</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">ED-K, backbone edges weighted 1, others 0.5</th>
+<td class="a-r" data-v="4.589">4.589</td>
+<td class="a-r" data-v="4.59">4.590</td>
+<td class="a-r" data-v="4.593">4.593</td>
+<td class="a-r" data-v="4.589">4.589</td>
+<td class="a-r" data-v="4.591">4.591</td>
+<td class="a-r" data-v="4.59">4.590</td>
+<td class="a-r" data-v="0.002">0.002</td>
+</tr>
+<tr>
+<th class="a-l" scope="row">Difference from ED-K</th>
+<td class="a-r" data-v="-0.187">−0.187</td>
+<td class="a-r" data-v="-0.19">−0.190</td>
+<td class="a-r" data-v="-0.186">−0.186</td>
+<td class="a-r" data-v="-0.188">−0.188</td>
+<td class="a-r" data-v="-0.188">−0.188</td>
+<td class="a-r" data-v="-0.188">−0.188</td>
+<td class="a-r" data-v="0.001">0.001</td>
+</tr>
+</tbody>
+</table></div></div><div class="downloads"><a class="action small" href="csv/table-a-12.csv" download>CSV</a></div></section>
+
+</main>
+<footer><p>Online appendix v1 of the master&#x27;s thesis “Mapping Multivariate Time Series into Graphs for Imputation” by Flavien Buron · DOI to be assigned · built on 2026-12-14 from the thesis build of 2026-12-14.</p><p>Every table can be sorted by a click on a column header and downloaded as CSV. In the CSV files, empty cells stand for “–” in the tables. Charts: hover for the values, drag to zoom (double-click to reset), click a legend entry to hide a series.</p></footer>
+<script src="assets/plotly.min.js"></script><script src="data/edges.js"></script><script src="assets/thesis.js"></script>
+</body>
+</html>

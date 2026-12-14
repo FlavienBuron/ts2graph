@@ -1,0 +1,15 @@
+Dataset,Mechanism,Level (%),Level (%) [in brackets],Lowest MAE of the condition / Construction,Lowest MAE of the condition / Covered (%),Lowest MAE of the condition / Benefit,Lowest MAE of the condition / Per covered entry,"Covered, mean (%)"
+AirQ,MCAR blocks,30,main,GEO-K,100.0,20.711,20.711,98.8
+AirQ,MCAR blocks,50,,GEO-K,100.0,19.543,19.545,98.9
+AirQ,MCAR blocks,70,,PS-K,100.0,14.436,14.437,98.3
+AirQ,Aligned blocks,10,,GEO-K,100.0,24.960,24.960,99.7
+AirQ,Aligned blocks,30,,GEO-K,100.0,21.965,21.965,99.3
+AirQ,Aligned blocks,60,,GEO-K,100.0,13.099,13.100,99.1
+AirQ,Aligned blocks,90,,GEO-K,100.0,13.536,13.537,99.0
+METR-LA,MCAR blocks,30,main,ED-K,100.0,3.655,3.655,94.1
+METR-LA,MCAR blocks,50,,ED-K,100.0,3.314,3.315,96.1
+METR-LA,MCAR blocks,70,,ED-K,99.8,2.452,2.457,93.2
+METR-LA,Aligned blocks,10,,ED-T,99.8,5.017,5.033,95.6
+METR-LA,Aligned blocks,30,,ED-T,84.9,4.258,4.821,92.8
+METR-LA,Aligned blocks,60,,ED-K,100.0,3.249,3.249,97.8
+METR-LA,Aligned blocks,90,,PS-T,23.3,0.956,3.706,69.2

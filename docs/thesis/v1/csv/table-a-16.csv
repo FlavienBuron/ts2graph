@@ -1,0 +1,17 @@
+Dataset,Construction,Selected by test MAE / Setting,Selected by test MAE / Test MAE,Selected by validation MAE / Setting,Selected by validation MAE / Test MAE,Selected by validation MAE / Change,Rank Test / val.,Fine
+AirQ,GEO-K,k = 22,17.819,k = 22,17.819,0.000,1 / 1,yes
+AirQ,GEO-T,s = 0.05,18.587,s = 0.05,18.587,0.000,3 / 3,yes
+AirQ,PS-K,k = 22,18.121,k = 22,18.121,0.000,2 / 2,yes
+AirQ,PS-T,s = 0.10,18.774,s = 0.10,18.774,0.000,4 / 4,
+AirQ,ED-K,k = 44,23.469,k = 44,23.469,0.000,5 / 5,yes
+AirQ,ED-T,s = 0.45,24.714,s = 0.50,24.745,0.031,6 / 6,
+AirQ,SED-K,k = 174,25.259,k = 174,25.259,0.000,7 / 7,
+AirQ,SED-T,s = 0.70,28.363,s = 0.70,28.363,0.000,8 / 8,
+METR-LA,GEO-K,k = 10,7.244,k = 10,7.244,0.000,8 / 8,
+METR-LA,GEO-T,s = 0.15,7.130,s = 0.15,7.130,0.000,7 / 7,
+METR-LA,PS-K,k = 10,5.622,k = 10,5.622,0.000,4 / 4,yes
+METR-LA,PS-T,s = 0.10,5.774,s = 0.20,5.813,0.039,5 / 5,yes
+METR-LA,ED-K,k = 10,4.821,k = 10,4.821,0.000,1 / 1,yes
+METR-LA,ED-T,s = 0.45,5.355,s = 0.45,5.355,0.000,2 / 2,yes
+METR-LA,SED-K,k = 10,5.559,k = 10,5.559,0.000,3 / 3,yes
+METR-LA,SED-T,s = 0.50,6.183,s = 0.55,6.219,0.036,6 / 6,

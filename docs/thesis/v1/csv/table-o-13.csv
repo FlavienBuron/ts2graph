@@ -1,0 +1,11 @@
+Group,Graph,Edges,In none of the other three / Edges,In none of the other three / % of graph,In none of the other three / % of total,"Of these, present / in largest","Of these, present / in no other"
+AirQ (without ED-K),GEO-K,1447,89,6.2,4.3,48,41
+AirQ (without ED-K),PS-K,1841,186,10.1,9.1,155,31
+AirQ (without ED-K),GEO-T,2842,461,16.2,22.5,229,232
+AirQ (without ED-K),PS-T,3768,1315,34.9,64.1,1013,302
+AirQ (without ED-K),Total,,2051,,100,1445,606
+METR-LA (without ED-T),ED-K,911,213,23.4,30.1,168,45
+METR-LA (without ED-T),SED-K,649,146,22.5,20.7,93,53
+METR-LA (without ED-T),PS-K,839,306,36.5,43.3,143,163
+METR-LA (without ED-T),PS-T,403,42,10.4,5.9,29,13
+METR-LA (without ED-T),Total,,707,,100,433,274

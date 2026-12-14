@@ -1,0 +1,13 @@
+Descriptor,Compared with,n (four / other),Cliff's δ,P,Holm p
+Geographic distance,three graphs,215 / 130,-0.287,0.644,<0.0001
+Geographic distance,two graphs,215 / 238,-0.567,0.783,<0.0001
+Geographic distance,one graph,215 / 377,-0.678,0.839,<0.0001
+Pearson dissimilarity,three graphs,221 / 145,-0.727,0.863,<0.0001
+Pearson dissimilarity,two graphs,221 / 388,-0.937,0.969,<0.0001
+Pearson dissimilarity,one graph,221 / 707,-0.993,0.996,<0.0001
+Euclidean distance,three graphs,221 / 145,-0.140,0.570,0.1198
+Euclidean distance,two graphs,221 / 388,-0.137,0.569,0.0341
+Euclidean distance,one graph,221 / 707,-0.491,0.746,<0.0001
+Sliding Euclidean distance,three graphs,221 / 145,-0.093,0.546,0.5355
+Sliding Euclidean distance,two graphs,221 / 388,0.008,0.496,1.000
+Sliding Euclidean distance,one graph,221 / 707,-0.287,0.644,<0.0001
